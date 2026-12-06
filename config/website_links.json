@@ -1,0 +1,52 @@
+{
+  "sites": [
+    {
+      "site_id": "clicflyer",
+      "name": "ClicFlyer",
+      "url": "https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/home",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    },
+    {
+      "site_id": "d4donline",
+      "name": "D4D Online",
+      "url": "https://d4donline.com/en/uae/abu-dhabi/offers",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    },
+    {
+      "site_id": "leafletstore",
+      "name": "LeafletStore",
+      "url": "https://leafletstore.com/location/abu-dhabi/",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    },
+    {
+      "site_id": "wowdeals",
+      "name": "WowDeals",
+      "url": "https://www.wowdeals.me/ae/abu-dhabi/catalogs",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    },
+    {
+      "site_id": "promotions-ae",
+      "name": "Promotions.ae",
+      "url": "https://www.promotions.ae/cities/abu-dhabi",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    },
+    {
+      "site_id": "shoppinginformer",
+      "name": "ShoppingInformer",
+      "url": "https://www.shoppinginformer.com/abudhabi/sale-offers/dept",
+      "emirate": "Abu Dhabi",
+      "max_catalogs": 3,
+      "max_pages_per_catalog": 5
+    }
+  ]
+}

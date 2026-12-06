@@ -1,0 +1,1188 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - generic:
+              - generic:
+                - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=e11] [cursor=pointer]':
+                  - /url: javascript:void(0)
+                  - generic [ref=e12]:
+                    - img "United Arab Emirates" [ref=e13]
+                    - generic [ref=e14]: "United Arab Emirates :"
+                    - generic [ref=e15]: Abu Dhabi
+                    - generic [ref=e16]: 
+                - link "English " [ref=e19] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=e20]: English
+                  - generic [ref=e21]: 
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - link "Login" [ref=e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - text: OR
+              - link "Register" [ref=e26] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - link "Shopping list" [ref=e28] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "My Offers" [ref=e33] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - navigation [ref=e36]:
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic [ref=e41]: 
+              - link [ref=e45] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - img "Clicflyer Logo" [ref=e46]
+              - generic [ref=e48]:
+                - textbox "Search for Product & Brands" [ref=e49]
+                - generic [aria-hidden] [ref=e51] [cursor=pointer]: 
+                - button "" [ref=e52] [cursor=pointer]
+            - generic:              
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e61]:
+          - generic [ref=e63]:
+            - link [ref=e66] [cursor=pointer]:
+              - /url: https://clicflyer.com/?searchtext=WhiteFridayOffers&type=items&id=22,26,31,23,307,326,205,218,196,113,97,136,116,146,191,173,166,161,217,213,210,207,203,199,193,229,225,222,219,247,235,232,269
+              - img "Banner" [ref=e67]
+            - link [ref=e70] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/mobileapp/
+              - img "Banner" [ref=e71]
+            - link [ref=e74] [cursor=pointer]:
+              - /url: https://clicflyer.page.link/website
+              - img "Banner" [ref=e75]
+            - link [ref=e78] [cursor=pointer]:
+              - /url: https://clicflyer.com/Retailers/GetFlyerPages?flyerid=295589
+              - img "Banner" [ref=e79]
+            - link [ref=e82] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes
+              - img "Banner" [ref=e83]
+            - link [ref=e86] [cursor=pointer]:
+              - /url: https://clicflyer.com/?searchtext=WhiteFridayOffers&type=items&id=22,26,31,23,307,326,205,218,196,113,97,136,116,146,191,173,166,161,217,213,210,207,203,199,193,229,225,222,219,247,235,232,269
+              - img "Banner" [ref=e87]
+            - link [ref=e90] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/mobileapp/
+              - img "Banner" [ref=e91]
+            - link [ref=e94] [cursor=pointer]:
+              - /url: https://clicflyer.page.link/website
+              - img "Banner" [ref=e95]
+            - link [ref=e98] [cursor=pointer]:
+              - /url: https://clicflyer.com/Retailers/GetFlyerPages?flyerid=295589
+              - img "Banner" [ref=e99]
+            - link [ref=e102] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes
+              - img "Banner" [ref=e103]
+            - link [ref=e106] [cursor=pointer]:
+              - /url: https://clicflyer.com/?searchtext=WhiteFridayOffers&type=items&id=22,26,31,23,307,326,205,218,196,113,97,136,116,146,191,173,166,161,217,213,210,207,203,199,193,229,225,222,219,247,235,232,269
+              - img "Banner" [ref=e107]
+          - generic:
+            - button "Previous" [ref=e108] [cursor=pointer]:
+              - generic "Previous" [ref=e109]: ‹
+            - button "Next" [ref=e110] [cursor=pointer]:
+              - generic "Next" [ref=e111]: ›
+          - generic [ref=e112]:
+            - button [ref=e113] [cursor=pointer]
+            - button [ref=e114] [cursor=pointer]
+            - button [ref=e115] [cursor=pointer]
+        - generic [ref=e117]:
+          - heading "Top Retailers" [level=1] [ref=e119]
+          - generic [ref=e120]:
+            - generic [ref=e124]:
+              - generic [ref=e127]:
+                - generic [ref=e128]:
+                  - img [ref=e130]:
+                    - link [ref=e131] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e134] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/carrefour-hyper-1049
+                    - img "Carrefour Hyper" [ref=e136]
+                    - paragraph [ref=e139]: Carrefour Hyper 3 flyers | 648 Offer(s)
+                - heading "Carrefour Hyper" [level=4] [ref=e141]
+              - generic [ref=e144]:
+                - generic [ref=e145]:
+                  - img [ref=e147]:
+                    - link [ref=e148] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e151] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/lulu-1047
+                    - img "Lulu" [ref=e153]
+                    - paragraph [ref=e156]: Lulu 6 flyers | 968 Offer(s)
+                - heading "Lulu" [level=4] [ref=e158]
+              - generic [ref=e161]:
+                - generic [ref=e162]:
+                  - generic:
+                    - generic [ref=e163]: New
+                    - img [ref=e165]:
+                      - link [ref=e166] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e169] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/adcoop-1059
+                    - img "ADCOOP" [ref=e171]
+                    - paragraph [ref=e174]: ADCOOP 2 flyers | 315 Offer(s)
+                - heading "ADCOOP" [level=4] [ref=e176]
+              - generic [ref=e179]:
+                - generic [ref=e180]:
+                  - generic:
+                    - generic [ref=e181]: New
+                    - img [ref=e183]:
+                      - link [ref=e184] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e187] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/mark-save-3252
+                    - img "MARK & SAVE" [ref=e189]
+                    - paragraph [ref=e192]: MARK & SAVE 9 flyers | 824 Offer(s)
+                - heading "MARK & SAVE" [level=4] [ref=e194]
+              - generic [ref=e197]:
+                - generic [ref=e198]:
+                  - img [ref=e200]:
+                    - link [ref=e201] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e204] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/k-m-trading-1065
+                    - img "K.M Trading" [ref=e206]
+                    - paragraph [ref=e209]: K.M Trading 3 flyers | 926 Offer(s)
+                - heading "K.M Trading" [level=4] [ref=e211]
+              - generic [ref=e214]:
+                - generic [ref=e215]:
+                  - img [ref=e217]:
+                    - link [ref=e218] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e221] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/viva-supermarket-1360
+                    - img "VIVA Supermarket" [ref=e223]
+                    - paragraph [ref=e226]: VIVA Supermarket 1 flyers | 222 Offer(s)
+                - heading "VIVA Supermarket" [level=4] [ref=e228]
+              - generic [ref=e231]:
+                - generic [ref=e232]:
+                  - img [ref=e234]:
+                    - link [ref=e235] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e238] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/grand-emirates-market-2812
+                    - img "Grand Emirates Market" [ref=e240]
+                    - paragraph [ref=e243]: Grand Emirates M... 1 flyers | 164 Offer(s)
+                - heading "Grand Emirates Market" [level=4] [ref=e245]
+              - generic [ref=e248]:
+                - generic [ref=e249]:
+                  - generic:
+                    - generic [ref=e250]: New
+                    - img [ref=e252]:
+                      - link [ref=e253] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e256] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/nesto-1100
+                    - img "Nesto" [ref=e258]
+                    - paragraph [ref=e261]: Nesto 10 flyers | 401 Offer(s)
+                - heading "Nesto" [level=4] [ref=e263]
+              - generic [ref=e266]:
+                - generic [ref=e267]:
+                  - generic:
+                    - generic [ref=e268]: New
+                    - img [ref=e270]:
+                      - link [ref=e271] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e274] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/istanbul-supermarket-1162
+                    - img "Istanbul Supermarket" [ref=e276]
+                    - paragraph [ref=e279]: Istanbul Superma... 2 flyers | 297 Offer(s)
+                - heading "Istanbul Supermarket" [level=4] [ref=e281]
+              - generic [ref=e284]:
+                - generic [ref=e285]:
+                  - generic:
+                    - generic [ref=e286]: New
+                    - img [ref=e288]:
+                      - link [ref=e289] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e292] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/ramez-1053
+                    - img "Ramez" [ref=e294]
+                    - paragraph [ref=e297]: Ramez 3 flyers | 199 Offer(s)
+                - heading "Ramez" [level=4] [ref=e299]
+              - generic [ref=e302]:
+                - generic [ref=e303]:
+                  - generic:
+                    - generic [ref=e304]: New
+                    - img [ref=e306]:
+                      - link [ref=e307] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e310] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/safeer-market-1055
+                    - img "Safeer market" [ref=e312]
+                    - paragraph [ref=e315]: Safeer market 6 flyers | 860 Offer(s)
+                - heading "Safeer market" [level=4] [ref=e317]
+              - generic [ref=e320]:
+                - generic [ref=e321]:
+                  - img [ref=e323]:
+                    - link [ref=e324] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e327] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/sharaf-dg-1067
+                    - img "Sharaf DG" [ref=e329]
+                    - paragraph [ref=e332]: Sharaf DG 2 flyers | 435 Offer(s)
+                - heading "Sharaf DG" [level=4] [ref=e334]
+              - generic [ref=e337]:
+                - generic [ref=e338]:
+                  - img [ref=e340]:
+                    - link [ref=e341] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e344] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/west-zone-supermarket-1129
+                    - img "West Zone Supermarket" [ref=e346]
+                    - paragraph [ref=e349]: West Zone Superm... 1 flyers | 336 Offer(s)
+                - heading "West Zone Supermarket" [level=4] [ref=e351]
+              - generic [ref=e354]:
+                - generic [ref=e355]:
+                  - generic:
+                    - generic [ref=e356]: New
+                    - img [ref=e358]:
+                      - link [ref=e359] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e362] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/safa-hypermarket-3452
+                    - img "Safa Hypermarket" [ref=e364]
+                    - paragraph [ref=e367]: Safa Hypermarket 1 flyers | 10 Offer(s)
+                - heading "Safa Hypermarket" [level=4] [ref=e369]
+              - generic [ref=e372]:
+                - generic [ref=e373]:
+                  - img [ref=e375]:
+                    - link [ref=e376] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e379] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/ok-hypermarket-1620
+                    - img "OK Hypermarket" [ref=e381]
+                    - paragraph [ref=e384]: OK Hypermarket 2 flyers | 192 Offer(s)
+                - heading "OK Hypermarket" [level=4] [ref=e386]
+              - generic [ref=e389]:
+                - generic [ref=e390]:
+                  - img [ref=e392]:
+                    - link [ref=e393] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e396] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/bigmart-2353
+                    - img "BIGmart" [ref=e398]
+                    - paragraph [ref=e401]: BIGmart 2 flyers | 434 Offer(s)
+                - heading "BIGmart" [level=4] [ref=e403]
+              - generic [ref=e406]:
+                - generic [ref=e407]:
+                  - generic:
+                    - generic [ref=e408]: New
+                    - img [ref=e410]:
+                      - link [ref=e411] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e414] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/talal-market-2376
+                    - img "Talal Market" [ref=e416]
+                    - paragraph [ref=e419]: Talal Market 3 flyers | 104 Offer(s)
+                - heading "Talal Market" [level=4] [ref=e421]
+              - generic [ref=e424]:
+                - generic [ref=e425]:
+                  - img [ref=e427]:
+                    - link [ref=e428] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e431] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/emax-1073
+                    - img "Emax" [ref=e433]
+                    - paragraph [ref=e436]: Emax 2 flyers | 177 Offer(s)
+                - heading "Emax" [level=4] [ref=e438]
+              - generic [ref=e441]:
+                - generic [ref=e442]:
+                  - generic:
+                    - generic [ref=e443]: New
+                    - img [ref=e445]:
+                      - link [ref=e446] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e449] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/grand-1214
+                    - img "Grand" [ref=e451]
+                    - paragraph [ref=e454]: Grand 1 flyers | 42 Offer(s)
+                - heading "Grand" [level=4] [ref=e456]
+              - generic [ref=e459]:
+                - generic [ref=e460]:
+                  - img [ref=e462]:
+                    - link [ref=e463] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e466] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/almaya-1060
+                    - img "Almaya" [ref=e468]
+                    - paragraph [ref=e471]: Almaya 1 flyers | 264 Offer(s)
+                - heading "Almaya" [level=4] [ref=e473]
+              - generic [ref=e476]:
+                - generic [ref=e477]:
+                  - img [ref=e479]:
+                    - link [ref=e480] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e483] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-adil-trading-1165
+                    - img "Al Adil Trading" [ref=e485]
+                    - paragraph [ref=e488]: Al Adil Trading 3 flyers | 140 Offer(s)
+                - heading "Al Adil Trading" [level=4] [ref=e490]
+              - generic [ref=e493]:
+                - generic [ref=e494]:
+                  - generic:
+                    - generic [ref=e495]: New
+                    - img [ref=e497]:
+                      - link [ref=e498] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e501] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/desert-fresh-supermarket-3448
+                    - img "Desert Fresh Supermarket" [ref=e503]
+                    - paragraph [ref=e506]: Desert Fresh Sup... 1 flyers | 64 Offer(s)
+                - heading "Desert Fresh Supermarket" [level=4] [ref=e508]
+              - generic [ref=e511]:
+                - generic [ref=e512]:
+                  - generic:
+                    - generic [ref=e513]: New
+                    - img [ref=e515]:
+                      - link [ref=e516] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e519] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/jumbo-retail-1229
+                    - img "Jumbo Retail" [ref=e521]
+                    - paragraph [ref=e524]: Jumbo Retail 1 flyers | 1 Offer(s)
+                - heading "Jumbo Retail" [level=4] [ref=e526]
+              - generic [ref=e529]:
+                - generic [ref=e530]:
+                  - generic:
+                    - generic [ref=e531]: New
+                    - img [ref=e533]:
+                      - link [ref=e534] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e537] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/ecity-1163
+                    - img "ECITY" [ref=e539]
+                    - paragraph [ref=e542]: ECITY 6 flyers | 15 Offer(s)
+                - heading "ECITY" [level=4] [ref=e544]
+              - generic [ref=e547]:
+                - generic [ref=e548]:
+                  - img [ref=e550]:
+                    - link [ref=e551] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e554] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/carrefour-market-1050
+                    - img "Carrefour Market" [ref=e556]
+                    - paragraph [ref=e559]: Carrefour Market 1 flyers | 85 Offer(s)
+                - heading "Carrefour Market" [level=4] [ref=e561]
+              - generic [ref=e564]:
+                - generic [ref=e565]:
+                  - generic:
+                    - generic [ref=e566]: New
+                    - img [ref=e568]:
+                      - link [ref=e569] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e572] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/spar-3054
+                    - img "SPAR" [ref=e574]
+                    - paragraph [ref=e577]: SPAR 2 flyers | 74 Offer(s)
+                - heading "SPAR" [level=4] [ref=e579]
+              - generic [ref=e582]:
+                - generic [ref=e583]:
+                  - generic:
+                    - generic [ref=e584]: New
+                    - img [ref=e586]:
+                      - link [ref=e587] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e590] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/choithrams-1046
+                    - img "Choithrams" [ref=e592]
+                    - paragraph [ref=e595]: Choithrams 4 flyers | 80 Offer(s)
+                - heading "Choithrams" [level=4] [ref=e597]
+              - generic [ref=e600]:
+                - generic [ref=e601]:
+                  - generic:
+                    - generic [ref=e602]: New
+                    - img [ref=e604]:
+                      - link [ref=e605] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e608] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/jarir-bookstore-1164
+                    - img "Jarir Bookstore" [ref=e610]
+                    - paragraph [ref=e613]: Jarir Bookstore 6 flyers | 63 Offer(s)
+                - heading "Jarir Bookstore" [level=4] [ref=e615]
+              - generic [ref=e618]:
+                - generic [ref=e619]:
+                  - img [ref=e621]:
+                    - link [ref=e622] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e625] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/smart-baby-2341
+                    - img "Smart Baby" [ref=e627]
+                    - paragraph [ref=e630]: Smart Baby 2 flyers | 2 Offer(s)
+                - heading "Smart Baby" [level=4] [ref=e632]
+              - generic [ref=e635]:
+                - generic [ref=e636]:
+                  - img [ref=e638]:
+                    - link [ref=e639] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e642] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/geant-1048
+                    - img "Geant" [ref=e644]
+                    - paragraph [ref=e647]: Geant 1 flyers | 277 Offer(s)
+                - heading "Geant" [level=4] [ref=e649]
+              - generic [ref=e652]:
+                - generic [ref=e653]:
+                  - generic:
+                    - generic [ref=e654]: New
+                    - img [ref=e656]:
+                      - link [ref=e657] [cursor=pointer]:
+                        - /url: javascript:void(0)
+                  - link [ref=e660] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-nahdi-pharmacy-2729
+                    - img "Al Nahdi Pharmacy" [ref=e662]
+                    - paragraph [ref=e665]: Al Nahdi Pharmac... 4 flyers | 134 Offer(s)
+                - heading "Al Nahdi Pharmacy" [level=4] [ref=e667]
+              - generic [ref=e670]:
+                - generic [ref=e671]:
+                  - img [ref=e673]:
+                    - link [ref=e674] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e677] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/afcoop-hypermarket-1431
+                    - img "AFCOOP HYPERMARKET" [ref=e679]
+                    - paragraph [ref=e682]: AFCOOP HYPERMARK... 1 flyers | 169 Offer(s)
+                - heading "AFCOOP HYPERMARKET" [level=4] [ref=e684]
+              - generic [ref=e687]:
+                - generic [ref=e688]:
+                  - img [ref=e690]:
+                    - link [ref=e691] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e694] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/life-pharmacy-1646
+                    - img "Life Pharmacy" [ref=e696]
+                    - paragraph [ref=e699]: Life Pharmacy 4 flyers | 52 Offer(s)
+                - heading "Life Pharmacy" [level=4] [ref=e701]
+              - generic [ref=e704]:
+                - generic [ref=e705]:
+                  - img [ref=e707]:
+                    - link [ref=e708] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e711] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/ikea-1138
+                    - img "IKEA" [ref=e713]
+                    - paragraph [ref=e716]: IKEA 6 flyers
+                - heading "IKEA" [level=4] [ref=e718]
+              - generic [ref=e721]:
+                - generic [ref=e722]:
+                  - img [ref=e724]:
+                    - link [ref=e725] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e728] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-futtaim-group-toyota-1393
+                    - img "Al Futtaim Group Toyota" [ref=e730]
+                    - paragraph [ref=e733]: Al Futtaim Group... 1 flyers
+                - heading "Al Futtaim Group Toyota" [level=4] [ref=e735]
+              - generic [ref=e738]:
+                - generic [ref=e739]:
+                  - img [ref=e741]:
+                    - link [ref=e742] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e745] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-habtoor-motors-mitsubishi-1398
+                    - img "Al Habtoor Motors Mitsubishi" [ref=e747]
+                    - paragraph [ref=e750]: Al Habtoor Motor... 2 flyers
+                - heading "Al Habtoor Motors Mitsubishi" [level=4] [ref=e752]
+              - generic [ref=e755]:
+                - generic [ref=e756]:
+                  - img [ref=e758]:
+                    - link [ref=e759] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e762] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-masaood-automobiles-nissan-1392
+                    - img "Al Masaood Automobiles Nissan" [ref=e764]
+                    - paragraph [ref=e767]: Al Masaood Autom... 1 flyers
+                - heading "Al Masaood Automobiles Nissan" [level=4] [ref=e769]
+              - generic [ref=e772]:
+                - generic [ref=e773]:
+                  - img [ref=e775]:
+                    - link [ref=e776] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e779] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-majid-motors-kia-1397
+                    - img "Al Majid Motors Kia" [ref=e781]
+                    - paragraph [ref=e784]: Al Majid Motors ... 1 flyers
+                - heading "Al Majid Motors Kia" [level=4] [ref=e786]
+              - generic [ref=e789]:
+                - generic [ref=e790]:
+                  - img [ref=e792]:
+                    - link [ref=e793] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e796] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/juma-al-majid-est-hyundai-1395
+                    - img "Juma Al Majid Est. Hyundai" [ref=e798]
+                    - paragraph [ref=e801]: Juma Al Majid Es... 1 flyers
+                - heading "Juma Al Majid Est. Hyundai" [level=4] [ref=e803]
+              - generic [ref=e806]:
+                - generic [ref=e807]:
+                  - img [ref=e809]:
+                    - link [ref=e810] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e813] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-tayer-motors-llc-ford-1396
+                    - img "Al Tayer Motors LLC Ford" [ref=e815]
+                    - paragraph [ref=e818]: Al Tayer Motors ... 1 flyers
+                - heading "Al Tayer Motors LLC Ford" [level=4] [ref=e820]
+              - generic [ref=e823]:
+                - generic [ref=e824]:
+                  - img [ref=e826]:
+                    - link [ref=e827] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e830] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/arabian-automobiles-company-renault-1412
+                    - img "Arabian Automobiles Company Renault" [ref=e832]
+                    - paragraph [ref=e835]: Arabian Automobi... 1 flyers
+                - heading "Arabian Automobiles Company Renault" [level=4] [ref=e837]
+              - generic [ref=e840]:
+                - generic [ref=e841]:
+                  - img [ref=e843]:
+                    - link [ref=e844] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e847] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/galadari-automobiles-mazda-1394
+                    - img "Galadari Automobiles Mazda" [ref=e849]
+                    - paragraph [ref=e852]: Galadari Automob... 1 flyers
+                - heading "Galadari Automobiles Mazda" [level=4] [ref=e854]
+              - generic [ref=e857]:
+                - generic [ref=e858]:
+                  - img [ref=e860]:
+                    - link [ref=e861] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e864] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-habtoor-motors-co-llc-chery-1399
+                    - img "Al Habtoor Motors Co LLC Chery" [ref=e866]
+                    - paragraph [ref=e869]: Al Habtoor Motor... 1 flyers
+                - heading "Al Habtoor Motors Co LLC Chery" [level=4] [ref=e871]
+              - generic [ref=e874]:
+                - generic [ref=e875]:
+                  - img [ref=e877]:
+                    - link [ref=e878] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e881] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/swaidan-trading-company-llc-peugeot-1400
+                    - img "Swaidan Trading Company LLC Peugeot" [ref=e883]
+                    - paragraph [ref=e886]: Swaidan Trading ... 1 flyers
+                - heading "Swaidan Trading Company LLC Peugeot" [level=4] [ref=e888]
+              - generic [ref=e891]:
+                - generic [ref=e892]:
+                  - img [ref=e894]:
+                    - link [ref=e895] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - link [ref=e898] [cursor=pointer]:
+                    - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/information-1069
+                    - img "Information" [ref=e900]
+                    - paragraph [ref=e903]: Information 5 flyers
+                - heading "Information" [level=4] [ref=e905]
+              - generic [ref=e908]:
+                - generic [ref=e909]:
+                  - img [ref=e911]:
+                    - link [ref=e912] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e914]:
+                    - link "Al Madina Hypermarket Al Madina Hyperm... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-madina-hypermarket-1202
+                      - generic:
+                        - img "Al Madina Hypermarket"
+                      - generic:
+                        - paragraph: Al Madina Hyperm... 0 flyers
+                - heading "Al Madina Hypermarket" [level=4] [ref=e916]
+              - generic [ref=e919]:
+                - generic [ref=e920]:
+                  - img [ref=e922]:
+                    - link [ref=e923] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e925]:
+                    - link "Seven Emirates Supermarket Seven Emirates S... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/seven-emirates-supermarket-2396
+                      - generic:
+                        - img "Seven Emirates Supermarket"
+                      - generic:
+                        - paragraph: Seven Emirates S... 0 flyers
+                - heading "Seven Emirates Supermarket" [level=4] [ref=e927]
+              - generic [ref=e930]:
+                - generic [ref=e931]:
+                  - img [ref=e933]:
+                    - link [ref=e934] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e936]:
+                    - link "Pasons Hypermarket Pasons Hypermark... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/pasons-hypermarket-2446
+                      - generic:
+                        - img "Pasons Hypermarket"
+                      - generic:
+                        - paragraph: Pasons Hypermark... 0 flyers
+                - heading "Pasons Hypermarket" [level=4] [ref=e938]
+              - generic [ref=e941]:
+                - generic [ref=e942]:
+                  - img [ref=e944]:
+                    - link [ref=e945] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e947]:
+                    - link "Royal Gulf Hypermarket Royal Gulf Hyper... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/royal-gulf-hypermarket-2395
+                      - generic:
+                        - img "Royal Gulf Hypermarket"
+                      - generic:
+                        - paragraph: Royal Gulf Hyper... 0 flyers
+                - heading "Royal Gulf Hypermarket" [level=4] [ref=e949]
+              - generic [ref=e952]:
+                - generic [ref=e953]:
+                  - img [ref=e955]:
+                    - link [ref=e956] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e958]:
+                    - link "Baniyas Spike Baniyas Spike 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/baniyas-spike-2391
+                      - generic:
+                        - img "Baniyas Spike"
+                      - generic:
+                        - paragraph: Baniyas Spike 0 flyers
+                - heading "Baniyas Spike" [level=4] [ref=e960]
+              - generic [ref=e963]:
+                - generic [ref=e964]:
+                  - img [ref=e966]:
+                    - link [ref=e967] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e969]:
+                    - link "Al Mushrif Cooperative Society Al Mushrif Coope... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-mushrif-cooperative-society-1637
+                      - generic:
+                        - img "Al Mushrif Cooperative Society"
+                      - generic:
+                        - paragraph: Al Mushrif Coope... 0 flyers
+                - heading "Al Mushrif Cooperative Society" [level=4] [ref=e971]
+              - generic [ref=e974]:
+                - generic [ref=e975]:
+                  - img [ref=e977]:
+                    - link [ref=e978] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e980]:
+                    - link "Select Market Select Market 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/select-market-3445
+                      - generic:
+                        - img "Select Market"
+                      - generic:
+                        - paragraph: Select Market 0 flyers
+                - heading "Select Market" [level=4] [ref=e982]
+              - generic [ref=e985]:
+                - generic [ref=e986]:
+                  - img [ref=e988]:
+                    - link [ref=e989] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e991]:
+                    - link "Al Safa Supermarket Al Safa Supermar... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/al-safa-supermarket-3451
+                      - generic:
+                        - img "Al Safa Supermarket"
+                      - generic:
+                        - paragraph: Al Safa Supermar... 0 flyers
+                - heading "Al Safa Supermarket" [level=4] [ref=e993]
+              - generic [ref=e996]:
+                - generic [ref=e997]:
+                  - img [ref=e999]:
+                    - link [ref=e1000] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1002]:
+                    - link "Parco Hypermarkets Parco Hypermarke... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/parco-hypermarkets-1205
+                      - generic:
+                        - img "Parco Hypermarkets"
+                      - generic:
+                        - paragraph: Parco Hypermarke... 0 flyers
+                - heading "Parco Hypermarkets" [level=4] [ref=e1004]
+              - generic [ref=e1007]:
+                - generic [ref=e1008]:
+                  - img [ref=e1010]:
+                    - link [ref=e1011] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1013]:
+                    - link "Lulu LOT Lulu LOT 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/lulu-lot-3498
+                      - generic:
+                        - img "Lulu LOT"
+                      - generic:
+                        - paragraph: Lulu LOT 0 flyers
+                - heading "Lulu LOT" [level=4] [ref=e1015]
+              - generic [ref=e1018]:
+                - generic [ref=e1019]:
+                  - img [ref=e1021]:
+                    - link [ref=e1022] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1024]:
+                    - link "Jaleel Cash & Carry Jaleel Cash & Ca... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/jaleel-cash-carry-3190
+                      - generic:
+                        - img "Jaleel Cash & Carry"
+                      - generic:
+                        - paragraph: Jaleel Cash & Ca... 0 flyers
+                - heading "Jaleel Cash & Carry" [level=4] [ref=e1026]
+              - generic [ref=e1029]:
+                - generic [ref=e1030]:
+                  - img [ref=e1032]:
+                    - link [ref=e1033] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1035]:
+                    - link "Grand Mart Supermarket Grand Mart Super... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/grand-mart-supermarket-1903
+                      - generic:
+                        - img "Grand Mart Supermarket"
+                      - generic:
+                        - paragraph: Grand Mart Super... 0 flyers
+                - heading "Grand Mart Supermarket" [level=4] [ref=e1037]
+              - generic [ref=e1040]:
+                - generic [ref=e1041]:
+                  - img [ref=e1043]:
+                    - link [ref=e1044] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1046]:
+                    - link "Grandiose Supermarket Grandiose Superm... 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/grandiose-supermarket-1354
+                      - generic:
+                        - img "Grandiose Supermarket"
+                      - generic:
+                        - paragraph: Grandiose Superm... 0 flyers
+                - heading "Grandiose Supermarket" [level=4] [ref=e1048]
+              - generic [ref=e1051]:
+                - generic [ref=e1052]:
+                  - img [ref=e1054]:
+                    - link [ref=e1055] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1057]:
+                    - link "EROS EROS 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/eros-1627
+                      - generic:
+                        - img "EROS"
+                      - generic:
+                        - paragraph: EROS 0 flyers
+                - heading "EROS" [level=4] [ref=e1059]
+              - generic [ref=e1062]:
+                - generic [ref=e1063]:
+                  - img [ref=e1065]:
+                    - link [ref=e1066] [cursor=pointer]:
+                      - /url: javascript:void(0)
+                  - generic [ref=e1068]:
+                    - link "Danube Home Danube Home 0 flyers":
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/danube-home-1697
+                      - generic:
+                        - img "Danube Home"
+                      - generic:
+                        - paragraph: Danube Home 0 flyers
+                - heading "Danube Home" [level=4] [ref=e1070]
+            - link "View More" [ref=e1072] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+        - generic [ref=e1075]:
+          - heading "Abu Dhabi Offers" [level=2] [ref=e1077]
+          - generic [ref=e1082]:
+            - generic [ref=e1090]:
+              - list:
+                - listitem [ref=e1091]:
+                  - generic [ref=e1092]:
+                    - img "LuluHuawei Smart Watch Offers" [ref=e1097]
+                    - generic [ref=e1098]:
+                      - heading "Lulu Huawei Smart Watch Offers" [level=4] [ref=e1100]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1101]:
+                  - generic [ref=e1102]:
+                    - img "MARK & SAVEApple Mobile Offers" [ref=e1107]
+                    - generic [ref=e1108]:
+                      - heading "MARK & SAVE Apple Mobile Offers" [level=4] [ref=e1110]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1111]:
+                  - generic [ref=e1112]:
+                    - img "LuluHuawei Smart Watch Offers" [ref=e1117]
+                    - generic [ref=e1118]:
+                      - heading "Lulu Huawei Smart Watch Offers" [level=4] [ref=e1120]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1121]:
+                  - generic [ref=e1122]:
+                    - img "LuluHuawei Mobile Offers" [ref=e1127]
+                    - generic [ref=e1128]:
+                      - heading "Lulu Huawei Mobile Offers" [level=4] [ref=e1130]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1131]:
+                  - generic [ref=e1132]:
+                    - img "LuluHuawei Earphone Buds Offers" [ref=e1137]
+                    - generic [ref=e1138]:
+                      - heading "Lulu Huawei Earphone Buds Offers" [level=4] [ref=e1140]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1141]:
+                  - generic [ref=e1142]:
+                    - img "Abu Dhabi CoopApple Mobile Offers" [ref=e1147]
+                    - generic [ref=e1148]:
+                      - heading "Abu Dhabi Coop Apple Mobile Offers" [level=4] [ref=e1150]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1151]:
+                  - generic [ref=e1152]:
+                    - img "KM tradingSamsung Mobile Offers" [ref=e1157]
+                    - generic [ref=e1158]:
+                      - heading "KM trading Samsung Mobile Offers" [level=4] [ref=e1160]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1161]:
+                  - generic [ref=e1162]:
+                    - img "CarrefourSamsung Mobile Offers" [ref=e1167]
+                    - generic [ref=e1168]:
+                      - heading "Carrefour Samsung Mobile Offers" [level=4] [ref=e1170]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1171]:
+                  - generic [ref=e1172]:
+                    - img "LuluHuawei Earphone Buds Offers" [ref=e1177]
+                    - generic [ref=e1178]:
+                      - heading "Lulu Huawei Earphone Buds Offers" [level=4] [ref=e1180]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1181]:
+                  - generic [ref=e1182]:
+                    - img "LuluSamsung Mobile Offers" [ref=e1187]
+                    - generic [ref=e1188]:
+                      - heading "Lulu Samsung Mobile Offers" [level=4] [ref=e1190]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1191]:
+                  - generic [ref=e1192]:
+                    - img "LuluSamsung Tablet Offers" [ref=e1197]
+                    - generic [ref=e1198]:
+                      - heading "Lulu Samsung Tablet Offers" [level=4] [ref=e1200]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1201]:
+                  - generic [ref=e1202]:
+                    - img "EmaxApple Mobile Offers" [ref=e1207]
+                    - generic [ref=e1208]:
+                      - heading "Emax Apple Mobile Offers" [level=4] [ref=e1210]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1211]:
+                  - generic [ref=e1212]:
+                    - img "MARK & SAVEApple Mobile Offers" [ref=e1217]
+                    - generic [ref=e1218]:
+                      - heading "MARK & SAVE Apple Mobile Offers" [level=4] [ref=e1220]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1221]:
+                  - generic [ref=e1222]:
+                    - img "EmaxSamsung Mobile Charger Offers" [ref=e1227]
+                    - generic [ref=e1228]:
+                      - heading "Emax Samsung Mobile Charger Offers" [level=4] [ref=e1230]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1231]:
+                  - generic [ref=e1232]:
+                    - img "CarrefourHuawei Tablet Offers" [ref=e1237]
+                    - generic [ref=e1238]:
+                      - heading "Carrefour Huawei Tablet Offers" [level=4] [ref=e1240]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1241]:
+                  - generic [ref=e1242]:
+                    - img "EmaxApple Mobile Offers" [ref=e1247]
+                    - generic [ref=e1248]:
+                      - heading "Emax Apple Mobile Offers" [level=4] [ref=e1250]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1251]:
+                  - generic [ref=e1252]:
+                    - img "LuluHuawei Tablet Offers" [ref=e1257]
+                    - generic [ref=e1258]:
+                      - heading "Lulu Huawei Tablet Offers" [level=4] [ref=e1260]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1261]:
+                  - generic [ref=e1262]:
+                    - img "LuluSamsung Refrigerator/Fridge Offers" [ref=e1267]
+                    - generic [ref=e1268]:
+                      - heading "Lulu Samsung Refrigerator/Fridge Offers" [level=4] [ref=e1270]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1271]:
+                  - generic [ref=e1272]:
+                    - img "KM tradingSamsung Mobile Offers" [ref=e1277]
+                    - generic [ref=e1278]:
+                      - heading "KM trading Samsung Mobile Offers" [level=4] [ref=e1280]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1281]:
+                  - generic [ref=e1282]:
+                    - img "EmaxSamsung Mobile Offers" [ref=e1287]
+                    - generic [ref=e1288]:
+                      - heading "Emax Samsung Mobile Offers" [level=4] [ref=e1290]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1291]:
+                  - generic [ref=e1292]:
+                    - img "Jarir BookstoreApple Mobile Offers" [ref=e1297]
+                    - generic [ref=e1298]:
+                      - heading "Jarir Bookstore Apple Mobile Offers" [level=4] [ref=e1300]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1301]:
+                  - generic [ref=e1302]:
+                    - img "CarrefourHuawei Mobile Offers" [ref=e1307]
+                    - generic [ref=e1308]:
+                      - heading "Carrefour Huawei Mobile Offers" [level=4] [ref=e1310]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1311]:
+                  - generic [ref=e1312]:
+                    - img "sharaf dgApple Mobile Offers" [ref=e1317]
+                    - generic [ref=e1318]:
+                      - heading "sharaf dg Apple Mobile Offers" [level=4] [ref=e1320]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1321]:
+                  - generic [ref=e1322]:
+                    - img "SafeerSamsung Vacuum Cleaner Offers" [ref=e1327]
+                    - generic [ref=e1328]:
+                      - heading "Safeer Samsung Vacuum Cleaner Offers" [level=4] [ref=e1330]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1331]:
+                  - generic [ref=e1332]:
+                    - img "sharaf dgSamsung Mobile Offers" [ref=e1337]
+                    - generic [ref=e1338]:
+                      - heading "sharaf dg Samsung Mobile Offers" [level=4] [ref=e1340]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1341]:
+                  - generic [ref=e1342]:
+                    - img "sharaf dgSamsung Mobile Offers" [ref=e1347]
+                    - generic [ref=e1348]:
+                      - heading "sharaf dg Samsung Mobile Offers" [level=4] [ref=e1350]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1351]:
+                  - generic [ref=e1352]:
+                    - img "KM tradingSamsung Mobile Offers" [ref=e1357]
+                    - generic [ref=e1358]:
+                      - heading "KM trading Samsung Mobile Offers" [level=4] [ref=e1360]
+                      - generic:
+                        - img "Open PopUp"
+                - listitem [ref=e1361]:
+                  - generic [ref=e1362]:
+                    - img "Abu Dhabi CoopSamsung Mobile Offers" [ref=e1367]
+                    - generic [ref=e1368]:
+                      - heading "Abu Dhabi Coop Samsung Mobile Offers" [level=4] [ref=e1370]
+                      - generic:
+                        - img "Open PopUp"
+            - link "View More" [ref=e1372] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=e1374]:
+          - heading "Categories" [level=2] [ref=e1376]
+          - generic [ref=e1377]:
+            - generic [ref=e1378]:
+              - link "Electronics 1134 offers Electronics Tv, Mobile, Laptop" [ref=e1380] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/electronics-13
+                - generic [ref=e1382]:
+                  - img "Electronics" [ref=e1384]
+                  - generic [ref=e1385]:
+                    - generic [ref=e1386]: 1134 offers
+                    - generic [ref=e1387]: Electronics
+                    - generic [ref=e1388]: Tv, Mobile, Laptop
+              - link "Grocery 968 offers Grocery Rice, Oil, Pasta" [ref=e1390] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/grocery-6
+                - generic [ref=e1392]:
+                  - img "Grocery" [ref=e1394]
+                  - generic [ref=e1395]:
+                    - generic [ref=e1396]: 968 offers
+                    - generic [ref=e1397]: Grocery
+                    - generic [ref=e1398]: Rice, Oil, Pasta
+              - link "Fruits & Vegetables 405 offers Fruits & Vegetables Apple, Potato, Dates" [ref=e1400] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/fruits-vegetables-1
+                - generic [ref=e1402]:
+                  - img "Fruits & Vegetables" [ref=e1404]
+                  - generic [ref=e1405]:
+                    - generic [ref=e1406]: 405 offers
+                    - generic [ref=e1407]: Fruits & Vegetables
+                    - generic [ref=e1408]: Apple, Potato, Dates
+              - link "Dairy 357 offers Dairy Milk, Cheese, Laban" [ref=e1410] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/dairy-4
+                - generic [ref=e1412]:
+                  - img "Dairy" [ref=e1414]
+                  - generic [ref=e1415]:
+                    - generic [ref=e1416]: 357 offers
+                    - generic [ref=e1417]: Dairy
+                    - generic [ref=e1418]: Milk, Cheese, Laban
+              - link "Meat & Fish 266 offers Meat & Fish Chicken, Lamb, Fish" [ref=e1420] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/meat-fish-2
+                - generic [ref=e1422]:
+                  - img "Meat & Fish" [ref=e1424]
+                  - generic [ref=e1425]:
+                    - generic [ref=e1426]: 266 offers
+                    - generic [ref=e1427]: Meat & Fish
+                    - generic [ref=e1428]: Chicken, Lamb, Fish
+              - link "Frozen Foods 414 offers Frozen Foods Frozen Meat, Ice cream" [ref=e1430] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/frozen-foods-5
+                - generic [ref=e1432]:
+                  - img "Frozen Foods" [ref=e1434]
+                  - generic [ref=e1435]:
+                    - generic [ref=e1436]: 414 offers
+                    - generic [ref=e1437]: Frozen Foods
+                    - generic [ref=e1438]: Frozen Meat, Ice cream
+              - link "Confectionary, Snacks 395 offers Confectionary, Snacks Chocolate, Chips" [ref=e1440] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/confectionary-snacks-7
+                - generic [ref=e1442]:
+                  - img "Confectionary, Snacks" [ref=e1444]
+                  - generic [ref=e1445]:
+                    - generic [ref=e1446]: 395 offers
+                    - generic [ref=e1447]: Confectionary, Snacks
+                    - generic [ref=e1448]: Chocolate, Chips
+              - link "Health & Beauty 1532 offers Health & Beauty Soap, Cream, Shampoo" [ref=e1450] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/health-beauty-9
+                - generic [ref=e1452]:
+                  - img "Health & Beauty" [ref=e1454]
+                  - generic [ref=e1455]:
+                    - generic [ref=e1456]: 1532 offers
+                    - generic [ref=e1457]: Health & Beauty
+                    - generic [ref=e1458]: Soap, Cream, Shampoo
+              - link "Beverages 317 offers Beverages Cola, Juice, Tea" [ref=e1460] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/beverages-8
+                - generic [ref=e1462]:
+                  - img "Beverages" [ref=e1464]
+                  - generic [ref=e1465]:
+                    - generic [ref=e1466]: 317 offers
+                    - generic [ref=e1467]: Beverages
+                    - generic [ref=e1468]: Cola, Juice, Tea
+              - link "Bakery 212 offers Bakery Bread, Cake, Pastry" [ref=e1470] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/bakery-3
+                - generic [ref=e1472]:
+                  - img "Bakery" [ref=e1474]
+                  - generic [ref=e1475]:
+                    - generic [ref=e1476]: 212 offers
+                    - generic [ref=e1477]: Bakery
+                    - generic [ref=e1478]: Bread, Cake, Pastry
+              - link "Laundry & Cleaning 373 offers Laundry & Cleaning Detergent, Cleaners" [ref=e1480] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/laundry-cleaning-10
+                - generic [ref=e1482]:
+                  - img "Laundry & Cleaning" [ref=e1484]
+                  - generic [ref=e1485]:
+                    - generic [ref=e1486]: 373 offers
+                    - generic [ref=e1487]: Laundry & Cleaning
+                    - generic [ref=e1488]: Detergent, Cleaners
+              - link "Paper & Disposables 222 offers Paper & Disposables Tissues, Foils" [ref=e1490] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/paper-disposables-11
+                - generic [ref=e1492]:
+                  - img "Paper & Disposables" [ref=e1494]
+                  - generic [ref=e1495]:
+                    - generic [ref=e1496]: 222 offers
+                    - generic [ref=e1497]: Paper & Disposables
+                    - generic [ref=e1498]: Tissues, Foils
+              - link "Baby & Mom 185 offers Baby & Mom Baby Food, Diapers" [ref=e1500] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/baby-mom-12
+                - generic [ref=e1502]:
+                  - img "Baby & Mom" [ref=e1504]
+                  - generic [ref=e1505]:
+                    - generic [ref=e1506]: 185 offers
+                    - generic [ref=e1507]: Baby & Mom
+                    - generic [ref=e1508]: Baby Food, Diapers
+              - link "Home, Furniture, Pets 1478 offers Home, Furniture, Pets Cookware, Dining" [ref=e1510] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/home-furniture-pets-14
+                - generic [ref=e1512]:
+                  - img "Home, Furniture, Pets" [ref=e1514]
+                  - generic [ref=e1515]:
+                    - generic [ref=e1516]: 1478 offers
+                    - generic [ref=e1517]: Home, Furniture, Pets
+                    - generic [ref=e1518]: Cookware, Dining
+              - link "Clothing & Footwear 350 offers Clothing & Footwear Shirt, Pants, Shoes" [ref=e1520] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/clothing-footwear-15
+                - generic [ref=e1522]:
+                  - img "Clothing & Footwear" [ref=e1524]
+                  - generic [ref=e1525]:
+                    - generic [ref=e1526]: 350 offers
+                    - generic [ref=e1527]: Clothing & Footwear
+                    - generic [ref=e1528]: Shirt, Pants, Shoes
+            - link "View More" [ref=e1530] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+      - generic [ref=e1532]:
+        - generic [ref=e1535]:
+          - generic [ref=e1536]:
+            - term [ref=e1537]: My Account
+            - definition [ref=e1538]:
+              - link "Login" [ref=e1539] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=e1540]:
+              - link "Shopping list" [ref=e1541] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=e1542]:
+              - link "My Offers" [ref=e1543] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=e1544]:
+            - term [ref=e1545]: QUICK LINKS
+            - definition [ref=e1546]:
+              - link "Retailers" [ref=e1547] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=e1548]:
+              - link "Categories" [ref=e1549] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=e1550]:
+              - link "Offers" [ref=e1551] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=e1552]:
+              - link "Coupons & Deals" [ref=e1553] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=e1554]:
+            - term [ref=e1555]: INFORMATION
+            - definition [ref=e1556]:
+              - link "How to use Clicflyer" [ref=e1557] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=e1558]:
+              - link "FAQ" [ref=e1559] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=e1560]:
+              - link "Terms and Conditions" [ref=e1561] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=e1562]:
+              - link "Privacy Policy" [ref=e1563] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=e1564]:
+            - term [ref=e1565]: Contact Us
+            - definition [ref=e1566]:
+              - link "support@clicflyer.com" [ref=e1567] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=e1568]:
+              - link "Become a Partner" [ref=e1569] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=e1570]:
+            - term [ref=e1571]: Get App
+            - definition [ref=e1572]:
+              - list [ref=e1573]:
+                - listitem:
+                  - link "Google Play Store":
+                    - /url: javascript:void(0);
+                    - img "Google Play Store"
+                - listitem:
+                  - link "IOS App Store":
+                    - /url: javascript:void(0);
+                    - img "IOS App Store"
+            - term [ref=e1574]: Social Media
+            - definition [ref=e1575]:
+              - list [ref=e1576]:
+                - listitem [ref=e1577]:
+                  - link "Instagram":
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram"
+                - listitem [ref=e1578]:
+                  - link "Facebook":
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook"
+                - listitem [ref=e1579]:
+                  - link "LinkedIn":
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn"
+                - listitem [ref=e1580]:
+                  - link "Youtube":
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube"
+        - generic [ref=e1583]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=e1584] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

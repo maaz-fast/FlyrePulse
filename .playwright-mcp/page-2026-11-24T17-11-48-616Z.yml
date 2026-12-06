@@ -1,0 +1,347 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e2]:
+    - banner [ref=f17e3]:
+      - generic [ref=f17e4]:
+        - generic [ref=f17e7]:
+          - generic [ref=f17e8]:
+            - generic:
+              - generic:
+                - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=f17e11] [cursor=pointer]':
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e12]:
+                    - img "United Arab Emirates" [ref=f17e13]
+                    - generic [ref=f17e14]: "United Arab Emirates :"
+                    - generic [ref=f17e15]: Abu Dhabi
+                    - generic [ref=f17e16]: 
+                - link "English " [ref=f17e19] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e20]: English
+                  - generic [ref=f17e21]: 
+          - generic [ref=f17e23]:
+            - generic [ref=f17e24]:
+              - link "Login" [ref=f17e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - text: OR
+              - link "Register" [ref=f17e26] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - link "Shopping list" [ref=f17e28] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "My Offers" [ref=f17e33] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - navigation [ref=f17e36]:
+          - generic [ref=f17e39]:
+            - generic [ref=f17e40]:
+              - generic [ref=f17e41]: 
+              - link [ref=f17e45] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - img "Clicflyer Logo" [ref=f17e46]
+              - generic [ref=f17e48]:
+                - textbox "Search for Product & Brands" [ref=f17e49]
+                - generic [aria-hidden] [ref=f17e51] [cursor=pointer]: 
+                - button "" [ref=f17e52] [cursor=pointer]
+            - generic:              
+    - generic [ref=f17e54]:
+      - generic [ref=f17e55]:
+        - generic [ref=f17e58]:
+          - link "Retailers" [ref=f17e59] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+          - img "Separator" [ref=f17e61]
+          - text: Carrefour Hyper
+        - generic [ref=f17e62]:
+          - generic [ref=f17e64]:
+            - heading "Carrefour Offers Today in Abu Dhabi, UAE" [level=1] [ref=f17e66]
+            - img "Carrefour Hyper" [ref=f17e68]
+          - list [ref=f17e71]:
+            - listitem [ref=f17e72] [cursor=pointer]:
+              - generic [ref=f17e73]: Deals
+            - listitem [ref=f17e74] [cursor=pointer]:
+              - generic [ref=f17e75]: Offers
+            - listitem [ref=f17e76] [cursor=pointer]:
+              - generic [ref=f17e77]: Stores
+          - generic [ref=f17e78]:
+            - heading "Carrefour Hyper Deals and Promotions" [level=2] [ref=f17e80]
+            - generic [ref=f17e96]:
+              - list:
+                - listitem [ref=f17e97]:
+                  - generic [ref=f17e100]:
+                    - link [ref=f17e101] [cursor=pointer]:
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/flyers/carrefour-hyper-national-day-offers-495073
+                      - generic [ref=f17e102]:
+                        - img "Carrefour Hyper National Day OffersOffer(s)" [ref=f17e103]
+                        - generic [ref=f17e104]: 500K + Views
+                    - generic [ref=f17e108]:
+                      - generic "Carrefour Hyper National Day Offers" [ref=f17e109]
+                      - generic [ref=f17e110]: Carrefour Offers Valid Till Dec 03, 2026
+                - listitem [ref=f17e111]:
+                  - generic [ref=f17e114]:
+                    - link [ref=f17e115] [cursor=pointer]:
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/flyers/carrefour-every-day-beauty-offers-495071
+                      - generic [ref=f17e116]:
+                        - img "Carrefour Every Day Beauty OffersOffer(s)" [ref=f17e117]
+                        - generic [ref=f17e118]: 250K + Views
+                    - generic [ref=f17e122]:
+                      - generic "Carrefour Every Day Beauty Offers" [ref=f17e123]
+                      - generic [ref=f17e124]: Carrefour Offers Valid Till Dec 03, 2026
+                - listitem [ref=f17e125]:
+                  - generic [ref=f17e128]:
+                    - link [ref=f17e129] [cursor=pointer]:
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/flyers/carrefour-festive-offers-490904
+                      - generic [ref=f17e130]:
+                        - img "Carrefour Festive OffersOffer(s)" [ref=f17e131]
+                        - generic [ref=f17e132]: 100K + Views
+                    - generic [ref=f17e136]:
+                      - generic "Carrefour Festive Offers" [ref=f17e137]
+                      - generic [ref=f17e138]: Carrefour Offers Valid Till Dec 25, 2026
+            - heading "Carrefour Hyper Offers" [level=2] [ref=f17e140]
+            - generic [ref=f17e154]:
+              - list [ref=f17e155]:
+                - listitem [ref=f17e156]:
+                  - generic [ref=f17e157]:
+                    - img "CarrefourNestle Nescafe Instant Coffee Powder Offers" [ref=f17e162]
+                    - generic [ref=f17e163]:
+                      - heading "Carrefour Nestle Nescafe Instant Coffee Powder Offers" [level=4] [ref=f17e165]
+                      - img "Open PopUp" [ref=f17e167]
+                - listitem [ref=f17e168]:
+                  - generic [ref=f17e169]:
+                    - img "CarrefourCadbury Dairy Milk Chocolate Tablet/Block Offers" [ref=f17e174]
+                    - generic [ref=f17e175]:
+                      - heading "Carrefour Cadbury Dairy Milk Chocolate Tablet/Block Offers" [level=4] [ref=f17e177]
+                      - img "Open PopUp" [ref=f17e179]
+                - listitem [ref=f17e180]:
+                  - generic [ref=f17e181]:
+                    - img "CarrefourXiaomi Redmi Mobile Offers" [ref=f17e186]
+                    - generic [ref=f17e187]:
+                      - heading "Carrefour Xiaomi Redmi Mobile Offers" [level=4] [ref=f17e189]
+                      - img "Open PopUp" [ref=f17e191]
+                - listitem [ref=f17e192]:
+                  - generic [ref=f17e193]:
+                    - img "CarrefourDove Soap Bar Offers" [ref=f17e198]
+                    - generic [ref=f17e199]:
+                      - heading "Carrefour Dove Soap Bar Offers" [level=4] [ref=f17e201]
+                      - img "Open PopUp" [ref=f17e203]
+                - listitem [ref=f17e204]:
+                  - generic [ref=f17e205]:
+                    - img "CarrefourMasafi Regular/Drinking Water Offers" [ref=f17e210]
+                    - generic [ref=f17e211]:
+                      - heading "Carrefour Masafi Regular/Drinking Water Offers" [level=4] [ref=f17e213]
+                      - img "Open PopUp" [ref=f17e215]
+                - listitem [ref=f17e216]:
+                  - generic [ref=f17e217]:
+                    - img "CarrefourCarrefour Facial Tissue Offers" [ref=f17e222]
+                    - generic [ref=f17e223]:
+                      - heading "Carrefour Carrefour Facial Tissue Offers" [level=4] [ref=f17e225]
+                      - img "Open PopUp" [ref=f17e227]
+                - listitem [ref=f17e228]:
+                  - generic [ref=f17e229]:
+                    - img "CarrefourLenovo Laptop Offers" [ref=f17e234]
+                    - generic [ref=f17e235]:
+                      - heading "Carrefour Lenovo Laptop Offers" [level=4] [ref=f17e237]
+                      - img "Open PopUp" [ref=f17e239]
+                - listitem [ref=f17e240]:
+                  - generic [ref=f17e241]:
+                    - img "CarrefourFarm Fresh Whole Chicken-Frozen Offers" [ref=f17e246]
+                    - generic [ref=f17e247]:
+                      - heading "Carrefour Farm Fresh Whole Chicken-Frozen Offers" [level=4] [ref=f17e249]
+                      - img "Open PopUp" [ref=f17e251]
+                - listitem [ref=f17e252]:
+                  - generic [ref=f17e253]:
+                    - img "CarrefourAl Areesh Chicken Breast-Frozen Offers" [ref=f17e258]
+                    - generic [ref=f17e259]:
+                      - heading "Carrefour Al Areesh Chicken Breast-Frozen Offers" [level=4] [ref=f17e261]
+                      - img "Open PopUp" [ref=f17e263]
+                - listitem [ref=f17e264]:
+                  - generic [ref=f17e265]:
+                    - img "Carrefour Buffalo Cubes-Fresh Offers" [ref=f17e270]
+                    - generic [ref=f17e271]:
+                      - heading "Carrefour Buffalo Cubes-Fresh Offers" [level=4] [ref=f17e273]
+                      - img "Open PopUp" [ref=f17e275]
+                - listitem [ref=f17e276]:
+                  - generic [ref=f17e277]:
+                    - img "CarrefourIndia Gate White Rice Offers" [ref=f17e282]
+                    - generic [ref=f17e283]:
+                      - heading "Carrefour India Gate White Rice Offers" [level=4] [ref=f17e285]
+                      - img "Open PopUp" [ref=f17e287]
+                - listitem [ref=f17e288]:
+                  - generic [ref=f17e289]:
+                    - img "CarrefourQualiko Whole Chicken-Frozen Offers" [ref=f17e294]
+                    - generic [ref=f17e295]:
+                      - heading "Carrefour Qualiko Whole Chicken-Frozen Offers" [level=4] [ref=f17e297]
+                      - img "Open PopUp" [ref=f17e299]
+                - listitem [ref=f17e300]:
+                  - generic [ref=f17e301]:
+                    - img "CarrefourLux Soap Bar Offers" [ref=f17e306]
+                    - generic [ref=f17e307]:
+                      - heading "Carrefour Lux Soap Bar Offers" [level=4] [ref=f17e309]
+                      - img "Open PopUp" [ref=f17e311]
+                - listitem [ref=f17e312]:
+                  - generic [ref=f17e313]:
+                    - img "CarrefourAl Baker Whole Wheat Flour (Atta) Offers" [ref=f17e318]
+                    - generic [ref=f17e319]:
+                      - heading "Carrefour Al Baker Whole Wheat Flour (Atta) Offers" [level=4] [ref=f17e321]
+                      - img "Open PopUp" [ref=f17e323]
+              - button ">" [ref=f17e324] [cursor=pointer]
+            - generic [ref=f17e325]: View More
+            - heading "Carrefour Hyper Locations in Abu Dhabi" [level=2] [ref=f17e328]
+            - generic [ref=f17e335]:
+              - generic [ref=f17e338]:
+                - link " Carrefour Marina Mall Marina Mall,Abu Dhabi" [ref=f17e342] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e343]: 
+                  - heading "Carrefour Marina Mall" [level=3] [ref=f17e345]
+                  - paragraph [ref=f17e346]: Marina Mall,Abu Dhabi
+                - link " Carrefour Reem Mall Abdullah Omran Taryam St - Al Zawiyah St - Tamouh - Abu Dhabi - United Arab Emirates" [ref=f17e350] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e351]: 
+                  - heading "Carrefour Reem Mall" [level=3] [ref=f17e353]
+                  - paragraph [ref=f17e354]: Abdullah Omran Taryam St - Al Zawiyah St - Tamouh - Abu Dhabi - United Arab Emirates
+                - link " Carrefour Airport Airport Road,Abu Dhabi" [ref=f17e358] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e359]: 
+                  - heading "Carrefour Airport" [level=3] [ref=f17e361]
+                  - paragraph [ref=f17e362]: Airport Road,Abu Dhabi
+                - link " Carrefour Dalma Mall Dalma Mall,Abu Dhabi" [ref=f17e366] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e367]: 
+                  - heading "Carrefour Dalma Mall" [level=3] [ref=f17e369]
+                  - paragraph [ref=f17e370]: Dalma Mall,Abu Dhabi
+                - link " Carrefour Baniyas Baniyas,Abu Dhabi" [ref=f17e374] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e375]: 
+                  - heading "Carrefour Baniyas" [level=3] [ref=f17e377]
+                  - paragraph [ref=f17e378]: Baniyas,Abu Dhabi
+                - link " Carrefour My City Centre, Masdar Khalifa City - Abu Dhabi - United Arab Emirates" [ref=f17e382] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e383]: 
+                  - heading "Carrefour My City Centre, Masdar" [level=3] [ref=f17e385]
+                  - paragraph [ref=f17e386]: Khalifa City - Abu Dhabi - United Arab Emirates
+                - link " Carrefour - Yas mall Yas mall - شارع القناة - Yas Island - YS1 - Abu Dhabi - United Arab Emirates" [ref=f17e390] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e391]: 
+                  - heading "Carrefour - Yas mall" [level=3] [ref=f17e393]
+                  - paragraph [ref=f17e394]: Yas mall - شارع القناة - Yas Island - YS1 - Abu Dhabi - United Arab Emirates
+                - link " Carrefour Deerfields Deerfields, abu dhabi" [ref=f17e398] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f17e399]: 
+                  - heading "Carrefour Deerfields" [level=3] [ref=f17e401]
+                  - paragraph [ref=f17e402]: Deerfields, abu dhabi
+              - iframe [ref=f17e407]
+            - generic [ref=f17e408]:
+              - heading "Carrefour Market Offers with Clicflyer" [level=2] [ref=f17e410]
+              - generic [ref=f17e411]:
+                - paragraph [ref=f17e412]:
+                  - text: Looking for exclusive Carrefour Offers Today in Abu Dhabi, United Arab Emirates? Do not look any further! Clicflyer is here to provide you with the best offers and prices on a weekly basis.
+                  - generic [ref=f17e414]:
+                    - text: Read more
+                    - generic [aria-hidden] [ref=f17e415]: 
+                - paragraph: 
+                - paragraph
+              - heading "Frequently Asked Questions (FAQ)" [level=2] [ref=f17e417]
+              - generic [ref=f17e419]:
+                - heading [level=3] [ref=f17e422]:
+                  - link "Are there any special offers on mobiles at Carrefour Hyper?" [ref=f17e423] [cursor=pointer]:
+                    - /url: "#collapseOne"
+                    - text: Are there any special offers on mobiles at Carrefour Hyper?
+                    - generic [aria-hidden] [ref=f17e424]: 
+                - heading [level=3] [ref=f17e427]:
+                  - link "Can I get an online Carrefour Hyper offer in Abu Dhabi near me?" [ref=f17e428] [cursor=pointer]:
+                    - /url: "#collapseTwo"
+                    - text: Can I get an online Carrefour Hyper offer in Abu Dhabi near me?
+                    - generic [aria-hidden] [ref=f17e429]: 
+                - heading [level=3] [ref=f17e432]:
+                  - link "What product categories of Carrefour Hyper Mall are applicable for Abu Dhabi offers today?" [ref=f17e433] [cursor=pointer]:
+                    - /url: "#collapseThree"
+                    - text: What product categories of Carrefour Hyper Mall are applicable for Abu Dhabi offers today?
+                    - generic [aria-hidden] [ref=f17e434]: 
+                - heading [level=3] [ref=f17e437]:
+                  - link "Where can I find Carrefour Hyper offers?" [ref=f17e438] [cursor=pointer]:
+                    - /url: "#collapseFour"
+                    - text: Where can I find Carrefour Hyper offers?
+                    - generic [aria-hidden] [ref=f17e439]: 
+      - generic [ref=f17e441]:
+        - generic [ref=f17e444]:
+          - generic [ref=f17e445]:
+            - term [ref=f17e446]: My Account
+            - definition [ref=f17e447]:
+              - link "Login" [ref=f17e448] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=f17e449]:
+              - link "Shopping list" [ref=f17e450] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=f17e451]:
+              - link "My Offers" [ref=f17e452] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f17e453]:
+            - term [ref=f17e454]: QUICK LINKS
+            - definition [ref=f17e455]:
+              - link "Retailers" [ref=f17e456] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=f17e457]:
+              - link "Categories" [ref=f17e458] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=f17e459]:
+              - link "Offers" [ref=f17e460] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=f17e461]:
+              - link "Coupons & Deals" [ref=f17e462] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=f17e463]:
+            - term [ref=f17e464]: INFORMATION
+            - definition [ref=f17e465]:
+              - link "How to use Clicflyer" [ref=f17e466] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=f17e467]:
+              - link "FAQ" [ref=f17e468] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=f17e469]:
+              - link "Terms and Conditions" [ref=f17e470] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=f17e471]:
+              - link "Privacy Policy" [ref=f17e472] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=f17e473]:
+            - term [ref=f17e474]: Contact Us
+            - definition [ref=f17e475]:
+              - link "support@clicflyer.com" [ref=f17e476] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=f17e477]:
+              - link "Become a Partner" [ref=f17e478] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=f17e479]:
+            - term [ref=f17e480]: Get App
+            - definition [ref=f17e481]:
+              - list [ref=f17e482]:
+                - listitem [ref=f17e483]:
+                  - link [ref=f17e484] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "Google Play Store" [ref=f17e485]
+                - listitem [ref=f17e486]:
+                  - link [ref=f17e487] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "IOS App Store" [ref=f17e488]
+            - term [ref=f17e489]: Social Media
+            - definition [ref=f17e490]:
+              - list [ref=f17e491]:
+                - listitem [ref=f17e492]:
+                  - link [ref=f17e493] [cursor=pointer]:
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram" [ref=f17e494]
+                - listitem [ref=f17e495]:
+                  - link "Facebook":
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook"
+                - listitem [ref=f17e496]:
+                  - link "LinkedIn":
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn"
+                - listitem [ref=f17e497]:
+                  - link "Youtube":
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube"
+        - generic [ref=f17e500]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=f17e501] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

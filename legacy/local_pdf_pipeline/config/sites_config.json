@@ -1,0 +1,48 @@
+{
+  "schedule": {
+    "morning_run": "09:00",
+    "evening_run": "18:00"
+  },
+  "target_sites": [
+    {
+      "site_id": "site_1",
+      "name": "Target Site 1",
+      "enabled": false,
+      "url": "https://example.com/promotions",
+      "download_selector": "a.pdf-download-link",
+      "notes": "Pending user URLs and selectors"
+    },
+    {
+      "site_id": "site_2",
+      "name": "Target Site 2",
+      "enabled": false,
+      "url": "https://example.com/promotions",
+      "download_selector": "a.pdf-download-link",
+      "notes": "Pending user URLs and selectors"
+    },
+    {
+      "site_id": "site_3",
+      "name": "Target Site 3",
+      "enabled": false,
+      "url": "https://example.com/promotions",
+      "download_selector": "a.pdf-download-link",
+      "notes": "Pending user URLs and selectors"
+    },
+    {
+      "site_id": "site_4",
+      "name": "Target Site 4",
+      "enabled": false,
+      "url": "https://example.com/promotions",
+      "download_selector": "a.pdf-download-link",
+      "notes": "Pending user URLs and selectors"
+    },
+    {
+      "site_id": "site_5",
+      "name": "Target Site 5",
+      "enabled": false,
+      "url": "https://example.com/promotions",
+      "download_selector": "a.pdf-download-link",
+      "notes": "Pending user URLs and selectors"
+    }
+  ]
+}

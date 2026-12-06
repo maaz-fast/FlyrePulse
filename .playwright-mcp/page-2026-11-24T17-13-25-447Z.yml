@@ -1,0 +1,254 @@
+- generic [active] [ref=f71e1]:
+  - generic [ref=f71e3]:
+    - generic [ref=f71e5]:
+      - heading "BIGmart Flyers" [level=1] [ref=f71e7]
+      - generic:
+        - generic:
+          - generic:
+            - generic [ref=f71e9]:
+              - link "×" [ref=f71e10] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - generic [ref=f71e11]: Filter By
+            - tablist [ref=f71e12]:
+              - tab "Categories" [ref=f71e13] [cursor=pointer]
+      - generic [ref=f71e15]:
+        - generic [ref=f71e16]:
+          - link [ref=f71e19] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - img "clicflyer" [ref=f71e20]
+          - generic [ref=f71e24]:
+            - generic [ref=f71e25]: Categories
+            - generic [ref=f71e26]:
+              - searchbox "Search" [ref=f71e27]
+              - generic [aria-hidden] [ref=f71e29] [cursor=pointer]: 
+            - generic [ref=f71e30]:
+              - link "Electronics" [ref=f71e33] [cursor=pointer]:
+                - /url: "#collapse-13"
+                - generic [aria-hidden] [ref=f71e34]: 
+                - text: Electronics
+              - link "Grocery" [ref=f71e37] [cursor=pointer]:
+                - /url: "#collapse-6"
+                - generic [aria-hidden] [ref=f71e38]: 
+                - text: Grocery
+              - link "Fruits & Vegetables" [ref=f71e41] [cursor=pointer]:
+                - /url: "#collapse-1"
+                - generic [aria-hidden] [ref=f71e42]: 
+                - text: Fruits & Vegetables
+              - link "Dairy" [ref=f71e45] [cursor=pointer]:
+                - /url: "#collapse-4"
+                - generic [aria-hidden] [ref=f71e46]: 
+                - text: Dairy
+              - link "Online Coupons" [ref=f71e49] [cursor=pointer]:
+                - /url: "#collapse-16"
+                - generic [aria-hidden] [ref=f71e50]: 
+                - text: Online Coupons
+              - link "Meat & Fish" [ref=f71e53] [cursor=pointer]:
+                - /url: "#collapse-2"
+                - generic [aria-hidden] [ref=f71e54]: 
+                - text: Meat & Fish
+              - link "Frozen Foods" [ref=f71e57] [cursor=pointer]:
+                - /url: "#collapse-5"
+                - generic [aria-hidden] [ref=f71e58]: 
+                - text: Frozen Foods
+              - link "Confectionary, Snacks" [ref=f71e61] [cursor=pointer]:
+                - /url: "#collapse-7"
+                - generic [aria-hidden] [ref=f71e62]: 
+                - text: Confectionary, Snacks
+              - link "Health & Beauty" [ref=f71e65] [cursor=pointer]:
+                - /url: "#collapse-9"
+                - generic [aria-hidden] [ref=f71e66]: 
+                - text: Health & Beauty
+              - link "Beverages" [ref=f71e69] [cursor=pointer]:
+                - /url: "#collapse-8"
+                - generic [aria-hidden] [ref=f71e70]: 
+                - text: Beverages
+              - link "Bakery" [ref=f71e73] [cursor=pointer]:
+                - /url: "#collapse-3"
+                - generic [aria-hidden] [ref=f71e74]: 
+                - text: Bakery
+              - link "Laundry & Cleaning" [ref=f71e77] [cursor=pointer]:
+                - /url: "#collapse-10"
+                - generic [aria-hidden] [ref=f71e78]: 
+                - text: Laundry & Cleaning
+              - link "Paper & Disposables" [ref=f71e81] [cursor=pointer]:
+                - /url: "#collapse-11"
+                - generic [aria-hidden] [ref=f71e82]: 
+                - text: Paper & Disposables
+              - link "Baby & Mom" [ref=f71e85] [cursor=pointer]:
+                - /url: "#collapse-12"
+                - generic [aria-hidden] [ref=f71e86]: 
+                - text: Baby & Mom
+              - link "Home, Furniture, Pets" [ref=f71e89] [cursor=pointer]:
+                - /url: "#collapse-14"
+                - generic [aria-hidden] [ref=f71e90]: 
+                - text: Home, Furniture, Pets
+              - link "Clothing & Footwear" [ref=f71e93] [cursor=pointer]:
+                - /url: "#collapse-15"
+                - generic [aria-hidden] [ref=f71e94]: 
+                - text: Clothing & Footwear
+        - generic [ref=f71e95]:
+          - list [ref=f71e98]:
+            - listitem:
+              - link "Bigmart The Big Winter Sale":
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/bigmart-2353
+                - img "Bigmart The Big Winter Sale"
+            - listitem [ref=f71e99]: Back
+            - listitem [ref=f71e100]:
+              - generic [ref=f71e101]: 1/16
+            - listitem [ref=f71e102]:
+              - generic [ref=f71e103]: BIGmart Offers
+              - generic [ref=f71e104]: Valid Till Dec 06, 2026
+            - listitem [ref=f71e105]:
+              - generic [ref=f71e106]:
+                - text: .
+                - generic [aria-hidden] [ref=f71e107] [cursor=pointer]: 
+                - searchbox "Search in BIGmart" [ref=f71e108]
+            - listitem
+            - listitem [ref=f71e109]:
+              - generic "Zoom In" [ref=f71e110] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f71e111]: 
+              - generic "Zoom Out" [ref=f71e112] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f71e113]: 
+            - listitem [ref=f71e114]:
+              - link [ref=f71e115] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [aria-hidden] [ref=f71e116]: 
+            - listitem [ref=f71e117]:
+              - link [ref=f71e118] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [aria-hidden] [ref=f71e119]: 
+          - generic [ref=f71e121]:
+            - generic [ref=f71e122]:
+              - list:
+                - listitem [ref=f71e123]:
+                  - img "BIGmart" [ref=f71e125]
+                - listitem [ref=f71e126]:
+                  - img "BIGmart" [ref=f71e128]
+                - listitem [ref=f71e129]:
+                  - img "BIGmart" [ref=f71e131]
+                - listitem [ref=f71e132]:
+                  - img "BIGmart" [ref=f71e134]
+                - listitem [ref=f71e135]:
+                  - img "BIGmart" [ref=f71e137]
+                - listitem [ref=f71e138]:
+                  - img "BIGmart" [ref=f71e140]
+                - listitem [ref=f71e141]:
+                  - img "BIGmart" [ref=f71e143]
+                - listitem [ref=f71e144]:
+                  - img "BIGmart" [ref=f71e146]
+                - listitem [ref=f71e147]:
+                  - img "BIGmart" [ref=f71e149]
+                - listitem [ref=f71e150]:
+                  - img "BIGmart" [ref=f71e152]
+                - listitem [ref=f71e153]:
+                  - img "BIGmart" [ref=f71e155]
+                - listitem [ref=f71e156]:
+                  - img "BIGmart" [ref=f71e158]
+                - listitem [ref=f71e159]:
+                  - img "BIGmart" [ref=f71e161]
+                - listitem [ref=f71e162]:
+                  - img "BIGmart" [ref=f71e164]
+                - listitem [ref=f71e165]:
+                  - img "BIGmart" [ref=f71e167]
+                - listitem [ref=f71e168]:
+                  - img "BIGmart" [ref=f71e170]
+                - listitem [ref=f71e171]:
+                  - img "BIGmart" [ref=f71e173]
+                - listitem [ref=f71e174]:
+                  - img "BIGmart" [ref=f71e176]
+            - generic:
+              - generic:
+                - link "Prev" [ref=f71e177] [cursor=pointer]:
+                  - /url: ""
+                - link "Next" [ref=f71e178] [cursor=pointer]:
+                  - /url: ""
+        - insertion [ref=f71e181]:
+          - iframe [ref=f71e183]
+    - generic [ref=f71e185]:
+      - generic [ref=f71e188]:
+        - generic [ref=f71e189]:
+          - term [ref=f71e190]: My Account
+          - definition [ref=f71e191]:
+            - link "Login" [ref=f71e192] [cursor=pointer]:
+              - /url: javascript:void(0)
+          - definition [ref=f71e193]:
+            - link "Shopping list" [ref=f71e194] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - definition [ref=f71e195]:
+            - link "My Offers" [ref=f71e196] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=f71e197]:
+          - term [ref=f71e198]: QUICK LINKS
+          - definition [ref=f71e199]:
+            - link "Retailers" [ref=f71e200] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+          - definition [ref=f71e201]:
+            - link "Categories" [ref=f71e202] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+          - definition [ref=f71e203]:
+            - link "Offers" [ref=f71e204] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+          - definition [ref=f71e205]:
+            - link "Coupons & Deals" [ref=f71e206] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+        - generic [ref=f71e207]:
+          - term [ref=f71e208]: INFORMATION
+          - definition [ref=f71e209]:
+            - link "How to use Clicflyer" [ref=f71e210] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+          - definition [ref=f71e211]:
+            - link "FAQ" [ref=f71e212] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/faqs/
+          - definition [ref=f71e213]:
+            - link "Terms and Conditions" [ref=f71e214] [cursor=pointer]:
+              - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+          - definition [ref=f71e215]:
+            - link "Privacy Policy" [ref=f71e216] [cursor=pointer]:
+              - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+        - generic [ref=f71e217]:
+          - term [ref=f71e218]: Contact Us
+          - definition [ref=f71e219]:
+            - link "support@clicflyer.com" [ref=f71e220] [cursor=pointer]:
+              - /url: mailto:support@clicflyer.com
+          - definition [ref=f71e221]:
+            - link "Become a Partner" [ref=f71e222] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/en/contact-us
+        - generic [ref=f71e223]:
+          - term [ref=f71e224]: Get App
+          - definition [ref=f71e225]:
+            - list [ref=f71e226]:
+              - listitem [ref=f71e227]:
+                - link [ref=f71e228] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                  - img "Google Play Store" [ref=f71e229]
+              - listitem [ref=f71e230]:
+                - link [ref=f71e231] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                  - img "IOS App Store" [ref=f71e232]
+          - term [ref=f71e233]: Social Media
+          - definition [ref=f71e234]:
+            - list [ref=f71e235]:
+              - listitem [ref=f71e236]:
+                - link [ref=f71e237] [cursor=pointer]:
+                  - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                  - img "Instagram" [ref=f71e238]
+              - listitem [ref=f71e239]:
+                - link [ref=f71e240] [cursor=pointer]:
+                  - /url: https://www.facebook.com/ClicFlyer/
+                  - img "Facebook" [ref=f71e241]
+              - listitem [ref=f71e242]:
+                - link [ref=f71e243] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/clicflyer/
+                  - img "LinkedIn" [ref=f71e244]
+              - listitem [ref=f71e245]:
+                - link [ref=f71e246] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                  - img "Youtube" [ref=f71e247]
+      - generic [ref=f71e250]:
+        - text: Copyright ©
+        - link "Clicflyer.com" [ref=f71e251] [cursor=pointer]:
+          - /url: "#"
+        - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

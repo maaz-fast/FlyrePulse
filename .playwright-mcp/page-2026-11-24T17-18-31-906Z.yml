@@ -1,0 +1,1724 @@
+- generic [active] [ref=f36e1]:
+  - generic [ref=f36e2]:
+    - banner [ref=f36e3]:
+      - generic [ref=f36e6]:
+        - generic [ref=f36e7]:
+          - generic:
+            - generic:
+              - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=f36e10] [cursor=pointer]':
+                - /url: javascript:void(0)
+                - generic [ref=f36e11]:
+                  - img "United Arab Emirates" [ref=f36e12]
+                  - generic [ref=f36e13]: "United Arab Emirates :"
+                  - generic [ref=f36e14]: Abu Dhabi
+                  - generic [ref=f36e15]: 
+              - link "English " [ref=f36e18] [cursor=pointer]:
+                - /url: javascript:void(0)
+                - generic [ref=f36e19]: English
+                - generic [ref=f36e20]: 
+        - generic [ref=f36e22]:
+          - generic [ref=f36e23]:
+            - link "Login" [ref=f36e24] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - text: OR
+            - link "Register" [ref=f36e25] [cursor=pointer]:
+              - /url: javascript:void(0)
+          - link "Shopping list" [ref=f36e27] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - link "My Offers" [ref=f36e32] [cursor=pointer]:
+            - /url: javascript:void(0);
+      - navigation [ref=f36e35]:
+        - generic [ref=f36e38]:
+          - text: 
+          - generic [ref=f36e39]:
+            - link [ref=f36e41] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/home
+              - img "Clicflyer" [ref=f36e42]
+            - generic [ref=f36e44]:
+              - textbox "Search for Coupons, Deals" [ref=f36e45]
+              - generic [aria-hidden] [ref=f36e47] [cursor=pointer]: 
+              - button "" [ref=f36e48] [cursor=pointer]
+          - list [ref=f36e51]:
+            - listitem [ref=f36e52]:
+              - link "Home" [ref=f36e53] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+            - listitem [ref=f36e54]:
+              - link "Stores" [ref=f36e55] [cursor=pointer]:
+                - /url: "#"
+              - text:            
+            - listitem [ref=f36e57]:
+              - link "Categories" [ref=f36e58] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f36e60]:
+              - link "Hot offers" [ref=f36e61] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes
+    - generic [ref=f36e74]:
+      - generic [ref=f36e75]:
+        - generic [ref=f36e80]:
+          - generic [ref=f36e82]:
+            - link [ref=f36e85] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sun--sand-sports-1657
+              - img "coupons for sun--sand-sports-1657" [ref=f36e86]
+            - link [ref=f36e89] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/firstcry-1685
+              - img "coupons for firstcry-1685" [ref=f36e90]
+            - link [ref=f36e93] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/noon-1655
+              - img "coupons for noon-1655" [ref=f36e94]
+            - link [ref=f36e97] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/max-fashion-1407
+              - img "coupons for max-fashion-1407" [ref=f36e98]
+            - link [ref=f36e101] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sun--sand-sports-1657
+              - img "coupons for sun--sand-sports-1657" [ref=f36e102]
+            - link [ref=f36e105] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/firstcry-1685
+              - img "coupons for firstcry-1685" [ref=f36e106]
+            - link [ref=f36e109] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/noon-1655
+              - img "coupons for noon-1655" [ref=f36e110]
+            - link [ref=f36e113] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/max-fashion-1407
+              - img "coupons for max-fashion-1407" [ref=f36e114]
+          - generic:
+            - button "Previous" [ref=f36e115] [cursor=pointer]:
+              - generic "Previous" [ref=f36e116]: ‹
+            - button "Next" [ref=f36e117] [cursor=pointer]:
+              - generic "Next" [ref=f36e118]: ›
+          - generic [ref=f36e119]:
+            - button [ref=f36e120] [cursor=pointer]
+            - button [ref=f36e121] [cursor=pointer]
+        - generic [ref=f36e123]:
+          - generic [ref=f36e125]:
+            - heading "Top United Arab Emirates Coupon Offers by Category" [level=1] [ref=f36e126]
+            - link "View All Offers" [ref=f36e127] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes
+          - list [ref=f36e130]:
+            - generic [ref=f36e131]:
+              - generic [ref=f36e133]:
+                - link "Hot Deals" [ref=f36e136] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Men's Clothing" [ref=f36e139] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Women's Clothing" [ref=f36e142] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Hair & Care" [ref=f36e145] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Flights" [ref=f36e148] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Kids Clothing" [ref=f36e151] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Hotels" [ref=f36e154] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Fashion Accessories" [ref=f36e157] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Events" [ref=f36e160] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Health & Beauty" [ref=f36e163] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Baby Essentials" [ref=f36e166] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Top-up & Recharge" [ref=f36e169] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Grocery" [ref=f36e172] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Electronics" [ref=f36e175] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Home & Furniture" [ref=f36e178] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Footwears" [ref=f36e181] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Gifts & Flowers" [ref=f36e184] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+                - link "Automobile & Accessories" [ref=f36e187] [cursor=pointer]:
+                  - /url: "#tabHomeRetailer"
+              - generic:
+                - button
+                - button [ref=f36e188] [cursor=pointer]
+          - generic [ref=f36e192]:
+            - link "Delicut Coupon Code Healthy Meal Delicut Coupon Code D39 Flat 15% off on Delicut Website Promo Code" [ref=f36e195] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/delicut/healthy-meal/39285953
+              - img "Delicut Coupon Code Healthy Meal" [ref=f36e197]
+              - generic [ref=f36e198]:
+                - heading "Delicut Coupon Code" [level=4] [ref=f36e200]
+                - generic [ref=f36e201]: D39
+                - heading "Flat 15% off on Delicut Website Promo Code" [level=4] [ref=f36e203]
+            - link "Temu Coupon Code Power Strips Temu Coupon Code TEM51 Upto 70% + Additional 10% off on Temu Website Promo Code" [ref=f36e206] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/temu/power-strips/41195578
+              - img "Temu Coupon Code Power Strips" [ref=f36e208]
+              - generic [ref=f36e209]:
+                - heading "Temu Coupon Code" [level=4] [ref=f36e211]
+                - generic [ref=f36e212]: TEM51
+                - heading "Upto 70% + Additional 10% off on Temu Website Promo Code" [level=4] [ref=f36e214]
+            - link "Ubuy Coupon Code Small Appliances Ubuy Coupon Code UBUDMDSM Up to 70% + Additional 5% off on Ubuy Website Promo Code" [ref=f36e217] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/ubuy/small-appliances/41277509
+              - img "Ubuy Coupon Code Small Appliances" [ref=f36e219]
+              - generic [ref=f36e220]:
+                - heading "Ubuy Coupon Code" [level=4] [ref=f36e222]
+                - generic [ref=f36e223]: UBUDMDSM
+                - heading "Up to 70% + Additional 5% off on Ubuy Website Promo Code" [level=4] [ref=f36e225]
+            - link "Home Box Coupons Coupon Code Outdoor Furniture Home Box Coupons Coupon Code QAS1 Upto 50% + Additional 5% off on Home Box Website Promo Code" [ref=f36e228] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/home-box-coupons/outdoor-furniture/40646537
+              - img "Home Box Coupons Coupon Code Outdoor Furniture" [ref=f36e230]
+              - generic [ref=f36e231]:
+                - heading "Home Box Coupons Coupon Code" [level=4] [ref=f36e233]
+                - generic [ref=f36e234]: QAS1
+                - heading "Upto 50% + Additional 5% off on Home Box Website Promo Code" [level=4] [ref=f36e236]
+            - link "The Body Shop Coupon Code Makeup The Body Shop Coupon Code AB140 Buy 4 Get 2 + Additional 10% off on The Body Shop Website Promo Code" [ref=f36e239] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/the-body-shop/makeup/44021877
+              - img "The Body Shop Coupon Code Makeup" [ref=f36e241]
+              - generic [ref=f36e242]:
+                - heading "The Body Shop Coupon Code" [level=4] [ref=f36e244]
+                - generic [ref=f36e245]: AB140
+                - heading "Buy 4 Get 2 + Additional 10% off on The Body Shop Website Promo Code" [level=4] [ref=f36e247]
+            - link "H&M Coupon Code Women's Top's H&M Coupon Code D0G0 Upto 70% + Additional 5% off on H&M Website Promo Code" [ref=f36e250] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/h-m/womens-tops/43761230
+              - img "H&M Coupon Code Women's Top's" [ref=f36e252]
+              - generic [ref=f36e253]:
+                - heading "H&M Coupon Code" [level=4] [ref=f36e255]
+                - generic [ref=f36e256]: D0G0
+                - heading "Upto 70% + Additional 5% off on H&M Website Promo Code" [level=4] [ref=f36e258]
+            - link "FirstCry Coupon Code Dresses FirstCry Coupon Code FA38 Upto 80% + Additional 10% off on Firstcry Website Promo Code" [ref=f36e261] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/firstcry/dresses/43759120
+              - img "FirstCry Coupon Code Dresses" [ref=f36e263]
+              - generic [ref=f36e264]:
+                - heading "FirstCry Coupon Code" [level=4] [ref=f36e266]
+                - generic [ref=f36e267]: FA38
+                - heading "Upto 80% + Additional 10% off on Firstcry Website Promo Code" [level=4] [ref=f36e269]
+            - link "Noon Coupon Code Smartphones Noon Coupon Code CP4 Upto 60% off + 5% Cashback on Noon Website Promo Code" [ref=f36e272] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/noon/smartphones/44434772
+              - img "Noon Coupon Code Smartphones" [ref=f36e274]
+              - generic [ref=f36e275]:
+                - heading "Noon Coupon Code" [level=4] [ref=f36e277]
+                - generic [ref=f36e278]: CP4
+                - heading "Upto 60% off + 5% Cashback on Noon Website Promo Code" [level=4] [ref=f36e280]
+            - link "Temu Coupon Code Kitchen & Dining Temu Coupon Code TEM51 Upto 70% + Additional 10% off on Temu Website Promo Code" [ref=f36e283] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/temu/kitchen-dining/43430744
+              - img "Temu Coupon Code Kitchen & Dining" [ref=f36e285]
+              - generic [ref=f36e286]:
+                - heading "Temu Coupon Code" [level=4] [ref=f36e288]
+                - generic [ref=f36e289]: TEM51
+                - heading "Upto 70% + Additional 10% off on Temu Website Promo Code" [level=4] [ref=f36e291]
+            - link "Nice One Coupon Code Perfumes Nice One Coupon Code AA9 Up to 80% + Additional 10% off on Nice One Website Promo Code" [ref=f36e294] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/nice-one/perfumes/40131452
+              - img "Nice One Coupon Code Perfumes" [ref=f36e296]
+              - generic [ref=f36e297]:
+                - heading "Nice One Coupon Code" [level=4] [ref=f36e299]
+                - generic [ref=f36e300]: AA9
+                - heading "Up to 80% + Additional 10% off on Nice One Website Promo Code" [level=4] [ref=f36e302]
+            - link "Temu Coupon Code Dresses Temu Coupon Code TEM51 Upto 70% + Additional 10% off on Temu Website Promo Code" [ref=f36e305] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/temu/dresses/43430818
+              - img "Temu Coupon Code Dresses" [ref=f36e307]
+              - generic [ref=f36e308]:
+                - heading "Temu Coupon Code" [level=4] [ref=f36e310]
+                - generic [ref=f36e311]: TEM51
+                - heading "Upto 70% + Additional 10% off on Temu Website Promo Code" [level=4] [ref=f36e313]
+            - link "Ubuy Coupon Code Laptops Ubuy Coupon Code UBUDMDSM Up to 70% + Additional 5% off on Ubuy Website Promo Code" [ref=f36e316] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/code/ubuy/laptops/41277504
+              - img "Ubuy Coupon Code Laptops" [ref=f36e318]
+              - generic [ref=f36e319]:
+                - heading "Ubuy Coupon Code" [level=4] [ref=f36e321]
+                - generic [ref=f36e322]: UBUDMDSM
+                - heading "Up to 70% + Additional 5% off on Ubuy Website Promo Code" [level=4] [ref=f36e324]
+        - generic [ref=f36e326]:
+          - generic [ref=f36e328]:
+            - heading "All Brands Discount Codes by Category" [level=2] [ref=f36e329]
+            - link "View All Stores" [ref=f36e330] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates/retailers
+          - list [ref=f36e333]:
+            - generic [ref=f36e334]:
+              - generic [ref=f36e336]:
+                - link "ALL" [ref=f36e339] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "FAVOURITE" [ref=f36e342] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "LATEST" [ref=f36e345] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "A-Z" [ref=f36e348] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "Multi brand E-com" [ref=f36e351] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "PHARMACY" [ref=f36e354] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "GROCERY" [ref=f36e357] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "ELECTRONICS" [ref=f36e360] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "FASHION" [ref=f36e363] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "HOME & GARDEN" [ref=f36e366] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "BABY & KIDS" [ref=f36e369] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "HEALTH & BEAUTY" [ref=f36e372] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "Florists & Gifting" [ref=f36e375] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "Flights" [ref=f36e378] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "Hotels" [ref=f36e381] [cursor=pointer]:
+                  - /url: "#tabRet"
+                - link "Events" [ref=f36e384] [cursor=pointer]:
+                  - /url: "#tabRet"
+              - generic:
+                - button
+                - button [ref=f36e385] [cursor=pointer]
+          - generic [ref=f36e389]:
+            - generic [ref=f36e391]:
+              - link "Add to wishlist" [ref=f36e393] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e396] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/noon-1655
+                - img "Noon" [ref=f36e398]
+              - link [ref=f36e399] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/noon-1655
+                - heading "Noon Discount Code" [level=4] [ref=f36e400]
+              - heading "Noon 15% Discount Code Promo Code" [level=4] [ref=f36e402]
+              - generic [ref=f36e403]:
+                - paragraph [ref=f36e404]: 33 Offers
+                - paragraph [ref=f36e405]: 5 Coupons
+            - generic [ref=f36e407]:
+              - link "Add to wishlist" [ref=f36e409] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e412] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/max-fashion-1407
+                - img "Max Fashion" [ref=f36e414]
+              - link [ref=f36e415] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/max-fashion-1407
+                - heading "Max Fashion Discount Code" [level=4] [ref=f36e416]
+              - heading "Max Fashion 5% Discount Code Promo Code" [level=4] [ref=f36e418]
+              - generic [ref=f36e419]:
+                - paragraph [ref=f36e420]: 7 Offers
+                - paragraph [ref=f36e421]: 3 Coupons
+            - generic [ref=f36e423]:
+              - link "Add to wishlist" [ref=f36e425] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e428] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/iherb-2417
+                - img "iherb" [ref=f36e430]
+              - link [ref=f36e431] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/iherb-2417
+                - heading "iherb Discount Code" [level=4] [ref=f36e432]
+              - heading "iherb 5% Discount Code Promo Code" [level=4] [ref=f36e434]
+              - generic [ref=f36e435]:
+                - paragraph [ref=f36e436]: 5 Offers
+                - paragraph [ref=f36e437]: 1 Coupon
+            - generic [ref=f36e439]:
+              - link "Add to wishlist" [ref=f36e441] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e444] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/namshi-1529
+                - img "Namshi" [ref=f36e446]
+              - link [ref=f36e447] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/namshi-1529
+                - heading "Namshi Discount Code" [level=4] [ref=f36e448]
+              - heading "Namshi 21% Discount Code Promo Code" [level=4] [ref=f36e450]
+              - generic [ref=f36e451]:
+                - paragraph [ref=f36e452]: 11 Offers
+                - paragraph [ref=f36e453]: 5 Coupons
+            - generic [ref=f36e455]:
+              - link "Add to wishlist" [ref=f36e457] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e460] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/samsung-2358
+                - img "Samsung" [ref=f36e462]
+              - link [ref=f36e463] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/samsung-2358
+                - heading "Samsung Discount Code" [level=4] [ref=f36e464]
+              - heading "Samsung Discount Code Promo Code" [level=4] [ref=f36e466]
+              - generic [ref=f36e467]:
+                - paragraph [ref=f36e468]: 2 Offers
+                - paragraph [ref=f36e469]: 0 Coupons
+            - generic [ref=f36e471]:
+              - link "Add to wishlist" [ref=f36e473] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e476] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/h-m-1297
+                - img "H&M" [ref=f36e478]
+              - link [ref=f36e479] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/h-m-1297
+                - heading "H&M Discount Code" [level=4] [ref=f36e480]
+              - heading "H&M 10% Discount Code Promo Code" [level=4] [ref=f36e482]
+              - generic [ref=f36e483]:
+                - paragraph [ref=f36e484]: 12 Offers
+                - paragraph [ref=f36e485]: 4 Coupons
+            - generic [ref=f36e487]:
+              - link "Add to wishlist" [ref=f36e489] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e492] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sun-sand-sports-1657
+                - img "Sun & Sand Sports" [ref=f36e494]
+              - link [ref=f36e495] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sun-sand-sports-1657
+                - heading "Sun & Sand Sports Discount Code" [level=4] [ref=f36e496]
+              - heading "Sun & Sand Sports 20% Discount Code Promo Code" [level=4] [ref=f36e498]
+              - generic [ref=f36e499]:
+                - paragraph [ref=f36e500]: 4 Offers
+                - paragraph [ref=f36e501]: 3 Coupons
+            - generic [ref=f36e503]:
+              - link "Add to wishlist" [ref=f36e505] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e508] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/firstcry-1685
+                - img "FirstCry" [ref=f36e510]
+              - link [ref=f36e511] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/firstcry-1685
+                - heading "FirstCry Discount Code" [level=4] [ref=f36e512]
+              - heading "FirstCry 10% Discount Code Promo Code" [level=4] [ref=f36e514]
+              - generic [ref=f36e515]:
+                - paragraph [ref=f36e516]: 13 Offers
+                - paragraph [ref=f36e517]: 4 Coupons
+            - generic [ref=f36e519]:
+              - link "Add to wishlist" [ref=f36e521] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e524] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/amazon-1452
+                - img "Amazon" [ref=f36e526]
+              - link [ref=f36e527] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/amazon-1452
+                - heading "Amazon Discount Code" [level=4] [ref=f36e528]
+              - heading "Amazon Discount Code Promo Code" [level=4] [ref=f36e530]
+              - generic [ref=f36e531]:
+                - paragraph [ref=f36e532]: 24 Offers
+                - paragraph [ref=f36e533]: 0 Coupons
+            - generic [ref=f36e535]:
+              - link "Add to wishlist" [ref=f36e537] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e540] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/crocs-1692
+                - img "Crocs" [ref=f36e542]
+              - link [ref=f36e543] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/crocs-1692
+                - heading "Crocs Discount Code" [level=4] [ref=f36e544]
+              - heading "Crocs 10% Discount Code Promo Code" [level=4] [ref=f36e546]
+              - generic [ref=f36e547]:
+                - paragraph [ref=f36e548]: 4 Offers
+                - paragraph [ref=f36e549]: 2 Coupons
+            - generic [ref=f36e551]:
+              - link "Add to wishlist" [ref=f36e553] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e556] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ontime-1560
+                - img "Ontime" [ref=f36e558]
+              - link [ref=f36e559] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ontime-1560
+                - heading "Ontime Discount Code" [level=4] [ref=f36e560]
+              - heading "Ontime 15% Discount Code Promo Code" [level=4] [ref=f36e562]
+              - generic [ref=f36e563]:
+                - paragraph [ref=f36e564]: 4 Offers
+                - paragraph [ref=f36e565]: 2 Coupons
+            - generic [ref=f36e567]:
+              - link "Add to wishlist" [ref=f36e569] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e572] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/temu-2524
+                - img "Temu" [ref=f36e574]
+              - link [ref=f36e575] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/temu-2524
+                - heading "Temu Discount Code" [level=4] [ref=f36e576]
+              - heading "Temu 10% Discount Code Promo Code" [level=4] [ref=f36e578]
+              - generic [ref=f36e579]:
+                - paragraph [ref=f36e580]: 23 Offers
+                - paragraph [ref=f36e581]: 1 Coupon
+            - generic [ref=f36e583]:
+              - link "Add to wishlist" [ref=f36e585] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e588] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/renty-3248
+                - img "Renty" [ref=f36e590]
+              - link [ref=f36e591] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/renty-3248
+                - heading "Renty Discount Code" [level=4] [ref=f36e592]
+              - heading "Renty 10% Discount Code Promo Code" [level=4] [ref=f36e594]
+              - generic [ref=f36e595]:
+                - paragraph [ref=f36e596]: 3 Offers
+                - paragraph [ref=f36e597]: 2 Coupons
+            - generic [ref=f36e599]:
+              - link "Add to wishlist" [ref=f36e601] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e604] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/r-b-1663
+                - img "R&B" [ref=f36e606]
+              - link [ref=f36e607] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/r-b-1663
+                - heading "R&B Discount Code" [level=4] [ref=f36e608]
+              - heading "R&B 15% Discount Code Promo Code" [level=4] [ref=f36e610]
+              - generic [ref=f36e611]:
+                - paragraph [ref=f36e612]: 8 Offers
+                - paragraph [ref=f36e613]: 1 Coupon
+            - generic [ref=f36e615]:
+              - link "Add to wishlist" [ref=f36e617] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e620] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/delicut-3185
+                - img "Delicut" [ref=f36e622]
+              - link [ref=f36e623] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/delicut-3185
+                - heading "Delicut Discount Code" [level=4] [ref=f36e624]
+              - heading "Delicut 15% Discount Code Promo Code" [level=4] [ref=f36e626]
+              - generic [ref=f36e627]:
+                - paragraph [ref=f36e628]: 4 Offers
+                - paragraph [ref=f36e629]: 2 Coupons
+            - generic [ref=f36e631]:
+              - link "Add to wishlist" [ref=f36e633] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e636] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/styli-1546
+                - img "Styli" [ref=f36e638]
+              - link [ref=f36e639] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/styli-1546
+                - heading "Styli Discount Code" [level=4] [ref=f36e640]
+              - heading "Styli 10% Discount Code Promo Code" [level=4] [ref=f36e642]
+              - generic [ref=f36e643]:
+                - paragraph [ref=f36e644]: 4 Offers
+                - paragraph [ref=f36e645]: 1 Coupon
+            - generic [ref=f36e647]:
+              - link "Add to wishlist" [ref=f36e649] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e652] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/riva-2274
+                - img "Riva" [ref=f36e654]
+              - link [ref=f36e655] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/riva-2274
+                - heading "Riva Discount Code" [level=4] [ref=f36e656]
+              - heading "Riva 7% Discount Code Promo Code" [level=4] [ref=f36e658]
+              - generic [ref=f36e659]:
+                - paragraph [ref=f36e660]: 5 Offers
+                - paragraph [ref=f36e661]: 1 Coupon
+            - generic [ref=f36e663]:
+              - link "Add to wishlist" [ref=f36e665] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e668] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dyson-2458
+                - img "Dyson" [ref=f36e670]
+              - link [ref=f36e671] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dyson-2458
+                - heading "Dyson Discount Code" [level=4] [ref=f36e672]
+              - heading "Dyson 5% Discount Code Promo Code" [level=4] [ref=f36e674]
+              - generic [ref=f36e675]:
+                - paragraph [ref=f36e676]: 4 Offers
+                - paragraph [ref=f36e677]: 1 Coupon
+            - generic [ref=f36e679]:
+              - link "Add to wishlist" [ref=f36e681] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e684] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/level-shoes-1819
+                - img "Level shoes" [ref=f36e686]
+              - link [ref=f36e687] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/level-shoes-1819
+                - heading "Level shoes Discount Code" [level=4] [ref=f36e688]
+              - heading "Level shoes 10% Discount Code Promo Code" [level=4] [ref=f36e690]
+              - generic [ref=f36e691]:
+                - paragraph [ref=f36e692]: 6 Offers
+                - paragraph [ref=f36e693]: 2 Coupons
+            - generic [ref=f36e695]:
+              - link "Add to wishlist" [ref=f36e697] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e700] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/almatar-3225
+                - img "Almatar" [ref=f36e702]
+              - link [ref=f36e703] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/almatar-3225
+                - heading "Almatar Discount Code" [level=4] [ref=f36e704]
+              - heading "Almatar 7% Discount Code Promo Code" [level=4] [ref=f36e706]
+              - generic [ref=f36e707]:
+                - paragraph [ref=f36e708]: 2 Offers
+                - paragraph [ref=f36e709]: 1 Coupon
+            - generic [ref=f36e711]:
+              - link "Add to wishlist" [ref=f36e713] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e716] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mothercare-2100
+                - img "Mothercare" [ref=f36e718]
+              - link [ref=f36e719] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mothercare-2100
+                - heading "Mothercare Discount Code" [level=4] [ref=f36e720]
+              - heading "Mothercare 10% Discount Code Promo Code" [level=4] [ref=f36e722]
+              - generic [ref=f36e723]:
+                - paragraph [ref=f36e724]: 7 Offers
+                - paragraph [ref=f36e725]: 3 Coupons
+            - generic [ref=f36e727]:
+              - link "Add to wishlist" [ref=f36e729] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e732] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/alokozay-shop-2333
+                - img "Alokozay Shop" [ref=f36e734]
+              - link [ref=f36e735] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/alokozay-shop-2333
+                - heading "Alokozay Shop Discount Code" [level=4] [ref=f36e736]
+              - heading "Alokozay Shop 20% Discount Code Promo Code" [level=4] [ref=f36e738]
+              - generic [ref=f36e739]:
+                - paragraph [ref=f36e740]: 2 Offers
+                - paragraph [ref=f36e741]: 2 Coupons
+            - generic [ref=f36e743]:
+              - link "Add to wishlist" [ref=f36e745] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e748] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mumzworld-1613
+                - img "Mumzworld" [ref=f36e750]
+              - link [ref=f36e751] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mumzworld-1613
+                - heading "Mumzworld Discount Code" [level=4] [ref=f36e752]
+              - heading "Mumzworld 10% Discount Code Promo Code" [level=4] [ref=f36e754]
+              - generic [ref=f36e755]:
+                - paragraph [ref=f36e756]: 11 Offers
+                - paragraph [ref=f36e757]: 4 Coupons
+            - generic [ref=f36e759]:
+              - link "Add to wishlist" [ref=f36e761] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e764] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dabdoob-2208
+                - img "dabdoob" [ref=f36e766]
+              - link [ref=f36e767] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dabdoob-2208
+                - heading "dabdoob Discount Code" [level=4] [ref=f36e768]
+              - heading "dabdoob 10% Discount Code Promo Code" [level=4] [ref=f36e770]
+              - generic [ref=f36e771]:
+                - paragraph [ref=f36e772]: 3 Offers
+                - paragraph [ref=f36e773]: 3 Coupons
+            - generic [ref=f36e775]:
+              - link "Add to wishlist" [ref=f36e777] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e780] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/aliexpress-2621
+                - img "AliExpress" [ref=f36e782]
+              - link [ref=f36e783] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/aliexpress-2621
+                - heading "AliExpress Discount Code" [level=4] [ref=f36e784]
+              - heading "AliExpress Discount Code Promo Code" [level=4] [ref=f36e786]
+              - generic [ref=f36e787]:
+                - paragraph [ref=f36e788]: 2 Offers
+                - paragraph [ref=f36e789]: 0 Coupons
+            - generic [ref=f36e791]:
+              - link "Add to wishlist" [ref=f36e793] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e796] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nice-one-2285
+                - img "Nice One" [ref=f36e798]
+              - link [ref=f36e799] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nice-one-2285
+                - heading "Nice One Discount Code" [level=4] [ref=f36e800]
+              - heading "Nice One 10% Discount Code Promo Code" [level=4] [ref=f36e802]
+              - generic [ref=f36e803]:
+                - paragraph [ref=f36e804]: 4 Offers
+                - paragraph [ref=f36e805]: 1 Coupon
+            - generic [ref=f36e807]:
+              - link "Add to wishlist" [ref=f36e809] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e812] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/alsaif-gallery-2436
+                - img "Alsaif Gallery" [ref=f36e814]
+              - link [ref=f36e815] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/alsaif-gallery-2436
+                - heading "Alsaif Gallery Discount Code" [level=4] [ref=f36e816]
+              - heading "Alsaif Gallery 3% Discount Code Promo Code" [level=4] [ref=f36e818]
+              - generic [ref=f36e819]:
+                - paragraph [ref=f36e820]: 5 Offers
+                - paragraph [ref=f36e821]: 1 Coupon
+            - generic [ref=f36e823]:
+              - link "Add to wishlist" [ref=f36e825] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e828] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nadine-njeim-beauty-3486
+                - img "Nadine Njeim Beauty" [ref=f36e830]
+              - link [ref=f36e831] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nadine-njeim-beauty-3486
+                - heading "Nadine Njeim Beauty Discount Code" [level=4] [ref=f36e832]
+              - heading "Nadine Njeim Beauty 10% Discount Code Promo Code" [level=4] [ref=f36e834]
+              - generic [ref=f36e835]:
+                - paragraph [ref=f36e836]: 6 Offers
+                - paragraph [ref=f36e837]: 1 Coupon
+            - generic [ref=f36e839]:
+              - link "Add to wishlist" [ref=f36e841] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e844] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/danube-home-coupons-3499
+                - img "Danube Home Coupons" [ref=f36e846]
+              - link [ref=f36e847] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/danube-home-coupons-3499
+                - heading "Danube Home Coupons Discount Code" [level=4] [ref=f36e848]
+              - heading "Danube Home Coupons 5% Discount Code Promo Code" [level=4] [ref=f36e850]
+              - generic [ref=f36e851]:
+                - paragraph [ref=f36e852]: 4 Offers
+                - paragraph [ref=f36e853]: 1 Coupon
+            - generic [ref=f36e855]:
+              - link "Add to wishlist" [ref=f36e857] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e860] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/triumph-3505
+                - img "Triumph" [ref=f36e862]
+              - link [ref=f36e863] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/triumph-3505
+                - heading "Triumph Discount Code" [level=4] [ref=f36e864]
+              - heading "Triumph 20% Discount Code Promo Code" [level=4] [ref=f36e866]
+              - generic [ref=f36e867]:
+                - paragraph [ref=f36e868]: 2 Offers
+                - paragraph [ref=f36e869]: 1 Coupon
+            - generic [ref=f36e871]:
+              - link "Add to wishlist" [ref=f36e873] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e876] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/steve-madden-3458
+                - img "Steve Madden" [ref=f36e878]
+              - link [ref=f36e879] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/steve-madden-3458
+                - heading "Steve Madden Discount Code" [level=4] [ref=f36e880]
+              - heading "Steve Madden 10% Discount Code Promo Code" [level=4] [ref=f36e882]
+              - generic [ref=f36e883]:
+                - paragraph [ref=f36e884]: 3 Offers
+                - paragraph [ref=f36e885]: 1 Coupon
+            - generic [ref=f36e887]:
+              - link "Add to wishlist" [ref=f36e889] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e892] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/abdul-samad-al-qurashi-3049
+                - img "Abdul Samad Al Qurashi" [ref=f36e894]
+              - link [ref=f36e895] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/abdul-samad-al-qurashi-3049
+                - heading "Abdul Samad Al Qurashi Discount Code" [level=4] [ref=f36e896]
+              - heading "Abdul Samad Al Qurashi 5% Discount Code Promo Code" [level=4] [ref=f36e898]
+              - generic [ref=f36e899]:
+                - paragraph [ref=f36e900]: 3 Offers
+                - paragraph [ref=f36e901]: 1 Coupon
+            - generic [ref=f36e903]:
+              - link "Add to wishlist" [ref=f36e905] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e908] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/eyewa-1778
+                - img "Eyewa" [ref=f36e910]
+              - link [ref=f36e911] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/eyewa-1778
+                - heading "Eyewa Discount Code" [level=4] [ref=f36e912]
+              - heading "Eyewa 25% Discount Code Promo Code" [level=4] [ref=f36e914]
+              - generic [ref=f36e915]:
+                - paragraph [ref=f36e916]: 3 Offers
+                - paragraph [ref=f36e917]: 1 Coupon
+            - generic [ref=f36e919]:
+              - link "Add to wishlist" [ref=f36e921] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e924] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/kizik-3477
+                - img "Kizik" [ref=f36e926]
+              - link [ref=f36e927] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/kizik-3477
+                - heading "Kizik Discount Code" [level=4] [ref=f36e928]
+              - heading "Kizik 20% Discount Code Promo Code" [level=4] [ref=f36e930]
+              - generic [ref=f36e931]:
+                - paragraph [ref=f36e932]: 2 Offers
+                - paragraph [ref=f36e933]: 1 Coupon
+            - generic [ref=f36e935]:
+              - link "Add to wishlist" [ref=f36e937] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e940] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/time-house-3576
+                - img "Time House" [ref=f36e942]
+              - link [ref=f36e943] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/time-house-3576
+                - heading "Time House Discount Code" [level=4] [ref=f36e944]
+              - heading "Time House 10% Discount Code Promo Code" [level=4] [ref=f36e946]
+              - generic [ref=f36e947]:
+                - paragraph [ref=f36e948]: 4 Offers
+                - paragraph [ref=f36e949]: 1 Coupon
+            - generic [ref=f36e951]:
+              - link "Add to wishlist" [ref=f36e953] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e956] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/childrensalon-3640
+                - img "Childrensalon" [ref=f36e958]
+              - link [ref=f36e959] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/childrensalon-3640
+                - heading "Childrensalon Discount Code" [level=4] [ref=f36e960]
+              - heading "Childrensalon 10% Discount Code Promo Code" [level=4] [ref=f36e962]
+              - generic [ref=f36e963]:
+                - paragraph [ref=f36e964]: 2 Offers
+                - paragraph [ref=f36e965]: 1 Coupon
+            - generic [ref=f36e967]:
+              - link "Add to wishlist" [ref=f36e969] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e972] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sam-edelman-3482
+                - img "Sam Edelman" [ref=f36e974]
+              - link [ref=f36e975] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sam-edelman-3482
+                - heading "Sam Edelman Discount Code" [level=4] [ref=f36e976]
+              - heading "Sam Edelman 20% Discount Code Promo Code" [level=4] [ref=f36e978]
+              - generic [ref=f36e979]:
+                - paragraph [ref=f36e980]: 2 Offers
+                - paragraph [ref=f36e981]: 1 Coupon
+            - generic [ref=f36e983]:
+              - link "Add to wishlist" [ref=f36e985] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e988] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bloomingdales-1720
+                - img "Bloomingdales" [ref=f36e990]
+              - link [ref=f36e991] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bloomingdales-1720
+                - heading "Bloomingdales Discount Code" [level=4] [ref=f36e992]
+              - heading "Bloomingdales 10% Discount Code Promo Code" [level=4] [ref=f36e994]
+              - generic [ref=f36e995]:
+                - paragraph [ref=f36e996]: 5 Offers
+                - paragraph [ref=f36e997]: 2 Coupons
+            - generic [ref=f36e999]:
+              - link "Add to wishlist" [ref=f36e1001] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1004] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/vogacloset-1592
+                - img "Vogacloset" [ref=f36e1006]
+              - link [ref=f36e1007] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/vogacloset-1592
+                - heading "Vogacloset Discount Code" [level=4] [ref=f36e1008]
+              - heading "Vogacloset 75% Discount Code Promo Code" [level=4] [ref=f36e1010]
+              - generic [ref=f36e1011]:
+                - paragraph [ref=f36e1012]: 4 Offers
+                - paragraph [ref=f36e1013]: 4 Coupons
+            - generic [ref=f36e1015]:
+              - link "Add to wishlist" [ref=f36e1017] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1020] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/cole-haan-3509
+                - img "Cole Haan" [ref=f36e1022]
+              - link [ref=f36e1023] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/cole-haan-3509
+                - heading "Cole Haan Discount Code" [level=4] [ref=f36e1024]
+              - heading "Cole Haan 20% Discount Code Promo Code" [level=4] [ref=f36e1026]
+              - generic [ref=f36e1027]:
+                - paragraph [ref=f36e1028]: 3 Offers
+                - paragraph [ref=f36e1029]: 1 Coupon
+            - generic [ref=f36e1031]:
+              - link "Add to wishlist" [ref=f36e1033] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1036] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/estaie-3518
+                - img "Estaie" [ref=f36e1038]
+              - link [ref=f36e1039] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/estaie-3518
+                - heading "Estaie Discount Code" [level=4] [ref=f36e1040]
+              - heading "Estaie 20% Discount Code Promo Code" [level=4] [ref=f36e1042]
+              - generic [ref=f36e1043]:
+                - paragraph [ref=f36e1044]: 1 Offer
+                - paragraph [ref=f36e1045]: 1 Coupon
+            - generic [ref=f36e1047]:
+              - link "Add to wishlist" [ref=f36e1049] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1052] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/shosh-3306
+                - img "Shosh" [ref=f36e1054]
+              - link [ref=f36e1055] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/shosh-3306
+                - heading "Shosh Discount Code" [level=4] [ref=f36e1056]
+              - heading "Shosh 3% Discount Code Promo Code" [level=4] [ref=f36e1058]
+              - generic [ref=f36e1059]:
+                - paragraph [ref=f36e1060]: 1 Offer
+                - paragraph [ref=f36e1061]: 1 Coupon
+            - generic [ref=f36e1063]:
+              - link "Add to wishlist" [ref=f36e1065] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1068] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/reef-perfumes-3624
+                - img "Reef Perfumes" [ref=f36e1070]
+              - link [ref=f36e1071] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/reef-perfumes-3624
+                - heading "Reef Perfumes Discount Code" [level=4] [ref=f36e1072]
+              - heading "Reef Perfumes 5% Discount Code Promo Code" [level=4] [ref=f36e1074]
+              - generic [ref=f36e1075]:
+                - paragraph [ref=f36e1076]: 5 Offers
+                - paragraph [ref=f36e1077]: 1 Coupon
+            - generic [ref=f36e1079]:
+              - link "Add to wishlist" [ref=f36e1081] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1084] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/home-box-coupons-3578
+                - img "Home Box Coupons" [ref=f36e1086]
+              - link [ref=f36e1087] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/home-box-coupons-3578
+                - heading "Home Box Coupons Discount Code" [level=4] [ref=f36e1088]
+              - heading "Home Box Coupons 5% Discount Code Promo Code" [level=4] [ref=f36e1090]
+              - generic [ref=f36e1091]:
+                - paragraph [ref=f36e1092]: 4 Offers
+                - paragraph [ref=f36e1093]: 1 Coupon
+            - generic [ref=f36e1095]:
+              - link "Add to wishlist" [ref=f36e1097] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1100] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/puma-2096
+                - img "Puma" [ref=f36e1102]
+              - link [ref=f36e1103] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/puma-2096
+                - heading "Puma Discount Code" [level=4] [ref=f36e1104]
+              - heading "Puma 10% Discount Code Promo Code" [level=4] [ref=f36e1106]
+              - generic [ref=f36e1107]:
+                - paragraph [ref=f36e1108]: 7 Offers
+                - paragraph [ref=f36e1109]: 1 Coupon
+            - generic [ref=f36e1111]:
+              - link "Add to wishlist" [ref=f36e1113] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1116] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/under-armour-1872
+                - img "Under Armour" [ref=f36e1118]
+              - link [ref=f36e1119] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/under-armour-1872
+                - heading "Under Armour Discount Code" [level=4] [ref=f36e1120]
+              - heading "Under Armour 30% Discount Code Promo Code" [level=4] [ref=f36e1122]
+              - generic [ref=f36e1123]:
+                - paragraph [ref=f36e1124]: 7 Offers
+                - paragraph [ref=f36e1125]: 4 Coupons
+            - generic [ref=f36e1127]:
+              - link "Add to wishlist" [ref=f36e1129] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1132] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/blommarose-3616
+                - img "Blommarose" [ref=f36e1134]
+              - link [ref=f36e1135] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/blommarose-3616
+                - heading "Blommarose Discount Code" [level=4] [ref=f36e1136]
+              - heading "Blommarose 10% Discount Code Promo Code" [level=4] [ref=f36e1138]
+              - generic [ref=f36e1139]:
+                - paragraph [ref=f36e1140]: 1 Offer
+                - paragraph [ref=f36e1141]: 1 Coupon
+            - generic [ref=f36e1143]:
+              - link "Add to wishlist" [ref=f36e1145] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1148] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/allbirds-3023
+                - img "Allbirds" [ref=f36e1150]
+              - link [ref=f36e1151] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/allbirds-3023
+                - heading "Allbirds Discount Code" [level=4] [ref=f36e1152]
+              - heading "Allbirds 10% Discount Code Promo Code" [level=4] [ref=f36e1154]
+              - generic [ref=f36e1155]:
+                - paragraph [ref=f36e1156]: 1 Offer
+                - paragraph [ref=f36e1157]: 1 Coupon
+            - generic [ref=f36e1159]:
+              - link "Add to wishlist" [ref=f36e1161] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1164] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dr-nutrition-2199
+                - img "Dr. Nutrition" [ref=f36e1166]
+              - link [ref=f36e1167] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dr-nutrition-2199
+                - heading "Dr. Nutrition Discount Code" [level=4] [ref=f36e1168]
+              - heading "Dr. Nutrition 5% Discount Code Promo Code" [level=4] [ref=f36e1170]
+              - generic [ref=f36e1171]:
+                - paragraph [ref=f36e1172]: 1 Offer
+                - paragraph [ref=f36e1173]: 1 Coupon
+            - generic [ref=f36e1175]:
+              - link "Add to wishlist" [ref=f36e1177] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1180] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/l-occitane-2006
+                - img "L'Occitane" [ref=f36e1182]
+              - link [ref=f36e1183] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/l-occitane-2006
+                - heading "L'Occitane Discount Code" [level=4] [ref=f36e1184]
+              - heading "L'Occitane 10% Discount Code Promo Code" [level=4] [ref=f36e1186]
+              - generic [ref=f36e1187]:
+                - paragraph [ref=f36e1188]: 2 Offers
+                - paragraph [ref=f36e1189]: 2 Coupons
+            - generic [ref=f36e1191]:
+              - link "Add to wishlist" [ref=f36e1193] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1196] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ultrahuman-3541
+                - img "Ultrahuman" [ref=f36e1198]
+              - link [ref=f36e1199] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ultrahuman-3541
+                - heading "Ultrahuman Discount Code" [level=4] [ref=f36e1200]
+              - heading "Ultrahuman 10% Discount Code Promo Code" [level=4] [ref=f36e1202]
+              - generic [ref=f36e1203]:
+                - paragraph [ref=f36e1204]: 2 Offers
+                - paragraph [ref=f36e1205]: 1 Coupon
+            - generic [ref=f36e1207]:
+              - link "Add to wishlist" [ref=f36e1209] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1212] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/justlife-3524
+                - img "Justlife" [ref=f36e1214]
+              - link [ref=f36e1215] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/justlife-3524
+                - heading "Justlife Discount Code" [level=4] [ref=f36e1216]
+              - heading "Justlife 40% Discount Code Promo Code" [level=4] [ref=f36e1218]
+              - generic [ref=f36e1219]:
+                - paragraph [ref=f36e1220]: 5 Offers
+                - paragraph [ref=f36e1221]: 2 Coupons
+            - generic [ref=f36e1223]:
+              - link "Add to wishlist" [ref=f36e1225] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1228] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/foot-locker-2244
+                - img "Foot Locker" [ref=f36e1230]
+              - link [ref=f36e1231] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/foot-locker-2244
+                - heading "Foot Locker Discount Code" [level=4] [ref=f36e1232]
+              - heading "Foot Locker 10% Discount Code Promo Code" [level=4] [ref=f36e1234]
+              - generic [ref=f36e1235]:
+                - paragraph [ref=f36e1236]: 7 Offers
+                - paragraph [ref=f36e1237]: 1 Coupon
+            - generic [ref=f36e1239]:
+              - link "Add to wishlist" [ref=f36e1241] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1244] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/petzone-2302
+                - img "Petzone" [ref=f36e1246]
+              - link [ref=f36e1247] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/petzone-2302
+                - heading "Petzone Discount Code" [level=4] [ref=f36e1248]
+              - heading "Petzone 10% Discount Code Promo Code" [level=4] [ref=f36e1250]
+              - generic [ref=f36e1251]:
+                - paragraph [ref=f36e1252]: 1 Offer
+                - paragraph [ref=f36e1253]: 1 Coupon
+            - generic [ref=f36e1255]:
+              - link "Add to wishlist" [ref=f36e1257] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1260] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/go-sport-2574
+                - img "Go Sport" [ref=f36e1262]
+              - link [ref=f36e1263] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/go-sport-2574
+                - heading "Go Sport Discount Code" [level=4] [ref=f36e1264]
+              - heading "Go Sport 10% Discount Code Promo Code" [level=4] [ref=f36e1266]
+              - generic [ref=f36e1267]:
+                - paragraph [ref=f36e1268]: 6 Offers
+                - paragraph [ref=f36e1269]: 3 Coupons
+            - generic [ref=f36e1271]:
+              - link "Add to wishlist" [ref=f36e1273] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1276] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/watsons-1765
+                - img "Watsons" [ref=f36e1278]
+              - link [ref=f36e1279] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/watsons-1765
+                - heading "Watsons Discount Code" [level=4] [ref=f36e1280]
+              - heading "Watsons 10% Discount Code Promo Code" [level=4] [ref=f36e1282]
+              - generic [ref=f36e1283]:
+                - paragraph [ref=f36e1284]: 1 Offer
+                - paragraph [ref=f36e1285]: 1 Coupon
+            - generic [ref=f36e1287]:
+              - link "Add to wishlist" [ref=f36e1289] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1292] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mashaer-3579
+                - img "Mashaer" [ref=f36e1294]
+              - link [ref=f36e1295] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mashaer-3579
+                - heading "Mashaer Discount Code" [level=4] [ref=f36e1296]
+              - heading "Mashaer 50% Discount Code Promo Code" [level=4] [ref=f36e1298]
+              - generic [ref=f36e1299]:
+                - paragraph [ref=f36e1300]: 1 Offer
+                - paragraph [ref=f36e1301]: 1 Coupon
+            - generic [ref=f36e1303]:
+              - link "Add to wishlist" [ref=f36e1305] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1308] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sporter-3129
+                - img "Sporter" [ref=f36e1310]
+              - link [ref=f36e1311] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sporter-3129
+                - heading "Sporter Discount Code" [level=4] [ref=f36e1312]
+              - heading "Sporter 10% Discount Code Promo Code" [level=4] [ref=f36e1314]
+              - generic [ref=f36e1315]:
+                - paragraph [ref=f36e1316]: 1 Offer
+                - paragraph [ref=f36e1317]: 1 Coupon
+            - generic [ref=f36e1319]:
+              - link "Add to wishlist" [ref=f36e1321] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1324] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ulta-beauty-3438
+                - img "Ulta Beauty" [ref=f36e1326]
+              - link [ref=f36e1327] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ulta-beauty-3438
+                - heading "Ulta Beauty Discount Code" [level=4] [ref=f36e1328]
+              - heading "Ulta Beauty 10% Discount Code Promo Code" [level=4] [ref=f36e1330]
+              - generic [ref=f36e1331]:
+                - paragraph [ref=f36e1332]: 2 Offers
+                - paragraph [ref=f36e1333]: 1 Coupon
+            - generic [ref=f36e1335]:
+              - link "Add to wishlist" [ref=f36e1337] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1340] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ubuy-2002
+                - img "Ubuy" [ref=f36e1342]
+              - link [ref=f36e1343] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ubuy-2002
+                - heading "Ubuy Discount Code" [level=4] [ref=f36e1344]
+              - heading "Ubuy 5% Discount Code Promo Code" [level=4] [ref=f36e1346]
+              - generic [ref=f36e1347]:
+                - paragraph [ref=f36e1348]: 6 Offers
+                - paragraph [ref=f36e1349]: 1 Coupon
+            - generic [ref=f36e1351]:
+              - link "Add to wishlist" [ref=f36e1353] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1356] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/airalo-3078
+                - img "Airalo" [ref=f36e1358]
+              - link [ref=f36e1359] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/airalo-3078
+                - heading "Airalo Discount Code" [level=4] [ref=f36e1360]
+              - heading "Airalo 15% Discount Code Promo Code" [level=4] [ref=f36e1362]
+              - generic [ref=f36e1363]:
+                - paragraph [ref=f36e1364]: 3 Offers
+                - paragraph [ref=f36e1365]: 2 Coupons
+            - generic [ref=f36e1367]:
+              - link "Add to wishlist" [ref=f36e1369] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1372] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/igp-2475
+                - img "Igp" [ref=f36e1374]
+              - link [ref=f36e1375] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/igp-2475
+                - heading "Igp Discount Code" [level=4] [ref=f36e1376]
+              - heading "Igp 10% Discount Code Promo Code" [level=4] [ref=f36e1378]
+              - generic [ref=f36e1379]:
+                - paragraph [ref=f36e1380]: 2 Offers
+                - paragraph [ref=f36e1381]: 1 Coupon
+            - generic [ref=f36e1383]:
+              - link "Add to wishlist" [ref=f36e1385] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1388] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bath-body-works-1629
+                - img "Bath & Body Works" [ref=f36e1390]
+              - link [ref=f36e1391] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bath-body-works-1629
+                - heading "Bath & Body Works Discount Code" [level=4] [ref=f36e1392]
+              - heading "Bath & Body Works Discount Code Promo Code" [level=4] [ref=f36e1394]
+              - generic [ref=f36e1395]:
+                - paragraph [ref=f36e1396]: 1 Offer
+                - paragraph [ref=f36e1397]: 0 Coupons
+            - generic [ref=f36e1399]:
+              - link "Add to wishlist" [ref=f36e1401] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1404] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/next-1311
+                - img "Next" [ref=f36e1406]
+              - link [ref=f36e1407] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/next-1311
+                - heading "Next Discount Code" [level=4] [ref=f36e1408]
+              - heading "Next Discount Code Promo Code" [level=4] [ref=f36e1410]
+              - generic [ref=f36e1411]:
+                - paragraph [ref=f36e1412]: 1 Offer
+                - paragraph [ref=f36e1413]: 0 Coupons
+            - generic [ref=f36e1415]:
+              - link "Add to wishlist" [ref=f36e1417] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1420] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/thedealoutlet-2707
+                - img "Thedealoutlet" [ref=f36e1422]
+              - link [ref=f36e1423] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/thedealoutlet-2707
+                - heading "Thedealoutlet Discount Code" [level=4] [ref=f36e1424]
+              - heading "Thedealoutlet 10% Discount Code Promo Code" [level=4] [ref=f36e1426]
+              - generic [ref=f36e1427]:
+                - paragraph [ref=f36e1428]: 1 Offer
+                - paragraph [ref=f36e1429]: 1 Coupon
+            - generic [ref=f36e1431]:
+              - link "Add to wishlist" [ref=f36e1433] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1436] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bateel-3422
+                - img "Bateel" [ref=f36e1438]
+              - link [ref=f36e1439] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/bateel-3422
+                - heading "Bateel Discount Code" [level=4] [ref=f36e1440]
+              - heading "Bateel 15% Discount Code Promo Code" [level=4] [ref=f36e1442]
+              - generic [ref=f36e1443]:
+                - paragraph [ref=f36e1444]: 5 Offers
+                - paragraph [ref=f36e1445]: 1 Coupon
+            - generic [ref=f36e1447]:
+              - link "Add to wishlist" [ref=f36e1449] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1452] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/charlotte-tilbury-coupons-3113
+                - img "Charlotte Tilbury Coupons" [ref=f36e1454]
+              - link [ref=f36e1455] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/charlotte-tilbury-coupons-3113
+                - heading "Charlotte Tilbury Coupons Discount Code" [level=4] [ref=f36e1456]
+              - heading "Charlotte Tilbury Coupons 15% Discount Code Promo Code" [level=4] [ref=f36e1458]
+              - generic [ref=f36e1459]:
+                - paragraph [ref=f36e1460]: 4 Offers
+                - paragraph [ref=f36e1461]: 3 Coupons
+            - generic [ref=f36e1463]:
+              - link "Add to wishlist" [ref=f36e1465] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1468] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ferns-n-petals-1754
+                - img "Ferns n Petals" [ref=f36e1470]
+              - link [ref=f36e1471] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ferns-n-petals-1754
+                - heading "Ferns n Petals Discount Code" [level=4] [ref=f36e1472]
+              - heading "Ferns n Petals 15% Discount Code Promo Code" [level=4] [ref=f36e1474]
+              - generic [ref=f36e1475]:
+                - paragraph [ref=f36e1476]: 3 Offers
+                - paragraph [ref=f36e1477]: 3 Coupons
+            - generic [ref=f36e1479]:
+              - link "Add to wishlist" [ref=f36e1481] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1484] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/izil-1792
+                - img "Izil" [ref=f36e1486]
+              - link [ref=f36e1487] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/izil-1792
+                - heading "Izil Discount Code" [level=4] [ref=f36e1488]
+              - heading "Izil 20% Discount Code Promo Code" [level=4] [ref=f36e1490]
+              - generic [ref=f36e1491]:
+                - paragraph [ref=f36e1492]: 1 Offer
+                - paragraph [ref=f36e1493]: 1 Coupon
+            - generic [ref=f36e1495]:
+              - link "Add to wishlist" [ref=f36e1497] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1500] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/clarks-2298
+                - img "Clarks" [ref=f36e1502]
+              - link [ref=f36e1503] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/clarks-2298
+                - heading "Clarks Discount Code" [level=4] [ref=f36e1504]
+              - heading "Clarks 20% Discount Code Promo Code" [level=4] [ref=f36e1506]
+              - generic [ref=f36e1507]:
+                - paragraph [ref=f36e1508]: 3 Offers
+                - paragraph [ref=f36e1509]: 1 Coupon
+            - generic [ref=f36e1511]:
+              - link "Add to wishlist" [ref=f36e1513] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1516] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/muji-3379
+                - img "Muji" [ref=f36e1518]
+              - link [ref=f36e1519] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/muji-3379
+                - heading "Muji Discount Code" [level=4] [ref=f36e1520]
+              - heading "Muji 10% Discount Code Promo Code" [level=4] [ref=f36e1522]
+              - generic [ref=f36e1523]:
+                - paragraph [ref=f36e1524]: 3 Offers
+                - paragraph [ref=f36e1525]: 2 Coupons
+            - generic [ref=f36e1527]:
+              - link "Add to wishlist" [ref=f36e1529] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1532] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/rituals-1863
+                - img "Rituals" [ref=f36e1534]
+              - link [ref=f36e1535] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/rituals-1863
+                - heading "Rituals Discount Code" [level=4] [ref=f36e1536]
+              - heading "Rituals 10% Discount Code Promo Code" [level=4] [ref=f36e1538]
+              - generic [ref=f36e1539]:
+                - paragraph [ref=f36e1540]: 2 Offers
+                - paragraph [ref=f36e1541]: 2 Coupons
+            - generic [ref=f36e1543]:
+              - link "Add to wishlist" [ref=f36e1545] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1548] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/metro-brazil-1838
+                - img "Metro Brazil" [ref=f36e1550]
+              - link [ref=f36e1551] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/metro-brazil-1838
+                - heading "Metro Brazil Discount Code" [level=4] [ref=f36e1552]
+              - heading "Metro Brazil 10% Discount Code Promo Code" [level=4] [ref=f36e1554]
+              - generic [ref=f36e1555]:
+                - paragraph [ref=f36e1556]: 2 Offers
+                - paragraph [ref=f36e1557]: 1 Coupon
+            - generic [ref=f36e1559]:
+              - link "Add to wishlist" [ref=f36e1561] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1564] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ace-1965
+                - img "Ace" [ref=f36e1566]
+              - link [ref=f36e1567] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ace-1965
+                - heading "Ace Discount Code" [level=4] [ref=f36e1568]
+              - heading "Ace 10% Discount Code Promo Code" [level=4] [ref=f36e1570]
+              - generic [ref=f36e1571]:
+                - paragraph [ref=f36e1572]: 1 Offer
+                - paragraph [ref=f36e1573]: 1 Coupon
+            - generic [ref=f36e1575]:
+              - link "Add to wishlist" [ref=f36e1577] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1580] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/klook-3147
+                - img "Klook" [ref=f36e1582]
+              - link [ref=f36e1583] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/klook-3147
+                - heading "Klook Discount Code" [level=4] [ref=f36e1584]
+              - heading "Klook Discount Code Promo Code" [level=4] [ref=f36e1586]
+              - generic [ref=f36e1587]:
+                - paragraph [ref=f36e1588]: 1 Offer
+                - paragraph [ref=f36e1589]: 0 Coupons
+            - generic [ref=f36e1591]:
+              - link "Add to wishlist" [ref=f36e1593] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1596] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/hello-chef-3454
+                - img "Hello Chef" [ref=f36e1598]
+              - link [ref=f36e1599] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/hello-chef-3454
+                - heading "Hello Chef Discount Code" [level=4] [ref=f36e1600]
+              - heading "Hello Chef 400% Discount Code Promo Code" [level=4] [ref=f36e1602]
+              - generic [ref=f36e1603]:
+                - paragraph [ref=f36e1604]: 4 Offers
+                - paragraph [ref=f36e1605]: 2 Coupons
+            - generic [ref=f36e1607]:
+              - link "Add to wishlist" [ref=f36e1609] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1612] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ted-baker-2293
+                - img "Ted Baker" [ref=f36e1614]
+              - link [ref=f36e1615] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ted-baker-2293
+                - heading "Ted Baker Discount Code" [level=4] [ref=f36e1616]
+              - heading "Ted Baker 20% Discount Code Promo Code" [level=4] [ref=f36e1618]
+              - generic [ref=f36e1619]:
+                - paragraph [ref=f36e1620]: 2 Offers
+                - paragraph [ref=f36e1621]: 1 Coupon
+            - generic [ref=f36e1623]:
+              - link "Add to wishlist" [ref=f36e1625] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1628] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/the-body-shop-1693
+                - img "The Body Shop" [ref=f36e1630]
+              - link [ref=f36e1631] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/the-body-shop-1693
+                - heading "The Body Shop Discount Code" [level=4] [ref=f36e1632]
+              - heading "The Body Shop 10% Discount Code Promo Code" [level=4] [ref=f36e1634]
+              - generic [ref=f36e1635]:
+                - paragraph [ref=f36e1636]: 6 Offers
+                - paragraph [ref=f36e1637]: 2 Coupons
+            - generic [ref=f36e1639]:
+              - link "Add to wishlist" [ref=f36e1641] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1644] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/damas-jewellery-2174
+                - img "Damas Jewellery" [ref=f36e1646]
+              - link [ref=f36e1647] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/damas-jewellery-2174
+                - heading "Damas Jewellery Discount Code" [level=4] [ref=f36e1648]
+              - heading "Damas Jewellery 5% Discount Code Promo Code" [level=4] [ref=f36e1650]
+              - generic [ref=f36e1651]:
+                - paragraph [ref=f36e1652]: 2 Offers
+                - paragraph [ref=f36e1653]: 2 Coupons
+            - generic [ref=f36e1655]:
+              - link "Add to wishlist" [ref=f36e1657] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1660] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/kadi-3039
+                - img "Kadi" [ref=f36e1662]
+              - link [ref=f36e1663] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/kadi-3039
+                - heading "Kadi Discount Code" [level=4] [ref=f36e1664]
+              - heading "Kadi 5% Discount Code Promo Code" [level=4] [ref=f36e1666]
+              - generic [ref=f36e1667]:
+                - paragraph [ref=f36e1668]: 2 Offers
+                - paragraph [ref=f36e1669]: 1 Coupon
+            - generic [ref=f36e1671]:
+              - link "Add to wishlist" [ref=f36e1673] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1676] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/myprotein-2774
+                - img "MyProtein" [ref=f36e1678]
+              - link [ref=f36e1679] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/myprotein-2774
+                - heading "MyProtein Discount Code" [level=4] [ref=f36e1680]
+              - heading "MyProtein 10% Discount Code Promo Code" [level=4] [ref=f36e1682]
+              - generic [ref=f36e1683]:
+                - paragraph [ref=f36e1684]: 4 Offers
+                - paragraph [ref=f36e1685]: 1 Coupon
+            - generic [ref=f36e1687]:
+              - link "Add to wishlist" [ref=f36e1689] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1692] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dkny-2836
+                - img "DKNY" [ref=f36e1694]
+              - link [ref=f36e1695] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/dkny-2836
+                - heading "DKNY Discount Code" [level=4] [ref=f36e1696]
+              - heading "DKNY 20% Discount Code Promo Code" [level=4] [ref=f36e1698]
+              - generic [ref=f36e1699]:
+                - paragraph [ref=f36e1700]: 6 Offers
+                - paragraph [ref=f36e1701]: 1 Coupon
+            - generic [ref=f36e1703]:
+              - link "Add to wishlist" [ref=f36e1705] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1708] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sandro-2142
+                - img "Sandro" [ref=f36e1710]
+              - link [ref=f36e1711] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/sandro-2142
+                - heading "Sandro Discount Code" [level=4] [ref=f36e1712]
+              - heading "Sandro 15% Discount Code Promo Code" [level=4] [ref=f36e1714]
+              - generic [ref=f36e1715]:
+                - paragraph [ref=f36e1716]: 1 Offer
+                - paragraph [ref=f36e1717]: 1 Coupon
+            - generic [ref=f36e1719]:
+              - link "Add to wishlist" [ref=f36e1721] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1724] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ticketstodo-2975
+                - img "TicketsToDo" [ref=f36e1726]
+              - link [ref=f36e1727] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ticketstodo-2975
+                - heading "TicketsToDo Discount Code" [level=4] [ref=f36e1728]
+              - heading "TicketsToDo 5% Discount Code Promo Code" [level=4] [ref=f36e1730]
+              - generic [ref=f36e1731]:
+                - paragraph [ref=f36e1732]: 2 Offers
+                - paragraph [ref=f36e1733]: 1 Coupon
+            - generic [ref=f36e1735]:
+              - link "Add to wishlist" [ref=f36e1737] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1740] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/agoda-2740
+                - img "Agoda" [ref=f36e1742]
+              - link [ref=f36e1743] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/agoda-2740
+                - heading "Agoda Discount Code" [level=4] [ref=f36e1744]
+              - heading "Agoda Discount Code Promo Code" [level=4] [ref=f36e1746]
+              - generic [ref=f36e1747]:
+                - paragraph [ref=f36e1748]: 1 Offer
+                - paragraph [ref=f36e1749]: 0 Coupons
+            - generic [ref=f36e1751]:
+              - link "Add to wishlist" [ref=f36e1753] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1756] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/banggood-2761
+                - img "Banggood" [ref=f36e1758]
+              - link [ref=f36e1759] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/banggood-2761
+                - heading "Banggood Discount Code" [level=4] [ref=f36e1760]
+              - heading "Banggood Discount Code Promo Code" [level=4] [ref=f36e1762]
+              - generic [ref=f36e1763]:
+                - paragraph [ref=f36e1764]: 1 Offer
+                - paragraph [ref=f36e1765]: 0 Coupons
+            - generic [ref=f36e1767]:
+              - link "Add to wishlist" [ref=f36e1769] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1772] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/maje-2494
+                - img "Maje" [ref=f36e1774]
+              - link [ref=f36e1775] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/maje-2494
+                - heading "Maje Discount Code" [level=4] [ref=f36e1776]
+              - heading "Maje 15% Discount Code Promo Code" [level=4] [ref=f36e1778]
+              - generic [ref=f36e1779]:
+                - paragraph [ref=f36e1780]: 3 Offers
+                - paragraph [ref=f36e1781]: 1 Coupon
+            - generic [ref=f36e1783]:
+              - link "Add to wishlist" [ref=f36e1785] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1788] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/etihad-airways-2698
+                - img "Etihad Airways" [ref=f36e1790]
+              - link [ref=f36e1791] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/etihad-airways-2698
+                - heading "Etihad Airways Discount Code" [level=4] [ref=f36e1792]
+              - heading "Etihad Airways Discount Code Promo Code" [level=4] [ref=f36e1794]
+              - generic [ref=f36e1795]:
+                - paragraph [ref=f36e1796]: 1 Offer
+                - paragraph [ref=f36e1797]: 0 Coupons
+            - generic [ref=f36e1799]:
+              - link "Add to wishlist" [ref=f36e1801] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1804] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/farfetch-2589
+                - img "Farfetch" [ref=f36e1806]
+              - link [ref=f36e1807] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/farfetch-2589
+                - heading "Farfetch Discount Code" [level=4] [ref=f36e1808]
+              - heading "Farfetch Discount Code Promo Code" [level=4] [ref=f36e1810]
+              - generic [ref=f36e1811]:
+                - paragraph [ref=f36e1812]: 2 Offers
+                - paragraph [ref=f36e1813]: 0 Coupons
+            - generic [ref=f36e1815]:
+              - link "Add to wishlist" [ref=f36e1817] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1820] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/go-to-gate-2627
+                - img "Go To Gate" [ref=f36e1822]
+              - link [ref=f36e1823] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/go-to-gate-2627
+                - heading "Go To Gate Discount Code" [level=4] [ref=f36e1824]
+              - heading "Go To Gate Discount Code Promo Code" [level=4] [ref=f36e1826]
+              - generic [ref=f36e1827]:
+                - paragraph [ref=f36e1828]: 0 Offers
+                - paragraph [ref=f36e1829]: 0 Coupons
+            - generic [ref=f36e1831]:
+              - link "Add to wishlist" [ref=f36e1833] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1836] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/lookfantastic-2636
+                - img "Lookfantastic" [ref=f36e1838]
+              - link [ref=f36e1839] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/lookfantastic-2636
+                - heading "Lookfantastic Discount Code" [level=4] [ref=f36e1840]
+              - heading "Lookfantastic Discount Code Promo Code" [level=4] [ref=f36e1842]
+              - generic [ref=f36e1843]:
+                - paragraph [ref=f36e1844]: 1 Offer
+                - paragraph [ref=f36e1845]: 0 Coupons
+            - generic [ref=f36e1847]:
+              - link "Add to wishlist" [ref=f36e1849] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1852] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/menakart-1972
+                - img "Menakart" [ref=f36e1854]
+              - link [ref=f36e1855] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/menakart-1972
+                - heading "Menakart Discount Code" [level=4] [ref=f36e1856]
+              - heading "Menakart Discount Code Promo Code" [level=4] [ref=f36e1858]
+              - generic [ref=f36e1859]:
+                - paragraph [ref=f36e1860]: 1 Offer
+                - paragraph [ref=f36e1861]: 0 Coupons
+            - generic [ref=f36e1863]:
+              - link "Add to wishlist" [ref=f36e1865] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1868] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mytrip-2618
+                - img "Mytrip" [ref=f36e1870]
+              - link [ref=f36e1871] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/mytrip-2618
+                - heading "Mytrip Discount Code" [level=4] [ref=f36e1872]
+              - heading "Mytrip Discount Code Promo Code" [level=4] [ref=f36e1874]
+              - generic [ref=f36e1875]:
+                - paragraph [ref=f36e1876]: 1 Offer
+                - paragraph [ref=f36e1877]: 0 Coupons
+            - generic [ref=f36e1879]:
+              - link "Add to wishlist" [ref=f36e1881] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1884] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/storeus-2108
+                - img "Storeus" [ref=f36e1886]
+              - link [ref=f36e1887] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/storeus-2108
+                - heading "Storeus Discount Code" [level=4] [ref=f36e1888]
+              - heading "Storeus 10% Discount Code Promo Code" [level=4] [ref=f36e1890]
+              - generic [ref=f36e1891]:
+                - paragraph [ref=f36e1892]: 3 Offers
+                - paragraph [ref=f36e1893]: 1 Coupon
+            - generic [ref=f36e1895]:
+              - link "Add to wishlist" [ref=f36e1897] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1900] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/soukare-2586
+                - img "Soukare" [ref=f36e1902]
+              - link [ref=f36e1903] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/soukare-2586
+                - heading "Soukare Discount Code" [level=4] [ref=f36e1904]
+              - heading "Soukare Discount Code Promo Code" [level=4] [ref=f36e1906]
+              - generic [ref=f36e1907]:
+                - paragraph [ref=f36e1908]: 1 Offer
+                - paragraph [ref=f36e1909]: 0 Coupons
+            - generic [ref=f36e1911]:
+              - link "Add to wishlist" [ref=f36e1913] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1916] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/the-outnet-2587
+                - img "The Outnet" [ref=f36e1918]
+              - link [ref=f36e1919] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/the-outnet-2587
+                - heading "The Outnet Discount Code" [level=4] [ref=f36e1920]
+              - heading "The Outnet Discount Code Promo Code" [level=4] [ref=f36e1922]
+              - generic [ref=f36e1923]:
+                - paragraph [ref=f36e1924]: 1 Offer
+                - paragraph [ref=f36e1925]: 0 Coupons
+            - generic [ref=f36e1927]:
+              - link "Add to wishlist" [ref=f36e1929] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1932] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ysl-beauty-2585
+                - img "YSL Beauty" [ref=f36e1934]
+              - link [ref=f36e1935] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/ysl-beauty-2585
+                - heading "YSL Beauty Discount Code" [level=4] [ref=f36e1936]
+              - heading "YSL Beauty Discount Code Promo Code" [level=4] [ref=f36e1938]
+              - generic [ref=f36e1939]:
+                - paragraph [ref=f36e1940]: 1 Offer
+                - paragraph [ref=f36e1941]: 0 Coupons
+            - generic [ref=f36e1943]:
+              - link "Add to wishlist" [ref=f36e1945] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1948] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nike-2268
+                - img "Nike" [ref=f36e1950]
+              - link [ref=f36e1951] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/nike-2268
+                - heading "Nike Discount Code" [level=4] [ref=f36e1952]
+              - heading "Nike Discount Code Promo Code" [level=4] [ref=f36e1954]
+              - generic [ref=f36e1955]:
+                - paragraph [ref=f36e1956]: 1 Offer
+                - paragraph [ref=f36e1957]: 0 Coupons
+            - generic [ref=f36e1959]:
+              - link "Add to wishlist" [ref=f36e1961] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1964] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/barcelo-2813
+                - img "Barcelo" [ref=f36e1966]
+              - link [ref=f36e1967] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/barcelo-2813
+                - heading "Barcelo Discount Code" [level=4] [ref=f36e1968]
+              - heading "Barcelo Discount Code Promo Code" [level=4] [ref=f36e1970]
+              - generic [ref=f36e1971]:
+                - paragraph [ref=f36e1972]: 1 Offer
+                - paragraph [ref=f36e1973]: 0 Coupons
+            - generic [ref=f36e1975]:
+              - link "Add to wishlist" [ref=f36e1977] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1980] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/qatar-airways-2637
+                - img "Qatar Airways" [ref=f36e1982]
+              - link [ref=f36e1983] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/qatar-airways-2637
+                - heading "Qatar Airways Discount Code" [level=4] [ref=f36e1984]
+              - heading "Qatar Airways Discount Code Promo Code" [level=4] [ref=f36e1986]
+              - generic [ref=f36e1987]:
+                - paragraph [ref=f36e1988]: 1 Offer
+                - paragraph [ref=f36e1989]: 0 Coupons
+            - generic [ref=f36e1991]:
+              - link "Add to wishlist" [ref=f36e1993] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - link [ref=f36e1996] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/shein-3176
+                - img "Shein" [ref=f36e1998]
+              - link [ref=f36e1999] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/shein-3176
+                - heading "Shein Discount Code" [level=4] [ref=f36e2000]
+              - heading "Shein Discount Code Promo Code" [level=4] [ref=f36e2002]
+              - generic [ref=f36e2003]:
+                - paragraph [ref=f36e2004]: 1 Offer
+                - paragraph [ref=f36e2005]: 0 Coupons
+        - generic [ref=f36e2008]:
+          - generic [ref=f36e2010]:
+            - img "Coupons from Your Favorite Brands" [ref=f36e2012]
+            - generic [ref=f36e2013]:
+              - heading "Top Retailers Featured on ClicFlyer in United Arab Emirates" [level=3] [ref=f36e2014]
+              - paragraph [ref=f36e2015]:
+                - text: At ClicFlyer, we proudly bring you the best promo codes and offers in United Arab Emirates from top retailers you know and trust. From major supermarkets like
+                - link "Max" [ref=f36e2016] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/max-fashion-1407
+                - text: ", Noon, Namshi,"
+                - link "iHerb" [ref=f36e2017] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/iherb-2417
+                - text: ", Amazon,"
+                - link "Temu" [ref=f36e2018] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/temu-2524
+                - text: ", H&M and more fashion favorites under one roof. Whether you prefer shopping online or visiting stores, you’ll find amazing United Arab Emirates deals updated weekly. We focus on featuring only reliable brands so that your online shopping experience is secure, easy, and full of savings. Start exploring the latest United Arab Emirates offers from your favorite retailers and enjoy a smarter way to shop across United Arab Emirates."
+          - generic [ref=f36e2020]:
+            - img "Explore Top Deals and Discounts" [ref=f36e2022]
+            - generic [ref=f36e2023]:
+              - heading "Popular Shopping Categories for Coupons on ClicFlyer" [level=3] [ref=f36e2024]
+              - paragraph [ref=f36e2025]: At ClicFlyer, we know every shopper has different needs — and that’s why we cover it all. From your weekly grocery runs to the latest fashion drops and the newest tech gadgets, we bring you the best coupons and discount codes for United Arab Emirates. Love shopping online? So do we. That’s why we make sure you find the best deals whether you’re stocking your fridge or refreshing your wardrobe. Looking for beauty must-haves or home essentials? We've got offers in United Arab Emirates that help you save without giving up the brands you love. With new promo codes and United Arab Emirates deals updated frequently, shopping smart has never been this easy — or this exciting.
+          - generic [ref=f36e2027]:
+            - img "Coupons and Discounts" [ref=f36e2029]
+            - generic [ref=f36e2030]:
+              - heading "Online Shopping Discounts & Coupons 2026 in United Arab Emirates" [level=3] [ref=f36e2031]
+              - paragraph [ref=f36e2032]:
+                - text: There’s nothing better than scoring a great deal, especially when you’re shopping online. At ClicFlyer, we make it easy to find the hottest
+                - link "Namshi UAE codes" [ref=f36e2033] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/namshi-1529
+                - text: ", Temu discount codes,"
+                - link "Noon coupons" [ref=f36e2034] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/noon-1655
+                - text: or
+                - link "Amazon vouchers" [ref=f36e2035] [cursor=pointer]:
+                  - /url: https://clicflyer.com/coupons/en/united-arab-emirates/codes/amazon-1452
+                - text: — all in one place. 2026 is shaping up to be a huge year for online shopping in United Arab Emirates, and we’re here to make sure you never miss out. Whether you're upgrading your phone, grabbing a new outfit, or just picking up daily essentials, we help you save with real, up-to-date United Arab Emirates deals. No endless searching, no expired coupons — just simple, smart savings that actually work.
+        - generic [ref=f36e2037]:
+          - heading "Frequently Asked Questions" [level=2] [ref=f36e2040]
+          - generic [ref=f36e2041]:
+            - generic [ref=f36e2043]:
+              - generic [ref=f36e2045] [cursor=pointer]:
+                - paragraph [ref=f36e2046]: Are ClicFlyer coupons free to use?
+                - generic [ref=f36e2047]: 
+              - generic [ref=f36e2050] [cursor=pointer]:
+                - paragraph [ref=f36e2051]: How often are coupons updated on ClicFlyer?
+                - generic [ref=f36e2052]: 
+              - generic [ref=f36e2055] [cursor=pointer]:
+                - paragraph [ref=f36e2056]: Can I use ClicFlyer coupons for online shopping?
+                - generic [ref=f36e2057]: 
+            - generic [ref=f36e2060]:
+              - generic [ref=f36e2062] [cursor=pointer]:
+                - paragraph [ref=f36e2063]: How do I redeem the coupon codes?
+                - generic [ref=f36e2064]: 
+              - generic [ref=f36e2067] [cursor=pointer]:
+                - paragraph [ref=f36e2068]: Do the coupons expire?
+                - generic [ref=f36e2069]: 
+      - generic [ref=f36e2072]:
+        - generic [ref=f36e2075]:
+          - generic [ref=f36e2076]:
+            - term [ref=f36e2077]: My Account
+            - definition [ref=f36e2078]:
+              - link "Login" [ref=f36e2079] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=f36e2080]:
+              - link "Shopping list" [ref=f36e2081] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=f36e2082]:
+              - link "My Offers" [ref=f36e2083] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f36e2084]:
+            - term [ref=f36e2085]: QUICK LINKS
+            - definition [ref=f36e2086]:
+              - link "Retailers" [ref=f36e2087] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=f36e2088]:
+              - link "Categories" [ref=f36e2089] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=f36e2090]:
+              - link "Offers" [ref=f36e2091] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=f36e2092]:
+              - link "Coupons & Deals" [ref=f36e2093] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=f36e2094]:
+            - term [ref=f36e2095]: INFORMATION
+            - definition [ref=f36e2096]:
+              - link "How to use Clicflyer" [ref=f36e2097] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=f36e2098]:
+              - link "FAQ" [ref=f36e2099] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=f36e2100]:
+              - link "Terms and Conditions" [ref=f36e2101] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=f36e2102]:
+              - link "Privacy Policy" [ref=f36e2103] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=f36e2104]:
+            - term [ref=f36e2105]: Contact Us
+            - definition [ref=f36e2106]:
+              - link "support@clicflyer.com" [ref=f36e2107] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=f36e2108]:
+              - link "Become a Partner" [ref=f36e2109] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=f36e2110]:
+            - term [ref=f36e2111]: Get App
+            - definition [ref=f36e2112]:
+              - list [ref=f36e2113]:
+                - listitem [ref=f36e2114]:
+                  - link [ref=f36e2115] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "Google Play Store" [ref=f36e2116]
+                - listitem [ref=f36e2117]:
+                  - link [ref=f36e2118] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "IOS App Store" [ref=f36e2119]
+            - term [ref=f36e2120]: Social Media
+            - definition [ref=f36e2121]:
+              - list [ref=f36e2122]:
+                - listitem [ref=f36e2123]:
+                  - link "Instagram":
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram"
+                - listitem [ref=f36e2124]:
+                  - link "Facebook":
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook"
+                - listitem [ref=f36e2125]:
+                  - link "LinkedIn":
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn"
+                - listitem [ref=f36e2126]:
+                  - link "Youtube":
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube"
+        - generic [ref=f36e2129]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=f36e2130] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text: + + + +  .  .  . 
+  - generic: .
+  - link:
+    - /url: "#"

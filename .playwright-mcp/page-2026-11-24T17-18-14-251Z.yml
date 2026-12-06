@@ -1,0 +1,254 @@
+- generic [active] [ref=f32e1]:
+  - generic [ref=f32e2]:
+    - banner [ref=f32e3]:
+      - generic [ref=f32e4]:
+        - generic [ref=f32e7]:
+          - generic [ref=f32e8]:
+            - generic:
+              - generic:
+                - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=f32e11] [cursor=pointer]':
+                  - /url: javascript:void(0)
+                  - generic [ref=f32e12]:
+                    - img "United Arab Emirates" [ref=f32e13]
+                    - generic [ref=f32e14]: "United Arab Emirates :"
+                    - generic [ref=f32e15]: Abu Dhabi
+                    - generic [ref=f32e16]: 
+                - link "English " [ref=f32e19] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f32e20]: English
+                  - generic [ref=f32e21]: 
+          - generic [ref=f32e23]:
+            - generic [ref=f32e24]:
+              - link "Login" [ref=f32e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - text: OR
+              - link "Register" [ref=f32e26] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - link "Shopping list" [ref=f32e28] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "My Offers" [ref=f32e33] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - navigation [ref=f32e36]:
+          - generic [ref=f32e39]:
+            - generic [ref=f32e40]:
+              - generic [ref=f32e41]: 
+              - link [ref=f32e45] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - img "Clicflyer Logo" [ref=f32e46]
+              - generic [ref=f32e48]:
+                - textbox "Search for Product & Brands" [ref=f32e49]
+                - generic [aria-hidden] [ref=f32e51] [cursor=pointer]: 
+                - button "" [ref=f32e52] [cursor=pointer]
+            - generic:              
+    - generic [ref=f32e54]:
+      - generic [ref=f32e56]:
+        - heading "Categories" [level=1] [ref=f32e58]
+        - generic [ref=f32e60]:
+          - link "Electronics products 1134 offers Electronics Tv, Mobile, Laptop" [ref=f32e62] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/electronics-13
+            - generic [ref=f32e64]:
+              - img "Electronics products" [ref=f32e66]
+              - generic [ref=f32e67]:
+                - generic [ref=f32e68]: 1134 offers
+                - generic [ref=f32e69]: Electronics
+                - generic [ref=f32e70]: Tv, Mobile, Laptop
+          - link "Grocery products 968 offers Grocery Rice, Oil, Pasta" [ref=f32e72] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/grocery-6
+            - generic [ref=f32e74]:
+              - img "Grocery products" [ref=f32e76]
+              - generic [ref=f32e77]:
+                - generic [ref=f32e78]: 968 offers
+                - generic [ref=f32e79]: Grocery
+                - generic [ref=f32e80]: Rice, Oil, Pasta
+          - link "Fruits & Vegetables products 405 offers Fruits & Vegetables Apple, Potato, Dates" [ref=f32e82] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/fruits-vegetables-1
+            - generic [ref=f32e84]:
+              - img "Fruits & Vegetables products" [ref=f32e86]
+              - generic [ref=f32e87]:
+                - generic [ref=f32e88]: 405 offers
+                - generic [ref=f32e89]: Fruits & Vegetables
+                - generic [ref=f32e90]: Apple, Potato, Dates
+          - link "Dairy products 357 offers Dairy Milk, Cheese, Laban" [ref=f32e92] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/dairy-4
+            - generic [ref=f32e94]:
+              - img "Dairy products" [ref=f32e96]
+              - generic [ref=f32e97]:
+                - generic [ref=f32e98]: 357 offers
+                - generic [ref=f32e99]: Dairy
+                - generic [ref=f32e100]: Milk, Cheese, Laban
+          - link "Meat & Fish products 266 offers Meat & Fish Chicken, Lamb, Fish" [ref=f32e102] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/meat-fish-2
+            - generic [ref=f32e104]:
+              - img "Meat & Fish products" [ref=f32e106]
+              - generic [ref=f32e107]:
+                - generic [ref=f32e108]: 266 offers
+                - generic [ref=f32e109]: Meat & Fish
+                - generic [ref=f32e110]: Chicken, Lamb, Fish
+          - link "Frozen Foods products 414 offers Frozen Foods Frozen Meat, Ice cream" [ref=f32e112] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/frozen-foods-5
+            - generic [ref=f32e114]:
+              - img "Frozen Foods products" [ref=f32e116]
+              - generic [ref=f32e117]:
+                - generic [ref=f32e118]: 414 offers
+                - generic [ref=f32e119]: Frozen Foods
+                - generic [ref=f32e120]: Frozen Meat, Ice cream
+          - link "Confectionary, Snacks products 395 offers Confectionary, Snacks Chocolate, Chips" [ref=f32e122] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/confectionary-snacks-7
+            - generic [ref=f32e124]:
+              - img "Confectionary, Snacks products" [ref=f32e126]
+              - generic [ref=f32e127]:
+                - generic [ref=f32e128]: 395 offers
+                - generic [ref=f32e129]: Confectionary, Snacks
+                - generic [ref=f32e130]: Chocolate, Chips
+          - link "Health & Beauty products 1532 offers Health & Beauty Soap, Cream, Shampoo" [ref=f32e132] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/health-beauty-9
+            - generic [ref=f32e134]:
+              - img "Health & Beauty products" [ref=f32e136]
+              - generic [ref=f32e137]:
+                - generic [ref=f32e138]: 1532 offers
+                - generic [ref=f32e139]: Health & Beauty
+                - generic [ref=f32e140]: Soap, Cream, Shampoo
+          - link "Beverages products 317 offers Beverages Cola, Juice, Tea" [ref=f32e142] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/beverages-8
+            - generic [ref=f32e144]:
+              - img "Beverages products" [ref=f32e146]
+              - generic [ref=f32e147]:
+                - generic [ref=f32e148]: 317 offers
+                - generic [ref=f32e149]: Beverages
+                - generic [ref=f32e150]: Cola, Juice, Tea
+          - link "Bakery products 212 offers Bakery Bread, Cake, Pastry" [ref=f32e152] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/bakery-3
+            - generic [ref=f32e154]:
+              - img "Bakery products" [ref=f32e156]
+              - generic [ref=f32e157]:
+                - generic [ref=f32e158]: 212 offers
+                - generic [ref=f32e159]: Bakery
+                - generic [ref=f32e160]: Bread, Cake, Pastry
+          - link "Laundry & Cleaning products 373 offers Laundry & Cleaning Detergent, Cleaners" [ref=f32e162] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/laundry-cleaning-10
+            - generic [ref=f32e164]:
+              - img "Laundry & Cleaning products" [ref=f32e166]
+              - generic [ref=f32e167]:
+                - generic [ref=f32e168]: 373 offers
+                - generic [ref=f32e169]: Laundry & Cleaning
+                - generic [ref=f32e170]: Detergent, Cleaners
+          - link "Paper & Disposables products 222 offers Paper & Disposables Tissues, Foils" [ref=f32e172] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/paper-disposables-11
+            - generic [ref=f32e174]:
+              - img "Paper & Disposables products" [ref=f32e176]
+              - generic [ref=f32e177]:
+                - generic [ref=f32e178]: 222 offers
+                - generic [ref=f32e179]: Paper & Disposables
+                - generic [ref=f32e180]: Tissues, Foils
+          - link "Baby & Mom products 185 offers Baby & Mom Baby Food, Diapers" [ref=f32e182] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/baby-mom-12
+            - generic [ref=f32e184]:
+              - img "Baby & Mom products" [ref=f32e186]
+              - generic [ref=f32e187]:
+                - generic [ref=f32e188]: 185 offers
+                - generic [ref=f32e189]: Baby & Mom
+                - generic [ref=f32e190]: Baby Food, Diapers
+          - link "Home, Furniture, Pets products 1478 offers Home, Furniture, Pets Cookware, Dining" [ref=f32e192] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/home-furniture-pets-14
+            - generic [ref=f32e194]:
+              - img "Home, Furniture, Pets products" [ref=f32e196]
+              - generic [ref=f32e197]:
+                - generic [ref=f32e198]: 1478 offers
+                - generic [ref=f32e199]: Home, Furniture, Pets
+                - generic [ref=f32e200]: Cookware, Dining
+          - link "Clothing & Footwear products 350 offers Clothing & Footwear Shirt, Pants, Shoes" [ref=f32e202] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category/clothing-footwear-15
+            - generic [ref=f32e204]:
+              - img "Clothing & Footwear products" [ref=f32e206]
+              - generic [ref=f32e207]:
+                - generic [ref=f32e208]: 350 offers
+                - generic [ref=f32e209]: Clothing & Footwear
+                - generic [ref=f32e210]: Shirt, Pants, Shoes
+      - generic [ref=f32e212]:
+        - generic [ref=f32e215]:
+          - generic [ref=f32e216]:
+            - term [ref=f32e217]: My Account
+            - definition [ref=f32e218]:
+              - link "Login" [ref=f32e219] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=f32e220]:
+              - link "Shopping list" [ref=f32e221] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=f32e222]:
+              - link "My Offers" [ref=f32e223] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f32e224]:
+            - term [ref=f32e225]: QUICK LINKS
+            - definition [ref=f32e226]:
+              - link "Retailers" [ref=f32e227] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=f32e228]:
+              - link "Categories" [ref=f32e229] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=f32e230]:
+              - link "Offers" [ref=f32e231] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=f32e232]:
+              - link "Coupons & Deals" [ref=f32e233] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=f32e234]:
+            - term [ref=f32e235]: INFORMATION
+            - definition [ref=f32e236]:
+              - link "How to use Clicflyer" [ref=f32e237] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=f32e238]:
+              - link "FAQ" [ref=f32e239] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=f32e240]:
+              - link "Terms and Conditions" [ref=f32e241] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=f32e242]:
+              - link "Privacy Policy" [ref=f32e243] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=f32e244]:
+            - term [ref=f32e245]: Contact Us
+            - definition [ref=f32e246]:
+              - link "support@clicflyer.com" [ref=f32e247] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=f32e248]:
+              - link "Become a Partner" [ref=f32e249] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=f32e250]:
+            - term [ref=f32e251]: Get App
+            - definition [ref=f32e252]:
+              - list [ref=f32e253]:
+                - listitem [ref=f32e254]:
+                  - link [ref=f32e255] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "Google Play Store" [ref=f32e256]
+                - listitem [ref=f32e257]:
+                  - link [ref=f32e258] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "IOS App Store" [ref=f32e259]
+            - term [ref=f32e260]: Social Media
+            - definition [ref=f32e261]:
+              - list [ref=f32e262]:
+                - listitem [ref=f32e263]:
+                  - link [ref=f32e264] [cursor=pointer]:
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram" [ref=f32e265]
+                - listitem [ref=f32e266]:
+                  - link [ref=f32e267] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook" [ref=f32e268]
+                - listitem [ref=f32e269]:
+                  - link [ref=f32e270] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn" [ref=f32e271]
+                - listitem [ref=f32e272]:
+                  - link [ref=f32e273] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube" [ref=f32e274]
+        - generic [ref=f32e277]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=f32e278] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

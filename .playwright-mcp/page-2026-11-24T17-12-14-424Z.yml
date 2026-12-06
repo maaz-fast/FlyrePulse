@@ -1,0 +1,295 @@
+- generic [active] [ref=f36e1]:
+  - generic [ref=f36e3]:
+    - generic [ref=f36e5]:
+      - heading "Carrefour Hyper Flyers" [level=1] [ref=f36e7]
+      - generic:
+        - generic:
+          - generic:
+            - generic [ref=f36e9]:
+              - link "×" [ref=f36e10] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - generic [ref=f36e11]: Filter By
+            - tablist [ref=f36e12]:
+              - tab "Categories" [ref=f36e13] [cursor=pointer]
+      - generic [ref=f36e15]:
+        - generic [ref=f36e16]:
+          - link [ref=f36e19] [cursor=pointer]:
+            - /url: javascript:void(0);
+            - img "clicflyer" [ref=f36e20]
+          - generic [ref=f36e24]:
+            - generic [ref=f36e25]: Categories
+            - generic [ref=f36e26]:
+              - searchbox "Search" [ref=f36e27]
+              - generic [aria-hidden] [ref=f36e29] [cursor=pointer]: 
+            - generic [ref=f36e30]:
+              - link "Electronics" [ref=f36e33] [cursor=pointer]:
+                - /url: "#collapse-13"
+                - generic [aria-hidden] [ref=f36e34]: 
+                - text: Electronics
+              - link "Grocery" [ref=f36e37] [cursor=pointer]:
+                - /url: "#collapse-6"
+                - generic [aria-hidden] [ref=f36e38]: 
+                - text: Grocery
+              - link "Fruits & Vegetables" [ref=f36e41] [cursor=pointer]:
+                - /url: "#collapse-1"
+                - generic [aria-hidden] [ref=f36e42]: 
+                - text: Fruits & Vegetables
+              - link "Dairy" [ref=f36e45] [cursor=pointer]:
+                - /url: "#collapse-4"
+                - generic [aria-hidden] [ref=f36e46]: 
+                - text: Dairy
+              - link "Online Coupons" [ref=f36e49] [cursor=pointer]:
+                - /url: "#collapse-16"
+                - generic [aria-hidden] [ref=f36e50]: 
+                - text: Online Coupons
+              - link "Meat & Fish" [ref=f36e53] [cursor=pointer]:
+                - /url: "#collapse-2"
+                - generic [aria-hidden] [ref=f36e54]: 
+                - text: Meat & Fish
+              - link "Frozen Foods" [ref=f36e57] [cursor=pointer]:
+                - /url: "#collapse-5"
+                - generic [aria-hidden] [ref=f36e58]: 
+                - text: Frozen Foods
+              - link "Confectionary, Snacks" [ref=f36e61] [cursor=pointer]:
+                - /url: "#collapse-7"
+                - generic [aria-hidden] [ref=f36e62]: 
+                - text: Confectionary, Snacks
+              - link "Health & Beauty" [ref=f36e65] [cursor=pointer]:
+                - /url: "#collapse-9"
+                - generic [aria-hidden] [ref=f36e66]: 
+                - text: Health & Beauty
+              - link "Beverages" [ref=f36e69] [cursor=pointer]:
+                - /url: "#collapse-8"
+                - generic [aria-hidden] [ref=f36e70]: 
+                - text: Beverages
+              - link "Bakery" [ref=f36e73] [cursor=pointer]:
+                - /url: "#collapse-3"
+                - generic [aria-hidden] [ref=f36e74]: 
+                - text: Bakery
+              - link "Laundry & Cleaning" [ref=f36e77] [cursor=pointer]:
+                - /url: "#collapse-10"
+                - generic [aria-hidden] [ref=f36e78]: 
+                - text: Laundry & Cleaning
+              - link "Paper & Disposables" [ref=f36e81] [cursor=pointer]:
+                - /url: "#collapse-11"
+                - generic [aria-hidden] [ref=f36e82]: 
+                - text: Paper & Disposables
+              - link "Baby & Mom" [ref=f36e85] [cursor=pointer]:
+                - /url: "#collapse-12"
+                - generic [aria-hidden] [ref=f36e86]: 
+                - text: Baby & Mom
+              - link "Home, Furniture, Pets" [ref=f36e89] [cursor=pointer]:
+                - /url: "#collapse-14"
+                - generic [aria-hidden] [ref=f36e90]: 
+                - text: Home, Furniture, Pets
+              - link "Clothing & Footwear" [ref=f36e93] [cursor=pointer]:
+                - /url: "#collapse-15"
+                - generic [aria-hidden] [ref=f36e94]: 
+                - text: Clothing & Footwear
+        - generic [ref=f36e95]:
+          - list [ref=f36e98]:
+            - listitem:
+              - link "Carrefour Hyper National Day Offers":
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers/carrefour-hyper-1049
+                - img "Carrefour Hyper National Day Offers"
+            - listitem [ref=f36e99]: Back
+            - listitem [ref=f36e100]:
+              - generic [ref=f36e101]: 1/32
+            - listitem [ref=f36e102]:
+              - generic [ref=f36e103]: Carrefour Offers
+              - generic [ref=f36e104]: Valid Till Dec 03, 2026
+            - listitem [ref=f36e105]:
+              - generic [ref=f36e106]:
+                - text: .
+                - generic [aria-hidden] [ref=f36e107] [cursor=pointer]: 
+                - searchbox "Search in Carrefour" [ref=f36e108]
+            - listitem
+            - listitem [ref=f36e109]:
+              - generic "Zoom In" [ref=f36e110] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f36e111]: 
+              - generic "Zoom Out" [ref=f36e112] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f36e113]: 
+            - listitem [ref=f36e114]:
+              - link [ref=f36e115] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [aria-hidden] [ref=f36e116]: 
+            - listitem [ref=f36e117]:
+              - link [ref=f36e118] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - generic [aria-hidden] [ref=f36e119]: 
+          - generic [ref=f36e121]:
+            - generic [ref=f36e122]:
+              - list:
+                - listitem [ref=f36e123]:
+                  - img "Carrefour Hyper" [ref=f36e125]
+                - listitem [ref=f36e126]:
+                  - img "Carrefour Hyper" [ref=f36e128]
+                - listitem [ref=f36e129]:
+                  - img "Carrefour Hyper" [ref=f36e131]
+                - listitem [ref=f36e132]:
+                  - img "Carrefour Hyper" [ref=f36e134]
+                - listitem [ref=f36e135]:
+                  - img "Carrefour Hyper" [ref=f36e137]
+                - listitem [ref=f36e138]:
+                  - img "Carrefour Hyper" [ref=f36e140]
+                - listitem [ref=f36e141]:
+                  - img "Carrefour Hyper" [ref=f36e143]
+                - listitem [ref=f36e144]:
+                  - img "Carrefour Hyper" [ref=f36e146]
+                - listitem [ref=f36e147]:
+                  - img "Carrefour Hyper" [ref=f36e149]
+                - listitem [ref=f36e150]:
+                  - img "Carrefour Hyper" [ref=f36e152]
+                - listitem [ref=f36e153]:
+                  - img "Carrefour Hyper" [ref=f36e155]
+                - listitem [ref=f36e156]:
+                  - img "Carrefour Hyper" [ref=f36e158]
+                - listitem [ref=f36e159]:
+                  - img "Carrefour Hyper" [ref=f36e161]
+                - listitem [ref=f36e162]:
+                  - img "Carrefour Hyper" [ref=f36e164]
+                - listitem [ref=f36e165]:
+                  - img "Carrefour Hyper" [ref=f36e167]
+                - listitem [ref=f36e168]:
+                  - img "Carrefour Hyper" [ref=f36e170]
+                - listitem [ref=f36e171]:
+                  - img "Carrefour Hyper" [ref=f36e173]
+                - listitem [ref=f36e174]:
+                  - img "Carrefour Hyper" [ref=f36e176]
+                - listitem [ref=f36e177]:
+                  - img "Carrefour Hyper" [ref=f36e179]
+                - listitem [ref=f36e180]:
+                  - img "Carrefour Hyper" [ref=f36e182]
+                - listitem [ref=f36e183]:
+                  - img "Carrefour Hyper" [ref=f36e185]
+                - listitem [ref=f36e186]:
+                  - img "Carrefour Hyper" [ref=f36e188]
+                - listitem [ref=f36e189]:
+                  - img "Carrefour Hyper" [ref=f36e191]
+                - listitem [ref=f36e192]:
+                  - img "Carrefour Hyper" [ref=f36e194]
+                - listitem [ref=f36e195]:
+                  - img "Carrefour Hyper" [ref=f36e197]
+                - listitem [ref=f36e198]:
+                  - img "Carrefour Hyper" [ref=f36e200]
+                - listitem [ref=f36e201]:
+                  - img "Carrefour Hyper" [ref=f36e203]
+                - listitem [ref=f36e204]:
+                  - img "Carrefour Hyper" [ref=f36e206]
+                - listitem [ref=f36e207]:
+                  - img "Carrefour Hyper" [ref=f36e209]
+                - listitem [ref=f36e210]:
+                  - img "Carrefour Hyper" [ref=f36e212]
+                - listitem [ref=f36e213]:
+                  - img "Carrefour Hyper" [ref=f36e215]
+                - listitem [ref=f36e216]:
+                  - img "Carrefour Hyper" [ref=f36e218]
+                - listitem [ref=f36e219]:
+                  - img "Carrefour Hyper" [ref=f36e221]
+                - listitem [ref=f36e222]:
+                  - img "Carrefour Hyper" [ref=f36e224]
+            - generic:
+              - generic:
+                - link "Prev" [ref=f36e225] [cursor=pointer]:
+                  - /url: ""
+                - link "Next" [ref=f36e226] [cursor=pointer]:
+                  - /url: ""
+        - insertion [ref=f36e229]:
+          - generic [ref=f36e232]:
+            - heading "These are topics related to the article that might interest you" [level=2] [ref=f36e234]: Discover more
+            - link "Find Barware" [ref=f36e235] [cursor=pointer]
+            - link "Browse Superstores" [ref=f36e240] [cursor=pointer]
+            - link "Find Supermarkets" [ref=f36e245] [cursor=pointer]
+            - link "Browse Clothing" [ref=f36e250] [cursor=pointer]
+            - link "Clothing" [ref=f36e255] [cursor=pointer]
+            - link "Try New Foods" [ref=f36e260] [cursor=pointer]
+            - link "Foods" [ref=f36e265] [cursor=pointer]
+            - link "Beverages" [ref=f36e270] [cursor=pointer]
+    - generic [ref=f36e276]:
+      - generic [ref=f36e279]:
+        - generic [ref=f36e280]:
+          - term [ref=f36e281]: My Account
+          - definition [ref=f36e282]:
+            - link "Login" [ref=f36e283] [cursor=pointer]:
+              - /url: javascript:void(0)
+          - definition [ref=f36e284]:
+            - link "Shopping list" [ref=f36e285] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - definition [ref=f36e286]:
+            - link "My Offers" [ref=f36e287] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=f36e288]:
+          - term [ref=f36e289]: QUICK LINKS
+          - definition [ref=f36e290]:
+            - link "Retailers" [ref=f36e291] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+          - definition [ref=f36e292]:
+            - link "Categories" [ref=f36e293] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+          - definition [ref=f36e294]:
+            - link "Offers" [ref=f36e295] [cursor=pointer]:
+              - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+          - definition [ref=f36e296]:
+            - link "Coupons & Deals" [ref=f36e297] [cursor=pointer]:
+              - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+        - generic [ref=f36e298]:
+          - term [ref=f36e299]: INFORMATION
+          - definition [ref=f36e300]:
+            - link "How to use Clicflyer" [ref=f36e301] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+          - definition [ref=f36e302]:
+            - link "FAQ" [ref=f36e303] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/faqs/
+          - definition [ref=f36e304]:
+            - link "Terms and Conditions" [ref=f36e305] [cursor=pointer]:
+              - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+          - definition [ref=f36e306]:
+            - link "Privacy Policy" [ref=f36e307] [cursor=pointer]:
+              - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+        - generic [ref=f36e308]:
+          - term [ref=f36e309]: Contact Us
+          - definition [ref=f36e310]:
+            - link "support@clicflyer.com" [ref=f36e311] [cursor=pointer]:
+              - /url: mailto:support@clicflyer.com
+          - definition [ref=f36e312]:
+            - link "Become a Partner" [ref=f36e313] [cursor=pointer]:
+              - /url: https://clicflyer.com/corporate/en/contact-us
+        - generic [ref=f36e314]:
+          - term [ref=f36e315]: Get App
+          - definition [ref=f36e316]:
+            - list [ref=f36e317]:
+              - listitem [ref=f36e318]:
+                - link [ref=f36e319] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                  - img "Google Play Store" [ref=f36e320]
+              - listitem [ref=f36e321]:
+                - link [ref=f36e322] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                  - img "IOS App Store" [ref=f36e323]
+          - term [ref=f36e324]: Social Media
+          - definition [ref=f36e325]:
+            - list [ref=f36e326]:
+              - listitem [ref=f36e327]:
+                - link [ref=f36e328] [cursor=pointer]:
+                  - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                  - img "Instagram" [ref=f36e329]
+              - listitem [ref=f36e330]:
+                - link [ref=f36e331] [cursor=pointer]:
+                  - /url: https://www.facebook.com/ClicFlyer/
+                  - img "Facebook" [ref=f36e332]
+              - listitem [ref=f36e333]:
+                - link [ref=f36e334] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/clicflyer/
+                  - img "LinkedIn" [ref=f36e335]
+              - listitem [ref=f36e336]:
+                - link [ref=f36e337] [cursor=pointer]:
+                  - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                  - img "Youtube" [ref=f36e338]
+      - generic [ref=f36e341]:
+        - text: Copyright ©
+        - link "Clicflyer.com" [ref=f36e342] [cursor=pointer]:
+          - /url: "#"
+        - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

@@ -1,0 +1,74 @@
+name: FlyerPulse Email Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send-test-email:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
+      MAIL_CC: ${{ secrets.MAIL_CC }}
+      MAIL_PRIMARY: ${{ secrets.MAIL_PRIMARY }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Create sample Excel
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import pandas as pd
+          from config.settings import CI_EXCEL_COLUMNS, NO_EXPIRY_TEXT
+
+          rows = [
+              {
+                  "Page": "1",
+                  "Product Name": "Test Product A",
+                  "Pack Size / Unit": "1 kg",
+                  "Price": 12.50,
+                  "Currency": "AED",
+                  "Promo Validity": NO_EXPIRY_TEXT,
+                  "Source Site": "Test Site A",
+                  "Extracted At": "2026-12-01 20:30:00",
+                  "Emirates": "Abu Dhabi",
+                  "Link": "https://example.com/a",
+              },
+              {
+                  "Page": "2",
+                  "Product Name": "Test Product B",
+                  "Pack Size / Unit": "500 g",
+                  "Price": 7.00,
+                  "Currency": "AED",
+                  "Promo Validity": NO_EXPIRY_TEXT,
+                  "Source Site": "Test Site B",
+                  "Extracted At": "2026-12-01 20:30:00",
+                  "Emirates": "Abu Dhabi",
+                  "Link": "https://example.com/b",
+              },
+          ]
+          path = Path("data/processed/FlyerPulse_TEST.xlsx")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          pd.DataFrame(rows)[CI_EXCEL_COLUMNS].to_excel(path, sheet_name="Master Catalog", index=False)
+          print(f"Sample workbook: {path}")
+          PY
+
+      - name: Send test email
+        run: python email_report.py --excel data/processed/FlyerPulse_TEST.xlsx --session-label "Test Run"

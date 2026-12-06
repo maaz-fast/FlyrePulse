@@ -1,0 +1,446 @@
+- generic [active] [ref=f18e1]:
+  - generic [ref=f18e2]:
+    - banner [ref=f18e3]:
+      - generic [ref=f18e4]:
+        - generic [ref=f18e7]:
+          - generic [ref=f18e8]:
+            - generic:
+              - generic:
+                - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=f18e11] [cursor=pointer]':
+                  - /url: javascript:void(0)
+                  - generic [ref=f18e12]:
+                    - img "United Arab Emirates" [ref=f18e13]
+                    - generic [ref=f18e14]: "United Arab Emirates :"
+                    - generic [ref=f18e15]: Abu Dhabi
+                    - generic [ref=f18e16]: 
+                - link "English " [ref=f18e19] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f18e20]: English
+                  - generic [ref=f18e21]: 
+          - generic [ref=f18e23]:
+            - generic [ref=f18e24]:
+              - link "Login" [ref=f18e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - text: OR
+              - link "Register" [ref=f18e26] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - link "Shopping list" [ref=f18e28] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "My Offers" [ref=f18e33] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - navigation [ref=f18e36]:
+          - generic [ref=f18e39]:
+            - generic [ref=f18e40]:
+              - generic [ref=f18e41]: 
+              - link [ref=f18e45] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - img "Clicflyer Logo" [ref=f18e46]
+              - generic [ref=f18e48]:
+                - textbox "Search for Product & Brands" [ref=f18e49]
+                - generic [aria-hidden] [ref=f18e51] [cursor=pointer]: 
+                - button "" [ref=f18e52] [cursor=pointer]
+            - generic:              
+    - generic [ref=f18e54]:
+      - generic [ref=f18e56]:
+        - link "Home" [ref=f18e57] [cursor=pointer]:
+          - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/home
+        - text: / Trending
+      - generic [ref=f18e60]:
+        - generic:
+          - generic [ref=f18e61]:
+            - generic [ref=f18e62]:
+              - link "×" [ref=f18e63] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - generic [ref=f18e64]: Filter By
+            - link "Reset" [ref=f18e65] [cursor=pointer]:
+              - /url: javascript:resetdetails()
+          - generic:
+            - tablist [ref=f18e66]:
+              - tab "Sort by" [ref=f18e67]
+              - tab "Retailers" [ref=f18e68] [cursor=pointer]
+            - generic [ref=f18e69]:
+              - tabpanel [ref=f18e70]:
+                - generic [ref=f18e71]:
+                  - text: .
+                  - paragraph [ref=f18e72]:
+                    - generic [ref=f18e73] [cursor=pointer]: Popularity
+                  - paragraph [ref=f18e74]:
+                    - generic [ref=f18e75] [cursor=pointer]: Price - high to low
+                  - paragraph [ref=f18e76]:
+                    - generic [ref=f18e77] [cursor=pointer]: Price - low to high
+                  - paragraph [ref=f18e78]:
+                    - generic [ref=f18e79] [cursor=pointer]: Validity - sooner to later
+                  - paragraph [ref=f18e80]:
+                    - generic [ref=f18e81] [cursor=pointer]: Validity - later to sooner
+              - text: .
+          - button "Apply" [ref=f18e83] [cursor=pointer]
+        - article [ref=f18e85]:
+          - generic [ref=f18e86]:
+            - heading "Trending Deals and Offers in Abu Dhabi (9311)" [level=1] [ref=f18e87]
+            - generic [ref=f18e88]:
+              - generic [ref=f18e89]: "Sort by:"
+              - list [ref=f18e90]:
+                - listitem [ref=f18e91] [cursor=pointer]:
+                  - link "Popularity " [ref=f18e92]:
+                    - /url: "#"
+                    - text: Popularity
+                    - generic [ref=f18e93]: 
+          - generic [ref=f18e98]:
+            - list:
+              - listitem [ref=f18e99]:
+                - generic [ref=f18e100]:
+                  - img "CarrefourNestle Nescafe Instant Coffee Powder Offers" [ref=f18e105]
+                  - generic [ref=f18e106]:
+                    - heading "Carrefour Nestle Nescafe Instant Coffee Powder Offers" [level=4] [ref=f18e108]
+                    - img "Open PopUp" [ref=f18e110]
+              - listitem [ref=f18e111]:
+                - generic [ref=f18e112]:
+                  - img "LuluHonor Mobile Offers" [ref=f18e117]
+                  - generic [ref=f18e118]:
+                    - heading "Lulu Honor Mobile Offers" [level=4] [ref=f18e120]
+                    - img "Open PopUp" [ref=f18e122]
+              - listitem [ref=f18e123]:
+                - generic [ref=f18e124]:
+                  - img "MARK & SAVENadec Long Life Milk (Uht) Tetra Offers" [ref=f18e129]
+                  - generic [ref=f18e130]:
+                    - heading "MARK & SAVE Nadec Long Life Milk (Uht) Tetra Offers" [level=4] [ref=f18e132]
+                    - img "Open PopUp" [ref=f18e134]
+              - listitem [ref=f18e135]:
+                - generic [ref=f18e136]:
+                  - img "MARK & SAVEAnchor Milk Powder Offers" [ref=f18e141]
+                  - generic [ref=f18e142]:
+                    - heading "MARK & SAVE Anchor Milk Powder Offers" [level=4] [ref=f18e144]
+                    - img "Open PopUp" [ref=f18e146]
+              - listitem [ref=f18e147]:
+                - generic [ref=f18e148]:
+                  - img "MARK & SAVETiffany Minis Chocolates Offers" [ref=f18e153]
+                  - generic [ref=f18e154]:
+                    - heading "MARK & SAVE Tiffany Minis Chocolates Offers" [level=4] [ref=f18e156]
+                    - img "Open PopUp" [ref=f18e158]
+              - listitem [ref=f18e159]:
+                - generic [ref=f18e160]:
+                  - img "MARK & SAVE Potato Offers" [ref=f18e165]
+                  - generic [ref=f18e166]:
+                    - heading "MARK & SAVE Potato Offers" [level=4] [ref=f18e168]
+                    - img "Open PopUp" [ref=f18e170]
+              - listitem [ref=f18e171]:
+                - generic [ref=f18e172]:
+                  - img "MARK & SAVEFarm Fresh Chicken Drumstick-Frozen Offers" [ref=f18e177]
+                  - generic [ref=f18e178]:
+                    - heading "MARK & SAVE Farm Fresh Chicken Drumstick-Frozen Offers" [level=4] [ref=f18e180]
+                    - img "Open PopUp" [ref=f18e182]
+              - listitem [ref=f18e183]:
+                - generic [ref=f18e184]:
+                  - img "MARK & SAVESnickers Chocolate Bar Offers" [ref=f18e189]
+                  - generic [ref=f18e190]:
+                    - heading "MARK & SAVE Snickers Chocolate Bar Offers" [level=4] [ref=f18e192]
+                    - img "Open PopUp" [ref=f18e194]
+              - listitem [ref=f18e195]:
+                - generic [ref=f18e196]:
+                  - img "LuluHonor Mobile Offers" [ref=f18e201]
+                  - generic [ref=f18e202]:
+                    - heading "Lulu Honor Mobile Offers" [level=4] [ref=f18e204]
+                    - img "Open PopUp" [ref=f18e206]
+              - listitem [ref=f18e207]:
+                - generic [ref=f18e208]:
+                  - img "MARK & SAVESeara Whole Chicken-Frozen Offers" [ref=f18e213]
+                  - generic [ref=f18e214]:
+                    - heading "MARK & SAVE Seara Whole Chicken-Frozen Offers" [level=4] [ref=f18e216]
+                    - img "Open PopUp" [ref=f18e218]
+              - listitem [ref=f18e219]:
+                - generic [ref=f18e220]:
+                  - img "MARK & SAVENutella Ferrero Chocolate Spread Offers" [ref=f18e225]
+                  - generic [ref=f18e226]:
+                    - heading "MARK & SAVE Nutella Ferrero Chocolate Spread Offers" [level=4] [ref=f18e228]
+                    - img "Open PopUp" [ref=f18e230]
+              - listitem [ref=f18e231]:
+                - generic [ref=f18e232]:
+                  - img "West ZoneWest Zone White Eggs Offers" [ref=f18e237]
+                  - generic [ref=f18e238]:
+                    - heading "West Zone West Zone White Eggs Offers" [level=4] [ref=f18e240]
+                    - img "Open PopUp" [ref=f18e242]
+              - listitem [ref=f18e243]:
+                - generic [ref=f18e244]:
+                  - img "MARK & SAVENawar Sunflower Oil Offers" [ref=f18e249]
+                  - generic [ref=f18e250]:
+                    - heading "MARK & SAVE Nawar Sunflower Oil Offers" [level=4] [ref=f18e252]
+                    - img "Open PopUp" [ref=f18e254]
+              - listitem [ref=f18e255]:
+                - generic [ref=f18e256]:
+                  - img "MARK & SAVEGolden Chef Ponni Rice Offers" [ref=f18e261]
+                  - generic [ref=f18e262]:
+                    - heading "MARK & SAVE Golden Chef Ponni Rice Offers" [level=4] [ref=f18e264]
+                    - img "Open PopUp" [ref=f18e266]
+              - listitem [ref=f18e267]:
+                - generic [ref=f18e268]:
+                  - img "MARK & SAVE Cashews Offers" [ref=f18e273]
+                  - generic [ref=f18e274]:
+                    - heading "MARK & SAVE Cashews Offers" [level=4] [ref=f18e276]
+                    - img "Open PopUp" [ref=f18e278]
+              - listitem [ref=f18e279]:
+                - generic [ref=f18e280]:
+                  - img "LuluKiri Cheese Portion Offers" [ref=f18e285]
+                  - generic [ref=f18e286]:
+                    - heading "Lulu Kiri Cheese Portion Offers" [level=4] [ref=f18e288]
+                    - img "Open PopUp" [ref=f18e290]
+              - listitem [ref=f18e291]:
+                - generic [ref=f18e292]:
+                  - img "MARK & SAVETide Detergent Powder Offers" [ref=f18e297]
+                  - generic [ref=f18e298]:
+                    - heading "MARK & SAVE Tide Detergent Powder Offers" [level=4] [ref=f18e300]
+                    - img "Open PopUp" [ref=f18e302]
+              - listitem [ref=f18e303]:
+                - generic [ref=f18e304]:
+                  - img "MARK & SAVEKottaram Coconut Oil Offers" [ref=f18e309]
+                  - generic [ref=f18e310]:
+                    - heading "MARK & SAVE Kottaram Coconut Oil Offers" [level=4] [ref=f18e312]
+                    - img "Open PopUp" [ref=f18e314]
+              - listitem [ref=f18e315]:
+                - generic [ref=f18e316]:
+                  - img "MARK & SAVEIndomie Instant Cup Noodles Offers" [ref=f18e321]
+                  - generic [ref=f18e322]:
+                    - heading "MARK & SAVE Indomie Instant Cup Noodles Offers" [level=4] [ref=f18e324]
+                    - img "Open PopUp" [ref=f18e326]
+              - listitem [ref=f18e327]:
+                - generic [ref=f18e328]:
+                  - img "MARK & SAVEAl Basim Chicken Breast-Fresh Offers" [ref=f18e333]
+                  - generic [ref=f18e334]:
+                    - heading "MARK & SAVE Al Basim Chicken Breast-Fresh Offers" [level=4] [ref=f18e336]
+                    - img "Open PopUp" [ref=f18e338]
+          - link "LOAD MORE" [ref=f18e340] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - generic [ref=f18e344]:
+            - insertion:
+              - generic:
+                - iframe
+        - generic [ref=f18e346]:
+          - text:                 
+          - generic [ref=f18e349]:
+            - generic [ref=f18e350]: Retailers
+            - generic [ref=f18e351]:
+              - searchbox "Search" [ref=f18e352]
+              - generic [aria-hidden] [ref=f18e354] [cursor=pointer]: 
+            - generic [ref=f18e355]:
+              - generic [ref=f18e359] [cursor=pointer]:
+                - checkbox "Carrefour Hyper" [ref=f18e360]
+                - text: Carrefour Hyper
+              - generic [ref=f18e364] [cursor=pointer]:
+                - checkbox "Lulu" [ref=f18e365]
+                - text: Lulu
+              - generic [ref=f18e369] [cursor=pointer]:
+                - checkbox "ADCOOP" [ref=f18e370]
+                - text: ADCOOP
+              - generic [ref=f18e374] [cursor=pointer]:
+                - checkbox "MARK & SAVE" [ref=f18e375]
+                - text: MARK & SAVE
+              - generic [ref=f18e379] [cursor=pointer]:
+                - checkbox "K.M Trading" [ref=f18e380]
+                - text: K.M Trading
+              - generic [ref=f18e384] [cursor=pointer]:
+                - checkbox "VIVA Supermarket" [ref=f18e385]
+                - text: VIVA Supermarket
+              - generic [ref=f18e389] [cursor=pointer]:
+                - checkbox "Grand Emirates Market" [ref=f18e390]
+                - text: Grand Emirates Market
+              - generic [ref=f18e394] [cursor=pointer]:
+                - checkbox "Nesto" [ref=f18e395]
+                - text: Nesto
+              - generic [ref=f18e399] [cursor=pointer]:
+                - checkbox "Istanbul Supermarket" [ref=f18e400]
+                - text: Istanbul Supermarket
+              - generic [ref=f18e404] [cursor=pointer]:
+                - checkbox "Ramez" [ref=f18e405]
+                - text: Ramez
+              - generic [ref=f18e409] [cursor=pointer]:
+                - checkbox "Safeer market" [ref=f18e410]
+                - text: Safeer market
+              - generic [ref=f18e414] [cursor=pointer]:
+                - checkbox "Sharaf DG" [ref=f18e415]
+                - text: Sharaf DG
+              - generic [ref=f18e419] [cursor=pointer]:
+                - checkbox "West Zone Supermarket" [ref=f18e420]
+                - text: West Zone Supermarket
+              - generic [ref=f18e424] [cursor=pointer]:
+                - checkbox "Safa Hypermarket" [ref=f18e425]
+                - text: Safa Hypermarket
+              - generic [ref=f18e429] [cursor=pointer]:
+                - checkbox "OK Hypermarket" [ref=f18e430]
+                - text: OK Hypermarket
+              - generic [ref=f18e434] [cursor=pointer]:
+                - checkbox "BIGmart" [ref=f18e435]
+                - text: BIGmart
+              - generic [ref=f18e439] [cursor=pointer]:
+                - checkbox "Talal Market" [ref=f18e440]
+                - text: Talal Market
+              - generic [ref=f18e444] [cursor=pointer]:
+                - checkbox "Emax" [ref=f18e445]
+                - text: Emax
+              - generic [ref=f18e449] [cursor=pointer]:
+                - checkbox "Grand" [ref=f18e450]
+                - text: Grand
+              - generic [ref=f18e454] [cursor=pointer]:
+                - checkbox "Almaya" [ref=f18e455]
+                - text: Almaya
+              - generic [ref=f18e459] [cursor=pointer]:
+                - checkbox "Al Adil Trading" [ref=f18e460]
+                - text: Al Adil Trading
+              - generic [ref=f18e464] [cursor=pointer]:
+                - checkbox "Desert Fresh Supermarket" [ref=f18e465]
+                - text: Desert Fresh Supermarket
+              - generic [ref=f18e469] [cursor=pointer]:
+                - checkbox "Jumbo Retail" [ref=f18e470]
+                - text: Jumbo Retail
+              - generic [ref=f18e474] [cursor=pointer]:
+                - checkbox "ECITY" [ref=f18e475]
+                - text: ECITY
+              - generic [ref=f18e479] [cursor=pointer]:
+                - checkbox "Carrefour Market" [ref=f18e480]
+                - text: Carrefour Market
+              - generic [ref=f18e484] [cursor=pointer]:
+                - checkbox "SPAR" [ref=f18e485]
+                - text: SPAR
+              - generic [ref=f18e489] [cursor=pointer]:
+                - checkbox "Choithrams" [ref=f18e490]
+                - text: Choithrams
+              - generic [ref=f18e494] [cursor=pointer]:
+                - checkbox "Jarir Bookstore" [ref=f18e495]
+                - text: Jarir Bookstore
+              - generic [ref=f18e499] [cursor=pointer]:
+                - checkbox "Smart Baby" [ref=f18e500]
+                - text: Smart Baby
+              - generic [ref=f18e504] [cursor=pointer]:
+                - checkbox "Geant" [ref=f18e505]
+                - text: Geant
+              - generic [ref=f18e509] [cursor=pointer]:
+                - checkbox "Al Nahdi Pharmacy" [ref=f18e510]
+                - text: Al Nahdi Pharmacy
+              - generic [ref=f18e514] [cursor=pointer]:
+                - checkbox "AFCOOP HYPERMARKET" [ref=f18e515]
+                - text: AFCOOP HYPERMARKET
+              - generic [ref=f18e519] [cursor=pointer]:
+                - checkbox "Life Pharmacy" [ref=f18e520]
+                - text: Life Pharmacy
+              - generic [ref=f18e524] [cursor=pointer]:
+                - checkbox "IKEA" [ref=f18e525]
+                - text: IKEA
+              - generic [ref=f18e529] [cursor=pointer]:
+                - checkbox "Al Futtaim Group Toyota" [ref=f18e530]
+                - text: Al Futtaim Group Toyota
+              - generic [ref=f18e534] [cursor=pointer]:
+                - checkbox "Al Habtoor Motors Mitsubishi" [ref=f18e535]
+                - text: Al Habtoor Motors Mitsubishi
+              - generic [ref=f18e539] [cursor=pointer]:
+                - checkbox "Al Masaood Automobiles Nissan" [ref=f18e540]
+                - text: Al Masaood Automobiles Nissan
+              - generic [ref=f18e544] [cursor=pointer]:
+                - checkbox "Al Majid Motors Kia" [ref=f18e545]
+                - text: Al Majid Motors Kia
+              - generic [ref=f18e549] [cursor=pointer]:
+                - checkbox "Juma Al Majid Est. Hyundai" [ref=f18e550]
+                - text: Juma Al Majid Est. Hyundai
+              - generic [ref=f18e554] [cursor=pointer]:
+                - checkbox "Al Tayer Motors LLC Ford" [ref=f18e555]
+                - text: Al Tayer Motors LLC Ford
+              - generic [ref=f18e559] [cursor=pointer]:
+                - checkbox "Arabian Automobiles Company Renault" [ref=f18e560]
+                - text: Arabian Automobiles Company Renault
+              - generic [ref=f18e564] [cursor=pointer]:
+                - checkbox "Galadari Automobiles Mazda" [ref=f18e565]
+                - text: Galadari Automobiles Mazda
+              - generic [ref=f18e569] [cursor=pointer]:
+                - checkbox "Al Habtoor Motors Co LLC Chery" [ref=f18e570]
+                - text: Al Habtoor Motors Co LLC Chery
+              - generic [ref=f18e574] [cursor=pointer]:
+                - checkbox "Swaidan Trading Company LLC Peugeot" [ref=f18e575]
+                - text: Swaidan Trading Company LLC Peugeot
+              - generic [ref=f18e579] [cursor=pointer]:
+                - checkbox "Information" [ref=f18e580]
+                - text: Information
+      - generic [ref=f18e582]:
+        - generic [ref=f18e585]:
+          - generic [ref=f18e586]:
+            - term [ref=f18e587]: My Account
+            - definition [ref=f18e588]:
+              - link "Login" [ref=f18e589] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=f18e590]:
+              - link "Shopping list" [ref=f18e591] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=f18e592]:
+              - link "My Offers" [ref=f18e593] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f18e594]:
+            - term [ref=f18e595]: QUICK LINKS
+            - definition [ref=f18e596]:
+              - link "Retailers" [ref=f18e597] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=f18e598]:
+              - link "Categories" [ref=f18e599] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=f18e600]:
+              - link "Offers" [ref=f18e601] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=f18e602]:
+              - link "Coupons & Deals" [ref=f18e603] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=f18e604]:
+            - term [ref=f18e605]: INFORMATION
+            - definition [ref=f18e606]:
+              - link "How to use Clicflyer" [ref=f18e607] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=f18e608]:
+              - link "FAQ" [ref=f18e609] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=f18e610]:
+              - link "Terms and Conditions" [ref=f18e611] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=f18e612]:
+              - link "Privacy Policy" [ref=f18e613] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=f18e614]:
+            - term [ref=f18e615]: Contact Us
+            - definition [ref=f18e616]:
+              - link "support@clicflyer.com" [ref=f18e617] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=f18e618]:
+              - link "Become a Partner" [ref=f18e619] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=f18e620]:
+            - term [ref=f18e621]: Get App
+            - definition [ref=f18e622]:
+              - list [ref=f18e623]:
+                - listitem [ref=f18e624]:
+                  - link [ref=f18e625] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "Google Play Store" [ref=f18e626]
+                - listitem [ref=f18e627]:
+                  - link [ref=f18e628] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "IOS App Store" [ref=f18e629]
+            - term [ref=f18e630]: Social Media
+            - definition [ref=f18e631]:
+              - list [ref=f18e632]:
+                - listitem [ref=f18e633]:
+                  - link [ref=f18e634] [cursor=pointer]:
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram" [ref=f18e635]
+                - listitem [ref=f18e636]:
+                  - link [ref=f18e637] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook" [ref=f18e638]
+                - listitem [ref=f18e639]:
+                  - link [ref=f18e640] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn" [ref=f18e641]
+                - listitem [ref=f18e642]:
+                  - link [ref=f18e643] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube" [ref=f18e644]
+        - generic [ref=f18e647]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=f18e648] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"

@@ -1,0 +1,427 @@
+- generic [active] [ref=f52e1]:
+  - generic [ref=f52e2]:
+    - banner [ref=f52e3]:
+      - generic [ref=f52e4]:
+        - generic [ref=f52e7]:
+          - generic [ref=f52e8]:
+            - generic:
+              - generic:
+                - 'link "United Arab Emirates United Arab Emirates : Abu Dhabi " [ref=f52e11] [cursor=pointer]':
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e12]:
+                    - img "United Arab Emirates" [ref=f52e13]
+                    - generic [ref=f52e14]: "United Arab Emirates :"
+                    - generic [ref=f52e15]: Abu Dhabi
+                    - generic [ref=f52e16]: 
+                - link "English " [ref=f52e19] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e20]: English
+                  - generic [ref=f52e21]: 
+          - generic [ref=f52e23]:
+            - generic [ref=f52e24]:
+              - link "Login" [ref=f52e25] [cursor=pointer]:
+                - /url: javascript:void(0)
+              - text: OR
+              - link "Register" [ref=f52e26] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - link "Shopping list" [ref=f52e28] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link "My Offers" [ref=f52e33] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - navigation [ref=f52e36]:
+          - generic [ref=f52e39]:
+            - generic [ref=f52e40]:
+              - generic [ref=f52e41]: 
+              - link [ref=f52e45] [cursor=pointer]:
+                - /url: javascript:void(0);
+                - img "Clicflyer Logo" [ref=f52e46]
+              - generic [ref=f52e48]:
+                - textbox "Search for Product & Brands" [ref=f52e49]
+                - generic [aria-hidden] [ref=f52e51] [cursor=pointer]: 
+                - button "" [ref=f52e52] [cursor=pointer]
+            - generic:              
+    - generic [ref=f52e54]:
+      - generic [ref=f52e55]:
+        - generic [ref=f52e58]:
+          - link "Retailers" [ref=f52e59] [cursor=pointer]:
+            - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+          - img "Separator" [ref=f52e61]
+          - text: BIGmart
+        - generic [ref=f52e62]:
+          - generic [ref=f52e64]:
+            - heading "BIGmart Offers Today in Abu Dhabi, UAE" [level=1] [ref=f52e66]
+            - img "BIGmart" [ref=f52e68]
+          - list [ref=f52e71]:
+            - listitem [ref=f52e72] [cursor=pointer]:
+              - generic [ref=f52e73]: Deals
+            - listitem [ref=f52e74] [cursor=pointer]:
+              - generic [ref=f52e75]: Offers
+            - listitem [ref=f52e76] [cursor=pointer]:
+              - generic [ref=f52e77]: Stores
+          - generic [ref=f52e78]:
+            - heading "BIGmart Deals and Promotions" [level=2] [ref=f52e80]
+            - generic [ref=f52e96]:
+              - list:
+                - listitem [ref=f52e97]:
+                  - generic [ref=f52e100]:
+                    - link [ref=f52e101] [cursor=pointer]:
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/flyers/bigmart-the-big-winter-sale--495229
+                      - generic [ref=f52e102]:
+                        - img "Bigmart The Big Winter Sale Offer(s)" [ref=f52e103]
+                        - generic [ref=f52e104]: 10K + Views
+                    - generic [ref=f52e108]:
+                      - generic "Bigmart The Big Winter Sale" [ref=f52e109]
+                      - generic [ref=f52e110]: BIGmart Offers Valid Till Dec 06, 2026
+                - listitem [ref=f52e111]:
+                  - generic [ref=f52e114]:
+                    - link [ref=f52e115] [cursor=pointer]:
+                      - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/flyers/bigmart-the-big-winter-sale-495549
+                      - generic [ref=f52e116]:
+                        - img "Bigmart The Big Winter SaleOffer(s)" [ref=f52e117]
+                        - generic [ref=f52e118]: 1K + Views
+                    - generic [ref=f52e122]:
+                      - generic "Bigmart The Big Winter Sale" [ref=f52e123]
+                      - generic [ref=f52e124]: BIGmart Offers Valid Till Dec 06, 2026
+            - heading "BIGmart Offers" [level=2] [ref=f52e126]
+            - generic [ref=f52e140]:
+              - list [ref=f52e141]:
+                - listitem [ref=f52e142]:
+                  - generic [ref=f52e143]:
+                    - img "BIGmartothers Flash Light/Torch Offers" [ref=f52e148]
+                    - generic [ref=f52e149]:
+                      - heading "BIGmart others Flash Light/Torch Offers" [level=4] [ref=f52e151]
+                      - img "Open PopUp" [ref=f52e153]
+                - listitem [ref=f52e154]:
+                  - generic [ref=f52e155]:
+                    - img "BIGmartAlokozay Baby Diapers Offers" [ref=f52e160]
+                    - generic [ref=f52e161]:
+                      - heading "BIGmart Alokozay Baby Diapers Offers" [level=4] [ref=f52e163]
+                      - img "Open PopUp" [ref=f52e165]
+                - listitem [ref=f52e166]:
+                  - generic [ref=f52e167]:
+                    - img "BIGmartXiaomi Mi Mobile Offers" [ref=f52e172]
+                    - generic [ref=f52e173]:
+                      - heading "BIGmart Xiaomi Mi Mobile Offers" [level=4] [ref=f52e175]
+                      - img "Open PopUp" [ref=f52e177]
+                - listitem [ref=f52e178]:
+                  - generic [ref=f52e179]:
+                    - img "BIGmartRoyalford Tumbler Offers" [ref=f52e184]
+                    - generic [ref=f52e185]:
+                      - heading "BIGmart Royalford Tumbler Offers" [level=4] [ref=f52e187]
+                      - img "Open PopUp" [ref=f52e189]
+                - listitem [ref=f52e190]:
+                  - generic [ref=f52e191]:
+                    - img "BIGmartPalmolive Soap Bar Offers" [ref=f52e196]
+                    - generic [ref=f52e197]:
+                      - heading "BIGmart Palmolive Soap Bar Offers" [level=4] [ref=f52e199]
+                      - img "Open PopUp" [ref=f52e201]
+                - listitem [ref=f52e202]:
+                  - generic [ref=f52e203]:
+                    - img "BIGmartKrypton Dry Iron Offers" [ref=f52e208]
+                    - generic [ref=f52e209]:
+                      - heading "BIGmart Krypton Dry Iron Offers" [level=4] [ref=f52e211]
+                      - img "Open PopUp" [ref=f52e213]
+                - listitem [ref=f52e214]:
+                  - generic [ref=f52e215]:
+                    - img "BIGmartWellmax Headphone Offers" [ref=f52e220]
+                    - generic [ref=f52e221]:
+                      - heading "BIGmart Wellmax Headphone Offers" [level=4] [ref=f52e223]
+                      - img "Open PopUp" [ref=f52e225]
+                - listitem [ref=f52e226]:
+                  - generic [ref=f52e227]:
+                    - img "BIGmartKleenex Facial Tissue Offers" [ref=f52e232]
+                    - generic [ref=f52e233]:
+                      - heading "BIGmart Kleenex Facial Tissue Offers" [level=4] [ref=f52e235]
+                      - img "Open PopUp" [ref=f52e237]
+                - listitem [ref=f52e238]:
+                  - generic [ref=f52e239]:
+                    - img "BIGmartBaby Turco Baby Pants Offers" [ref=f52e244]
+                    - generic [ref=f52e245]:
+                      - heading "BIGmart Baby Turco Baby Pants Offers" [level=4] [ref=f52e247]
+                      - img "Open PopUp" [ref=f52e249]
+                - listitem [ref=f52e250]:
+                  - generic [ref=f52e251]:
+                    - img "BIGmartRoyalford Pressure Cooker/Streamer Offers" [ref=f52e256]
+                    - generic [ref=f52e257]:
+                      - heading "BIGmart Royalford Pressure Cooker/Streamer Offers" [level=4] [ref=f52e259]
+                      - img "Open PopUp" [ref=f52e261]
+                - listitem [ref=f52e262]:
+                  - generic [ref=f52e263]:
+                    - img "BIGmartHonor Mobile Offers" [ref=f52e268]
+                    - generic [ref=f52e269]:
+                      - heading "BIGmart Honor Mobile Offers" [level=4] [ref=f52e271]
+                      - img "Open PopUp" [ref=f52e273]
+                - listitem [ref=f52e274]:
+                  - generic [ref=f52e275]:
+                    - img "BIGmartCloseup Toothpaste Offers" [ref=f52e280]
+                    - generic [ref=f52e281]:
+                      - heading "BIGmart Closeup Toothpaste Offers" [level=4] [ref=f52e283]
+                      - img "Open PopUp" [ref=f52e285]
+                - listitem [ref=f52e286]:
+                  - generic [ref=f52e287]:
+                    - img "BIGmartothers Hoodie-Men Offers" [ref=f52e292]
+                    - generic [ref=f52e293]:
+                      - heading "BIGmart others Hoodie-Men Offers" [level=4] [ref=f52e295]
+                      - img "Open PopUp" [ref=f52e297]
+                - listitem [ref=f52e298]:
+                  - generic [ref=f52e299]:
+                    - img "BIGmartTramontina Cooking Pot Offers" [ref=f52e304]
+                    - generic [ref=f52e305]:
+                      - heading "BIGmart Tramontina Cooking Pot Offers" [level=4] [ref=f52e307]
+                      - img "Open PopUp" [ref=f52e309]
+              - button ">" [ref=f52e310] [cursor=pointer]
+            - generic [ref=f52e311]: View More
+            - heading "BIGmart Locations in Abu Dhabi" [level=2] [ref=f52e314]
+            - generic [ref=f52e321]:
+              - generic [ref=f52e324]:
+                - link " BIGmart - Zayed City Al Teejan St - Zayed City - Abu Dhabi - United Arab Emirates" [ref=f52e328] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e329]: 
+                  - heading "BIGmart - Zayed City" [level=3] [ref=f52e331]
+                  - paragraph [ref=f52e332]: Al Teejan St - Zayed City - Abu Dhabi - United Arab Emirates
+                - link " Bigmart - Madinat Zayed City Zayed City - Abu Dhabi - United Arab Emirates" [ref=f52e336] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e337]: 
+                  - heading "Bigmart - Madinat Zayed City" [level=3] [ref=f52e339]
+                  - paragraph [ref=f52e340]: Zayed City - Abu Dhabi - United Arab Emirates
+                - link " Bigmart-Sanayya MP6H+566 - near Masjid Assahaba Sanayya - Zayed City - Abu Dhabi - United Arab Emirates" [ref=f52e344] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e345]: 
+                  - heading "Bigmart-Sanayya" [level=3] [ref=f52e347]
+                  - paragraph [ref=f52e348]: MP6H+566 - near Masjid Assahaba Sanayya - Zayed City - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Hypermarket- Al Bateen W10 Corniche Al Bateen - W10 - Abu Dhabi - United Arab Emirates" [ref=f52e352] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e353]: 
+                  - heading "BIGmart Hypermarket- Al Bateen W10 Corniche" [level=3] [ref=f52e355]
+                  - paragraph [ref=f52e356]: Al Bateen - W10 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart -W9 Madina Street Khalidiyah Abu Dhabi 37 At Tatawwur St - Al Khalidiyah - W9 - Abu Dhabi - United Arab Emirates" [ref=f52e360] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e361]: 
+                  - heading "Bigmart -W9 Madina Street Khalidiyah Abu Dhabi" [level=3] [ref=f52e363]
+                  - paragraph [ref=f52e364]: 37 At Tatawwur St - Al Khalidiyah - W9 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Hypermarket - W4-Khalidiya (BR-6) Khalidiya - Al HisnW4 - W4 - Abu Dhabi - United Arab Emirates" [ref=f52e368] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e369]: 
+                  - heading "BIGmart Hypermarket - W4-Khalidiya (BR-6)" [level=3] [ref=f52e371]
+                  - paragraph [ref=f52e372]: Khalidiya - Al HisnW4 - W4 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart BR-4-Hamdan Street (Tim Horton) Hamdan Bin Mohammed St - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates" [ref=f52e376] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e377]: 
+                  - heading "Bigmart BR-4-Hamdan Street (Tim Horton)" [level=3] [ref=f52e379]
+                  - paragraph [ref=f52e380]: Hamdan Bin Mohammed St - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart-Pinoy Souq Br-2 F9CC+HWV Abu Dhabi - United Arab Emirates" [ref=f52e384] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e385]: 
+                  - heading "Bigmart-Pinoy Souq Br-2" [level=3] [ref=f52e387]
+                  - paragraph [ref=f52e388]: F9CC+HWV Abu Dhabi - United Arab Emirates
+                - link " BIGmart Hypermarket - Airport Road Al Danah 514 Sheikh Rashid Bin Saeed St - Al Manhal - W13 01 - Abu Dhabi - United Arab Emirates" [ref=f52e392] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e393]: 
+                  - heading "BIGmart Hypermarket - Airport Road Al Danah" [level=3] [ref=f52e395]
+                  - paragraph [ref=f52e396]: 514 Sheikh Rashid Bin Saeed St - Al Manhal - W13 01 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart - AI Danah 13 Abu Dhabi Bigmart Hypermarket, Behind Al Mariya Mall, Ghait Az Zahrani St, AI Danah 13, Abu Dhabi" [ref=f52e400] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e401]: 
+                  - heading "Bigmart - AI Danah 13 Abu Dhabi" [level=3] [ref=f52e403]
+                  - paragraph [ref=f52e404]: Bigmart Hypermarket, Behind Al Mariya Mall, Ghait Az Zahrani St, AI Danah 13, Abu Dhabi
+                - link " BIGmart BR 3 -Najda Street Najda Street - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates" [ref=f52e408] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e409]: 
+                  - heading "BIGmart BR 3 -Najda Street" [level=3] [ref=f52e411]
+                  - paragraph [ref=f52e412]: Najda Street - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart- Electra St. Old Honda Showroom ( BR-11) BR-11 Electra St. Old Honda Showroom ,Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates" [ref=f52e416] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e417]: 
+                  - heading "Bigmart- Electra St. Old Honda Showroom ( BR-11)" [level=3] [ref=f52e419]
+                  - paragraph [ref=f52e420]: BR-11 Electra St. Old Honda Showroom ,Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart - 414, Hamdan Bin Mohammed St (BR-10) Hamdan Bin Mohammed St - Branch 10 - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates" [ref=f52e424] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e425]: 
+                  - heading "BIGmart - 414, Hamdan Bin Mohammed St (BR-10)" [level=3] [ref=f52e427]
+                  - paragraph [ref=f52e428]: Hamdan Bin Mohammed St - Branch 10 - Al Danah - Zone 1 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart BR-2 Electra Street - Al Zahiyah - Abu Dhabi - United Arab Emirates" [ref=f52e432] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e433]: 
+                  - heading "BIGmart BR-2" [level=3] [ref=f52e435]
+                  - paragraph [ref=f52e436]: Electra Street - Al Zahiyah - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Hypermarket - Salam Street (BR-1) 303 Sheikh Zayed Bin Sultan St - Al Zahiyah - E15 - Abu Dhabi - United Arab Emirates" [ref=f52e440] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e441]: 
+                  - heading "BIGmart Hypermarket - Salam Street (BR-1)" [level=3] [ref=f52e443]
+                  - paragraph [ref=f52e444]: 303 Sheikh Zayed Bin Sultan St - Al Zahiyah - E15 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart-No-3 Al Zahiya TCA (BR-9) TCA - 3 Hamrour St - Al Zahiyah - E16 - Abu Dhabi - United Arab Emirates" [ref=f52e448] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e449]: 
+                  - heading "BIGmart-No-3 Al Zahiya TCA (BR-9)" [level=3] [ref=f52e451]
+                  - paragraph [ref=f52e452]: TCA - 3 Hamrour St - Al Zahiyah - E16 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Al Maiyani St-Wafa WAM - 21 Al Maiyani St - Al Zahiyah - Abu Dhabi - United Arab Emirates" [ref=f52e456] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e457]: 
+                  - heading "BIGmart Al Maiyani St-Wafa" [level=3] [ref=f52e459]
+                  - paragraph [ref=f52e460]: WAM - 21 Al Maiyani St - Al Zahiyah - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Hypermarket - Al Zahiyah TCA (BR 5) 4 شارع التَّدْوِين - Al Zahiyah - E16 02 - Abu Dhabi - United Arab Emirates" [ref=f52e464] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e465]: 
+                  - heading "BIGmart Hypermarket - Al Zahiyah TCA (BR 5)" [level=3] [ref=f52e467]
+                  - paragraph [ref=f52e468]: 4 شارع التَّدْوِين - Al Zahiyah - E16 02 - Abu Dhabi - United Arab Emirates
+                - link " BIGmart, Musaffah Industrial 8FR7+CX7 - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates" [ref=f52e472] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e473]: 
+                  - heading "BIGmart, Musaffah Industrial" [level=3] [ref=f52e475]
+                  - paragraph [ref=f52e476]: 8FR7+CX7 - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates
+                - link " BIGmart -(M-42 Madina) BIGmart HEAD OFFICE - Musaffah - M42 - Abu Dhabi - United Arab Emirates" [ref=f52e480] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e481]: 
+                  - heading "BIGmart -(M-42 Madina)" [level=3] [ref=f52e483]
+                  - paragraph [ref=f52e484]: BIGmart HEAD OFFICE - Musaffah - M42 - Abu Dhabi - United Arab Emirates
+                - link " Big Mart - New Al Wafa Hypermarket ICAD RESIDENTIAL CITY - Abu Dhabi - United Arab Emirates" [ref=f52e488] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e489]: 
+                  - heading "Big Mart - New Al Wafa Hypermarket" [level=3] [ref=f52e491]
+                  - paragraph [ref=f52e492]: ICAD RESIDENTIAL CITY - Abu Dhabi - United Arab Emirates
+                - link " Bigmart-Emirates Al Madina Hypermarket, ICAD 8FRR+895 - 11th St - Abu Dhabi Industrial City - ICAD I - Abu Dhabi - United Arab Emirates" [ref=f52e496] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e497]: 
+                  - heading "Bigmart-Emirates Al Madina Hypermarket, ICAD" [level=3] [ref=f52e499]
+                  - paragraph [ref=f52e500]: 8FRR+895 - 11th St - Abu Dhabi Industrial City - ICAD I - Abu Dhabi - United Arab Emirates
+                - link " BIGmart , M40 M40 - 16th St - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates" [ref=f52e504] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e505]: 
+                  - heading "BIGmart , M40" [level=3] [ref=f52e507]
+                  - paragraph [ref=f52e508]: M40 - 16th St - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates
+                - link " Bigmart- Musaffah-17 City Hypermarket شارع - ١٧ - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates" [ref=f52e512] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e513]: 
+                  - heading "Bigmart- Musaffah-17 City Hypermarket" [level=3] [ref=f52e515]
+                  - paragraph [ref=f52e516]: شارع - ١٧ - Musaffah - Musaffah Industrial - Abu Dhabi - United Arab Emirates
+                - link " BIGmart Musaffah - M-38 Musaffah - M-38 - Abu Dhabi - United Arab Emirates" [ref=f52e520] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e521]: 
+                  - heading "BIGmart Musaffah - M-38" [level=3] [ref=f52e523]
+                  - paragraph [ref=f52e524]: Musaffah - M-38 - Abu Dhabi - United Arab Emirates
+                - link " Bigmart-Musaffah 33 Musaffah - M-33 - Abu Dhabi - United Arab Emirates" [ref=f52e528] [cursor=pointer]:
+                  - /url: javascript:void(0)
+                  - generic [ref=f52e529]: 
+                  - heading "Bigmart-Musaffah 33" [level=3] [ref=f52e531]
+                  - paragraph [ref=f52e532]: Musaffah - M-33 - Abu Dhabi - United Arab Emirates
+              - iframe [ref=f52e537]
+            - generic [ref=f52e538]:
+              - heading "BIGmart Offers with Clicflyer" [level=2] [ref=f52e540]
+              - generic [ref=f52e541]:
+                - paragraph [ref=f52e542]:
+                  - text: Looking for exclusive BIGmart Offers Today in Abu Dhabi, United Arab Emirates? Do not look any further! Clicflyer is here to provide you with the best offers and prices on a weekly basis.
+                  - generic [ref=f52e544]:
+                    - text: Read more
+                    - generic [aria-hidden] [ref=f52e545]: 
+                - paragraph: 
+                - paragraph
+              - heading "Frequently Asked Questions (FAQ)" [level=2] [ref=f52e547]
+              - generic [ref=f52e549]:
+                - heading [level=3] [ref=f52e552]:
+                  - link "Are there any special offers on mobiles at BIGmart?" [ref=f52e553] [cursor=pointer]:
+                    - /url: "#collapseOne"
+                    - text: Are there any special offers on mobiles at BIGmart?
+                    - generic [aria-hidden] [ref=f52e554]: 
+                - heading [level=3] [ref=f52e557]:
+                  - link "Can I get an online BIGmart offer in Abu Dhabi near me?" [ref=f52e558] [cursor=pointer]:
+                    - /url: "#collapseTwo"
+                    - text: Can I get an online BIGmart offer in Abu Dhabi near me?
+                    - generic [aria-hidden] [ref=f52e559]: 
+                - heading [level=3] [ref=f52e562]:
+                  - link "What product categories of BIGmart Mall are applicable for Abu Dhabi offers today?" [ref=f52e563] [cursor=pointer]:
+                    - /url: "#collapseThree"
+                    - text: What product categories of BIGmart Mall are applicable for Abu Dhabi offers today?
+                    - generic [aria-hidden] [ref=f52e564]: 
+                - heading [level=3] [ref=f52e567]:
+                  - link "Where can I find BIGmart offers?" [ref=f52e568] [cursor=pointer]:
+                    - /url: "#collapseFour"
+                    - text: Where can I find BIGmart offers?
+                    - generic [aria-hidden] [ref=f52e569]: 
+      - generic [ref=f52e571]:
+        - generic [ref=f52e574]:
+          - generic [ref=f52e575]:
+            - term [ref=f52e576]: My Account
+            - definition [ref=f52e577]:
+              - link "Login" [ref=f52e578] [cursor=pointer]:
+                - /url: javascript:void(0)
+            - definition [ref=f52e579]:
+              - link "Shopping list" [ref=f52e580] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - definition [ref=f52e581]:
+              - link "My Offers" [ref=f52e582] [cursor=pointer]:
+                - /url: javascript:void(0);
+          - generic [ref=f52e583]:
+            - term [ref=f52e584]: QUICK LINKS
+            - definition [ref=f52e585]:
+              - link "Retailers" [ref=f52e586] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/retailers
+            - definition [ref=f52e587]:
+              - link "Categories" [ref=f52e588] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/category
+            - definition [ref=f52e589]:
+              - link "Offers" [ref=f52e590] [cursor=pointer]:
+                - /url: https://clicflyer.com/shoppers/en/united-arab-emirates/abu-dhabi/alloffers
+            - definition [ref=f52e591]:
+              - link "Coupons & Deals" [ref=f52e592] [cursor=pointer]:
+                - /url: https://clicflyer.com/coupons/en/united-arab-emirates
+          - generic [ref=f52e593]:
+            - term [ref=f52e594]: INFORMATION
+            - definition [ref=f52e595]:
+              - link "How to use Clicflyer" [ref=f52e596] [cursor=pointer]:
+                - /url: https://www.youtube.com/watch?v=1OF0tA-8Yus&ab_channel=ClicFlyer
+            - definition [ref=f52e597]:
+              - link "FAQ" [ref=f52e598] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/faqs/
+            - definition [ref=f52e599]:
+              - link "Terms and Conditions" [ref=f52e600] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/terms-of-service
+            - definition [ref=f52e601]:
+              - link "Privacy Policy" [ref=f52e602] [cursor=pointer]:
+                - /url: https://clicflyer.com/united-arab-emirates/en/privacy-policy
+          - generic [ref=f52e603]:
+            - term [ref=f52e604]: Contact Us
+            - definition [ref=f52e605]:
+              - link "support@clicflyer.com" [ref=f52e606] [cursor=pointer]:
+                - /url: mailto:support@clicflyer.com
+            - definition [ref=f52e607]:
+              - link "Become a Partner" [ref=f52e608] [cursor=pointer]:
+                - /url: https://clicflyer.com/corporate/en/contact-us
+          - generic [ref=f52e609]:
+            - term [ref=f52e610]: Get App
+            - definition [ref=f52e611]:
+              - list [ref=f52e612]:
+                - listitem [ref=f52e613]:
+                  - link [ref=f52e614] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "Google Play Store" [ref=f52e615]
+                - listitem [ref=f52e616]:
+                  - link [ref=f52e617] [cursor=pointer]:
+                    - /url: javascript:void(0);
+                    - img "IOS App Store" [ref=f52e618]
+            - term [ref=f52e619]: Social Media
+            - definition [ref=f52e620]:
+              - list [ref=f52e621]:
+                - listitem [ref=f52e622]:
+                  - link [ref=f52e623] [cursor=pointer]:
+                    - /url: https://instagram.com/clicflyerofficial?utm_medium=website
+                    - img "Instagram" [ref=f52e624]
+                - listitem [ref=f52e625]:
+                  - link [ref=f52e626] [cursor=pointer]:
+                    - /url: https://www.facebook.com/ClicFlyer/
+                    - img "Facebook" [ref=f52e627]
+                - listitem [ref=f52e628]:
+                  - link [ref=f52e629] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/clicflyer/
+                    - img "LinkedIn" [ref=f52e630]
+                - listitem [ref=f52e631]:
+                  - link [ref=f52e632] [cursor=pointer]:
+                    - /url: https://www.youtube.com/channel/UCOo7nVhv3G31WCbiM3EtGuQ
+                    - img "Youtube" [ref=f52e633]
+        - generic [ref=f52e636]:
+          - text: Copyright ©
+          - link "Clicflyer.com" [ref=f52e637] [cursor=pointer]:
+            - /url: "#"
+          - text: 2016 All rights reserved.
+  - text:    + + + +  .  .  .  . 
+  - link:
+    - /url: "#"
