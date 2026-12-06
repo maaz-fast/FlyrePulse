@@ -910,6 +910,9 @@ class WebScraper:
         lowered = text.lower()
         if any(phrase in lowered for phrase in NOISE_PHRASES):
             return True
+        # Reject percentage marketing patterns: "100%PURE", "0%LEAKS", etc.
+        if re.match(r"^\d+%[a-z]{2,}$", lowered):
+            return True
         words = re.findall(r"[a-z]+", lowered)
         if not words:
             return True
@@ -948,15 +951,14 @@ class WebScraper:
     def _is_banner_text(cls, text: str) -> bool:
         """Reject OCR-glued banners such as OFFERSAVAILABLEAT...29NOVEMBER."""
         lowered = text.lower()
-        if re.search(r"\d", lowered) and any(
-            key in lowered
-            for key in (
-                "offer", "discount", "available", "branch", "valid", "shop",
-                "save", "deal", "promo", "reward", "mp", "rear", "front",
-                "camera", "display", "battery", "ram", "storage", "processor",
-                "screen", "model", "weight", "wifi", "bluetooth",
-            )
-        ):
+        # Use word boundaries to avoid substring matches like "mp" in "pampers"
+        banner_pattern = re.compile(r"\b(?:" + "|".join([
+            "offer", "discount", "available", "branch", "valid", "shop",
+            "save", "deal", "promo", "reward", "rear", "front",
+            "camera", "display", "battery", "ram", "storage", "processor",
+            "screen", "model", "weight", "wifi", "bluetooth",
+        ]) + r")\b")
+        if re.search(r"\d", lowered) and banner_pattern.search(lowered):
             return True
         if " " not in text:
             alpha = re.findall(r"[A-Za-z]", text)
@@ -965,7 +967,7 @@ class WebScraper:
                 "aed", "free", "delivery", "download", "shop", "valid",
                 "promo", "reward", "cashback", "vat", "inclusive", "selectmarket",
             )
-            if len(alpha) >= 8 and any(key in lowered for key in banner_keys):
+            if len(alpha) >= 8 and any(re.search(rf"\b{re.escape(key)}\b", lowered) for key in banner_keys):
                 return True
         words = re.findall(r"[a-z]+", lowered)
         if len(words) >= 6:
@@ -996,6 +998,96 @@ class WebScraper:
             return False
         if cls._is_noise(cleaned) or cls._is_banner_text(cleaned):
             return False
+
+        # Reject measurement-only lines (e.g., "100G", "1.5L", "500ml", "180ml")
+        if re.fullmatch(rf"[\d\s.,/xX*×\-–]+{_PACK_UNITS}[\s.,/xX*×\-–]*", cleaned, re.IGNORECASE):
+            return False
+
+        # Reject percentage marketing patterns anywhere: "100%PURE", "0%LEAKS", "100%COMFORT", "%100 juice"
+        if re.search(r"\d+%\s*[A-Za-z]{2,}|%\d+\s*[A-Za-z]{2,}", cleaned):
+            return False
+
+        # Reject lines starting with number + parenthetical garbage: "2 (AssortedFlavours cgiiolo)"
+        if re.match(r"^\d+\s*\([^)]+\)", cleaned):
+            return False
+
+        # Reject lines starting with number followed by garbage/symbols: "10 &comfort", "20 100SOFT", "20 +Mic PORODO"
+        if re.match(r"^\d+\s*[&+#@]", cleaned):
+            return False
+
+        # Reject lines starting with number + measurement-like text: "20 100SOFT", "8 100MLGlassOil", "12 1.5L&500ml"
+        if re.match(rf"^\d+\s*(?:\d+{_PACK_UNITS}|\d+[A-Z][a-z]+)", cleaned, re.IGNORECASE):
+            return False
+
+        # Reject fragmented parenthetical garbage: "(gis) b", "(g5) gud aigilow", "(Kimball) EProx"
+        if re.match(r"^\([A-Za-z0-9]{1,6}\)\s*\w*$", cleaned) and len(cleaned) < 20:
+            return False
+
+        # Reject high symbol/digit ratio garbage: "1.5TPHEV1.6T", "1.5x6/0500x2iolo"
+        alpha = sum(ch.isalpha() for ch in cleaned)
+        digit = sum(ch.isdigit() for ch in cleaned)
+        symbol = len(cleaned) - alpha - digit
+        if len(cleaned) > 0 and (symbol / len(cleaned) > 0.35 or digit / len(cleaned) >= 0.5):
+            return False
+
+        # Reject camelCase/OCR-glued fragments: "BPAJar", "TPHEV", "aiLL", "GlassOil" (when mixed with measurements)
+        # These are typically OCR artifacts where words are glued without spaces
+        # Pattern 1: lowercase + 2+ uppercase (e.g., "aiLL")
+        # Pattern 2: 2+ uppercase + lowercase (e.g., "BPAJar")
+        mixed_fragments = re.findall(r"[a-z][A-Z]{2,}|[A-Z]{2,}[a-z]", cleaned)
+        if mixed_fragments and (digit > 0 or symbol > 2 or re.search(rf"\d{_PACK_UNITS}", cleaned, re.IGNORECASE)):
+            return False
+
+        # Reject all-caps fragments (OCR glue): "BPA", "TPHEV", "AI" when mixed with measurements/numbers
+        # Use lookbehind/lookahead since \b doesn't work between letters and digits
+        caps_fragments = re.findall(r"(?<![A-Za-z])[A-Z]{3,}(?![A-Za-z])", cleaned)
+        known_acronyms = {"UAE", "USA", "UK", "EU", "KG", "PCS", "ML", "GM", "LTR", "BTL", "PKT", "CAP", "TAB", "SHT", "ROL", "CTN", "BOX", "JAR", "TIN", "CAN", "BAG", "PACK", "PC", "CT", "GB", "TB", "MHZ", "GHZ", "WATT", "VOLT", "AMP", "HP", "KW", "PSI", "BAR", "LBS", "OZ", "IN", "FT", "CM", "MM", "KM", "MPH", "KPH", "RPM", "FPS", "DPI", "PPI", "HD", "UHD", "FHD", "QHD", "LED", "OLED", "LCD", "RAM", "SSD", "HDD", "CPU", "GPU", "OS", "UI", "API", "SDK", "AI", "ML", "IOT", "WIFI", "BT", "NFC", "GPS", "LTE", "5G", "4G", "3G", "SIM", "SD", "USB", "HDMI", "VGA", "DVI", "DP", "RGB", "CMYK", "HDR", "FPS", "HZ", "KHZ", "MHZ", "GHZ"}
+        if caps_fragments and (digit > 0 or symbol > 2 or re.search(rf"\d{_PACK_UNITS}", cleaned, re.IGNORECASE)):
+            # Check if any caps fragment is not a known acronym
+            for frag in caps_fragments:
+                if frag not in known_acronyms and not re.match(r"^[A-Z]{1,2}\d+$", frag):
+                    return False
+
+        # Reject lines starting with single digit + short word (likely page/line numbers): "5 Ipnes"
+        if re.match(r"^[1-9]\s+[A-Za-z]{1,6}$", cleaned):
+            return False
+
+        # Reject measurement-heavy lines without real product names: "2 100G, Netherlands (100G)", "8 100MLGlassOil Spray Bottle X96"
+        # If after removing numbers, units, and common countries, very little alpha remains
+        alpha_only = re.sub(r"[\d\s.,/xX*×\-–()%]+|" + _PACK_UNITS + r"|\b(?:netherlands|uae|usa|australia|canada|uk|ua|uk)\b", " ", cleaned, flags=re.IGNORECASE)
+        alpha_only = " ".join(alpha_only.split())
+        if len(alpha_only) < 4 and len(cleaned) > 10:
+            return False
+
+        # Reject lines with too many short/fragmented words (OCR artifacts)
+        # Exclude common brand prefixes that are naturally short
+        BRAND_PREFIXES = frozenset({
+            "al", "el", "de", "la", "van", "von", "di", "da", "du", "le", "lo",
+            "mc", "mac", "st", "ste", "san", "santa", "del", "della", "delle",
+            "dos", "das", "do", "o", "y", "e", "et", "in", "of", "the", "and",
+        })
+        words = re.findall(r"[A-Za-z][A-Za-z&'.-]*", cleaned)
+        short_words = [w for w in words if len(w) <= 3 and w.lower() not in BRAND_PREFIXES]
+        # Only apply when there are enough words to be meaningful
+        if len(words) >= 5 and len(short_words) / len(words) > 0.7:
+            return False
+
+        # Reject single short "words" that are likely OCR fragments: "Ipnes", "plb", "cgiiolo"
+        if len(words) == 1 and len(words[0]) <= 6 and words[0].lower() not in BRAND_PREFIXES:
+            # Allow known brands/products but reject random fragments
+            # Check for vowel presence (real words have vowels)
+            word = words[0]
+            has_vowel = any(v in word.lower() for v in "aeiou")
+            if not has_vowel or not re.match(r"^[A-Z][a-z]+$", word):
+                return False
+
+        # Reject lines that are mostly parenthetical content
+        paren_content = re.findall(r"\([^)]+\)", cleaned)
+        if paren_content:
+            paren_chars = sum(len(p) for p in paren_content)
+            if paren_chars / len(cleaned) > 0.6:
+                return False
+
         pack = cls.parse_pack(cleaned)
         if pack and pack.lower() == cleaned.lower():
             return False
