@@ -47,8 +47,15 @@ from config.settings import (
     DEFAULT_EMIRATE,
     DEFAULT_MAX_LISTING_PAGES,
     DEFAULT_PAGE,
-    NO_EXPIRY_TEXT,
     WEBSITE_LINKS_PATH,
+)
+from src.validity import (
+    Validity,
+    format_validity,
+    is_expired,
+    parse_validity_lines,
+    today_gst,
+    validity_near,
 )
 
 
@@ -193,33 +200,6 @@ def _clean_text(value: Any) -> str:
     return " ".join(str(value or "").split())
 
 
-def _month_number(token: str) -> Optional[int]:
-    key = token.strip().lower().replace(".", "")
-    return MONTHS.get(key)
-
-
-def _end_date_from_match(day: int, month_token: str, year: Optional[str], today: dt.date) -> Optional[dt.date]:
-    month = _month_number(month_token)
-    if not month:
-        return None
-    y = int(year) if year and year.isdigit() else today.year
-    try:
-        return dt.date(y, month, day)
-    except ValueError:
-        return None
-
-
-def _end_date_from_month_first(month_token: str, day: int, year: Optional[str], today: dt.date) -> Optional[dt.date]:
-    month = _month_number(month_token)
-    if not month:
-        return None
-    y = int(year) if year and year.isdigit() else today.year
-    try:
-        return dt.date(y, month, day)
-    except ValueError:
-        return None
-
-
 def _ocr_lines_from_image(image_bytes: bytes, engine: RapidOCR) -> List[Dict[str, Any]]:
     """Shared OCR implementation used by both inline and worker-process OCR."""
     im = Image.open(io.BytesIO(image_bytes))
@@ -296,6 +276,8 @@ class WebScraper:
         self.cache_path = Path(cache_path)
         self.cache: Dict[str, List[Dict[str, Any]]] = {}
         self.seen_image_urls: set = set()
+        # Catalog URL -> (validity text, end date) read from its listing card.
+        self.catalog_validity: Dict[str, Validity] = {}
         self._cache_new_count = 0
         if use_cache and self.cache_path.exists():
             try:
@@ -464,6 +446,8 @@ class WebScraper:
         # links and pagination. The listing page itself is never a catalog.
         scored: List[Tuple[int, int, str]] = []
         order = 0
+        # URL -> elements that link to it, used to read each card's validity.
+        link_elements: Dict[str, List[Any]] = {}
 
         # Some sites (e.g. ShoppingInformer) launch the multi-page catalog
         # viewer via onclick="catview('https://.../catalogs/...')".
@@ -484,6 +468,14 @@ class WebScraper:
             score = 6 if "/catalogs/" in path else (2 if is_image else 4)
             scored.append((score, order, full))
             order += 1
+
+        for element in doc.xpath("//*[@onclick]"):
+            target = re.search(
+                r"""catview\(\s*['"]([^'"]+)['"]\s*\)""", element.get("onclick") or "", re.IGNORECASE
+            )
+            if target:
+                full = self._normalize_url(urljoin(resolved_base, _clean_text(target.group(1))))
+                link_elements.setdefault(full, []).append(element)
 
         for anchor in doc.xpath("//a[@href]"):
             href = _clean_text(anchor.get("href"))
@@ -525,11 +517,58 @@ class WebScraper:
             if any(k in path for k in CATALOG_KEYWORDS):
                 score += 1
             scored.append((score, order, full))
+            link_elements.setdefault(full, []).append(anchor)
             order += 1
 
         scored.sort(key=lambda item: (-item[0], item[1]))
         ordered = [url for _, _, url in scored]
+        # Detail links (/catalogs/<x>, /offers/<id>) mark card boundaries; a
+        # store link inside the same card must not.
+        card_links = {url for score, _, url in scored if score >= 3} or set(link_elements)
+        self._record_listing_validity(link_elements, resolved_base, card_links)
         return self._cap(self._dedupe_urls(ordered), self.max_catalogs if limit is None else limit)
+
+    def _record_listing_validity(
+        self,
+        link_elements: Dict[str, List[Any]],
+        resolved_base: str,
+        card_links: set,
+    ) -> None:
+        """Read each catalog's validity from its own listing card.
+
+        Every site except LeafletStore prints the validity next to the catalog
+        link ("Valid Till Dec 03, 2026", "+8 Days left", "5 - 10 Dec", ...).
+        This is far more reliable than finding a date inside the flyer image.
+        """
+        if not link_elements:
+            return
+        candidates = set(card_links)
+        today = today_gst()
+
+        def catalog_urls_in(node: Any) -> set:
+            found = set()
+            for href in node.xpath(".//@href | ./@href"):
+                found.add(self._normalize_url(urljoin(resolved_base, _clean_text(href))))
+            for onclick in node.xpath(".//@onclick | ./@onclick"):
+                target = re.search(r"""catview\(\s*['"]([^'"]+)['"]""", str(onclick), re.IGNORECASE)
+                if target:
+                    found.add(self._normalize_url(urljoin(resolved_base, _clean_text(target.group(1)))))
+            return found & candidates
+
+        for url, elements in link_elements.items():
+            with self._lock:
+                if url in self.catalog_validity:
+                    continue
+            for element in elements:
+                found = validity_near(
+                    element,
+                    today,
+                    belongs_to_other_catalog=lambda node, url=url: bool(catalog_urls_in(node) - {url}),
+                )
+                if found is not None:
+                    with self._lock:
+                        self.catalog_validity.setdefault(url, found)
+                    break
 
     def discover_pagination_links(self, page_html: str, base_url: str) -> List[str]:
         """Find listing-page links (page=2, /page/2, rel=next, numeric page links)."""
@@ -835,69 +874,8 @@ class WebScraper:
 
     @staticmethod
     def parse_validity(lines: Iterable[Dict[str, Any]], today: dt.date) -> Tuple[str, Optional[dt.date]]:
-        text = " ".join(line["text"] for line in lines)
-
-        match = re.search(
-            r"From\s+(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})\s+Till\s+(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})",
-            text,
-            re.IGNORECASE,
-        )
-        if match:
-            raw = _clean_text(match.group(0))
-            end_parts = match.group(2).split()
-            end = _end_date_from_match(int(end_parts[0]), end_parts[1], end_parts[2], today)
-            if end is not None:
-                return raw, end
-
-        match = re.search(
-            r"Valid\s+(?:Till|Until|From)\s*[:\-]?\s*([A-Za-z]{3,9}\s+\d{1,2}(?:,?\s+\d{4})?)",
-            text,
-            re.IGNORECASE,
-        )
-        if match:
-            raw = _clean_text(match.group(0))
-            parts = match.group(1).replace(",", " ").split()
-            end = _end_date_from_month_first(
-                parts[0], int(parts[1]), parts[2] if len(parts) > 2 else None, today
-            )
-            if end is not None:
-                return raw, end
-
-        match = re.search(
-            r"Valid\s+(?:Till|Until|From)\s*[:\-]?\s*(\d{1,2}\s+[A-Za-z]{3,9}(?:\s+\d{4})?)",
-            text,
-            re.IGNORECASE,
-        )
-        if match:
-            raw = _clean_text(match.group(0))
-            parts = match.group(1).split()
-            end = _end_date_from_match(int(parts[0]), parts[1], parts[2] if len(parts) > 2 else None, today)
-            if end is not None:
-                return raw, end
-
-        match = re.search(
-            r"\b(\d{1,2})\s*[-–]\s*(\d{1,2})\s+([A-Za-z]{3,9})(?:\s+(\d{4}))?\b",
-            text,
-            re.IGNORECASE,
-        )
-        if match:
-            raw = _clean_text(match.group(0))
-            end = _end_date_from_match(int(match.group(2)), match.group(3), match.group(4), today)
-            if end is not None:
-                return raw, end
-
-        match = re.search(
-            r"\b([A-Za-z]{3,9})\s+(\d{1,2})\s*[-–]\s*(\d{1,2})(?:,?\s*(\d{4}))?\b",
-            text,
-            re.IGNORECASE,
-        )
-        if match:
-            raw = _clean_text(match.group(0))
-            end = _end_date_from_match(int(match.group(3)), match.group(1), match.group(4), today)
-            if end is not None:
-                return raw, end
-
-        return NO_EXPIRY_TEXT, None
+        """OCR fallback: validity printed on the flyer page itself (see src/validity.py)."""
+        return parse_validity_lines(lines, today)
 
     @classmethod
     def _is_noise(cls, text: str) -> bool:
@@ -1286,12 +1264,20 @@ class WebScraper:
         page_no: int,
         today: dt.date,
         stats: Optional[Dict[str, Any]] = None,
+        catalog_validity: Optional[Validity] = None,
     ) -> List[Dict[str, Any]]:
-        validity_text, validity_end = self.parse_validity(lines, today)
+        # Prefer the validity printed on the catalog's listing card; it covers
+        # every page of the catalog. Fall back to a date printed on this page.
+        if catalog_validity is not None:
+            validity_text, validity_end = catalog_validity
+        else:
+            validity_text, validity_end = self.parse_validity(lines, today)
         if validity_end and validity_end < today:
             if stats is not None:
                 stats["expired_images"] = stats.get("expired_images", 0) + 1
             return []
+        if validity_end is not None:
+            validity_text = format_validity(validity_end)
 
         if not lines:
             return []
@@ -1422,6 +1408,7 @@ class WebScraper:
         records: List[Dict[str, Any]],
         stats: Dict[str, Any],
         site_name: str,
+        catalog_validity: Optional[Validity] = None,
     ) -> None:
         """Dedupe, cache-check, fetch and OCR page images in parallel."""
         pending: List[Tuple[int, str, str]] = []
@@ -1440,7 +1427,7 @@ class WebScraper:
                 stats["images"] += 1
                 records.extend(self.records_from_ocr(
                     cached_lines, site, catalog_url, image_url, page_method, page_no,
-                    today, stats=stats,
+                    today, stats=stats, catalog_validity=catalog_validity,
                 ))
                 continue
             pending.append((page_no, image_url, url_key))
@@ -1501,7 +1488,7 @@ class WebScraper:
                 continue
             records.extend(self.records_from_ocr(
                 results[image_url], site, catalog_url, image_url, page_method, page_no,
-                today, stats=stats,
+                today, stats=stats, catalog_validity=catalog_validity,
             ))
             stats["images"] += 1
             if stats["images"] % 100 == 0:
@@ -1538,11 +1525,14 @@ class WebScraper:
             "skipped_no_name": 0,
             "stacked_prices_skipped": 0,
             "expired_images": 0,
+            "expired_catalogs_skipped": 0,
+            "validity_from_listing": 0,
             "method": "",
             "errors": [],
         }
         records: List[Dict[str, Any]] = []
-        today = dt.date.today()
+        # Dubai date, not the runner's clock (GitHub runners are on UTC).
+        today = today_gst()
         fetched_pages: Dict[str, Tuple[str, str]] = {}
         interrupted = False
 
@@ -1579,6 +1569,19 @@ class WebScraper:
             catalog_links = self._dedupe_urls(catalog_links)
             if not catalog_links:
                 catalog_links = [site["url"]]
+            # Skip catalogs whose listing card already says they have expired,
+            # before the cap, so quick runs also pick live catalogs.
+            live_links: List[str] = []
+            for url in catalog_links:
+                with self._lock:
+                    listing_validity = self.catalog_validity.get(url)
+                if listing_validity is not None and is_expired(listing_validity, today):
+                    # Count only this shard's catalogs so merged totals add up.
+                    if self._in_shard(url):
+                        stats["expired_catalogs_skipped"] += 1
+                    continue
+                live_links.append(url)
+            catalog_links = live_links
             catalog_links = self._cap(catalog_links, self.max_catalogs)
             all_catalog_count = len(catalog_links)
             if self.shard_total > 1:
@@ -1610,14 +1613,20 @@ class WebScraper:
 
                         image_urls = self.extract_image_urls(page_html, catalog_url)
                     stats["catalogs"] += 1
+                    with self._lock:
+                        listing_validity = self.catalog_validity.get(catalog_url)
+                    if listing_validity is not None:
+                        stats["validity_from_listing"] += 1
                     print(
                         f"[{site_name}] catalog {catalog_index}/{total_catalogs}: "
-                        f"{len(image_urls)} image(s)",
+                        f"{len(image_urls)} image(s), validity: "
+                        f"{listing_validity[0] if listing_validity else 'from flyer pages'}",
                         flush=True,
                     )
                     self._process_images(
                         image_urls, site, catalog_url, page_method, today,
                         records, stats, site_name,
+                        catalog_validity=listing_validity,
                     )
                     self._checkpoint(records, stats)
                 except Exception as exc:  # noqa: BLE001
