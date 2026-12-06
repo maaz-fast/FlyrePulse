@@ -113,6 +113,9 @@ def build_body(
         named = sum(int(s.get("names_built", 0) or 0) for s in site_stats)
         skipped_rows = sum(int(s.get("skipped_no_name", 0) or 0) for s in site_stats)
         stacked_rows = sum(int(s.get("stacked_prices_skipped", 0) or 0) for s in site_stats)
+        dated_catalogs = sum(int(s.get("validity_from_listing", 0) or 0) for s in site_stats)
+        all_catalogs = sum(int(s.get("catalogs", 0) or 0) for s in site_stats)
+        expired_catalogs = sum(int(s.get("expired_catalogs_skipped", 0) or 0) for s in site_stats)
         if prices or named or skipped_rows:
             quality_block = (
                 "\nData quality\n"
@@ -121,6 +124,8 @@ def build_body(
                 f"Product names built          : {named:,}\n"
                 f"Rows skipped (no valid name) : {skipped_rows:,}\n"
                 f"Stacked old prices ignored   : {stacked_rows:,}\n"
+                f"Catalogs dated from listing  : {dated_catalogs:,} of {all_catalogs:,}\n"
+                f"Expired catalogs skipped     : {expired_catalogs:,}\n"
             )
     return f"""Assalam-o-Alaikum,
 

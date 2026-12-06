@@ -63,6 +63,8 @@ def build_summary(
     skipped_names = sum(int(s.get("skipped_no_name", 0) or 0) for s in stats)
     stacked_prices = sum(int(s.get("stacked_prices_skipped", 0) or 0) for s in stats)
     expired_images = sum(int(s.get("expired_images", 0) or 0) for s in stats)
+    expired_catalogs = sum(int(s.get("expired_catalogs_skipped", 0) or 0) for s in stats)
+    dated_catalogs = sum(int(s.get("validity_from_listing", 0) or 0) for s in stats)
     title = "FlyerPulse run stopped by user" if interrupted else "FlyerPulse run completed"
     lines = [
         f"{title}: {session_label}",
@@ -99,6 +101,8 @@ def build_summary(
     lines.append(f"- Rows skipped (no valid product name): {skipped_names}")
     lines.append(f"- Stacked old \"was\" prices ignored: {stacked_prices}")
     lines.append(f"- Expired flyer pages skipped: {expired_images}")
+    lines.append(f"- Expired catalogs skipped (from listing): {expired_catalogs}")
+    lines.append(f"- Catalogs dated from their listing card: {dated_catalogs}")
     lines.append("")
     lines.append(f"Total errors: {total_errors}")
     lines.append("Expired records were eliminated. Records without expiry were kept and marked in Promo Validity.")

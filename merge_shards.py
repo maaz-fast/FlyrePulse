@@ -83,6 +83,8 @@ def load_site_stats(input_dir: Path) -> tuple[List[Dict[str, Any]], Dict[str, An
                 "skipped_no_name": 0,
                 "stacked_prices_skipped": 0,
                 "expired_images": 0,
+                "expired_catalogs_skipped": 0,
+                "validity_from_listing": 0,
                 "errors": [],
             })
             item["shards"] += 1
@@ -96,6 +98,7 @@ def load_site_stats(input_dir: Path) -> tuple[List[Dict[str, Any]], Dict[str, An
                 "records", "catalogs", "images", "cached_images",
                 "duplicate_images", "prices_detected", "names_built",
                 "skipped_no_name", "stacked_prices_skipped", "expired_images",
+                "expired_catalogs_skipped", "validity_from_listing",
             ):
                 try:
                     item[key] += int(entry.get(key, 0) or 0)
