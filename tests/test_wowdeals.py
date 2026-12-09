@@ -68,7 +68,8 @@ class FakeScraper:
                         catalog_validity=None):
         self.ocr_calls.append((catalog_url, images, catalog_validity))
         stats["images"] += len(images)
-        records.append({"Product Name": "x", "Link": catalog_url})
+        records.append({"Product Name": "Basmati Rice5kg", "Price": 27.99, "Link": catalog_url})
+        records.append({"Product Name": "pllalacqoao", "Price": 7.0, "Link": catalog_url})
 
 
 def test_collect_skips_expired_and_sends_pages_to_ocr():
@@ -80,13 +81,20 @@ def test_collect_skips_expired_and_sends_pages_to_ocr():
         pages[c.url] = CATALOG_PAGE
 
     scraper = FakeScraper(pages)
-    records, stats, results = w.collect(scraper, {"name": "WowDeals"}, today=TODAY, max_catalogs=2,
-                                        log=lambda _: None)
+    records, stats, results, removed = w.collect(scraper, {"name": "WowDeals"}, today=TODAY,
+                                                 max_catalogs=2, log=lambda _: None)
 
     assert stats["listing_pages"] == 2
     assert stats["expired_catalogs_skipped"] == len(expired)
     assert [call[0] for call in scraper.ocr_calls] == [c.url for c in live[:2]]
     assert all(len(call[1]) == 3 for call in scraper.ocr_calls)
     assert scraper.ocr_calls[0][2] == live[0].validity  # listing date goes to every row
-    assert stats["images"] == 6 and len(records) == 2
+    assert stats["images"] == 6
+    # cleaning: weight to its own column, gibberish set aside with a reason,
+    # and the same product/pack/price from two catalogs kept once
+    assert len(records) == 1 and records[0]["Product Name"] == "Basmati Rice"
+    assert stats["duplicate_rows"] == 1
+    assert {r["Pack Size / Unit"] for r in records} == {"5kg"}
+    assert len(removed) == 2 and stats["removed_rows"] == 2
     assert {r.status for r in results if r.url in {c.url for c in live[:2]}} == {"ok"}
+    assert [r.ocr_rows for r in results if r.status == "ok"] == [2, 2]

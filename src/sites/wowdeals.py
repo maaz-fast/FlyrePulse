@@ -17,6 +17,10 @@ How WowDeals is laid out (checked 9 Dec 2026):
     Catalog   the page images are only listed inside the flipbook script:
               $(".browse_catalog").flipBook({ pages:[ {src:".../1800x1800/1.png"}, ... ] })
               (so the generic <img> scan found 0 images here)
+
+After OCR every row goes through src/sites/clean.py (glued words, weight to
+its own column, unreadable OCR removed). Removed rows are returned too, so the
+workbook can show them with the reason instead of dropping them silently.
 """
 
 from __future__ import annotations
@@ -29,6 +33,7 @@ from urllib.parse import urljoin
 
 from lxml import html as lxml_html
 
+from src.sites.clean import clean_rows
 from src.validity import Validity, format_validity, is_expired, parse_validity_text, today_gst
 
 SITE_ID = "wowdeals"
@@ -54,6 +59,7 @@ class CatalogResult:
     url: str
     status: str = ""
     pages: int = 0
+    ocr_rows: int = 0
     rows: int = 0
     note: str = ""
 
@@ -104,6 +110,22 @@ def parse_page_images(catalog_html: str) -> List[str]:
     return urls
 
 
+def dedupe(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Same product, pack and price from overlapping catalogs appears once."""
+    seen = set()
+    unique: List[Dict[str, Any]] = []
+    for row in rows:
+        key = (
+            re.sub(r"[^a-z0-9]", "", str(row.get("Product Name", "")).lower()),
+            str(row.get("Pack Size / Unit", "")).lower().replace(" ", ""),
+            str(row.get("Price", "")),
+        )
+        if key not in seen:
+            seen.add(key)
+            unique.append(row)
+    return unique
+
+
 def collect(
     scraper: Any,
     site: Dict[str, Any],
@@ -111,8 +133,11 @@ def collect(
     max_catalogs: int = 0,
     max_listing_pages: int = MAX_LISTING_PAGES,
     log: Callable[[str], None] = print,
-) -> Tuple[List[Dict[str, Any]], Dict[str, Any], List[CatalogResult]]:
-    """Scrape WowDeals with the given WebScraper. Returns (records, stats, per-catalog results)."""
+) -> Tuple[List[Dict[str, Any]], Dict[str, Any], List[CatalogResult], List[Dict[str, Any]]]:
+    """Scrape WowDeals with the given WebScraper.
+
+    Returns (clean records, stats, per-catalog results, removed rows).
+    """
     today = today or today_gst()
     stats: Dict[str, Any] = {
         "site": SITE_NAME, "status": "OK", "listing_pages": 0, "catalogs": 0, "images": 0,
@@ -180,10 +205,21 @@ def collect(
             images, site, card.url, method, today, records, stats, SITE_NAME,
             catalog_validity=card.validity if card.validity[1] is not None else None,
         )
-        result.rows = len(records) - before
+        result.ocr_rows = len(records) - before
         result.status = "ok"
 
-    stats["records"] = len(records)
+    # 4) Clean names, move weight to its own column, set aside unreadable rows
+    kept, removed = clean_rows(records)
+    unique = dedupe(kept)
+    stats["ocr_rows"] = len(records)
+    stats["removed_rows"] = len(removed)
+    stats["duplicate_rows"] = len(kept) - len(unique)
+    stats["records"] = len(unique)
+    by_catalog: Dict[str, int] = {}
+    for row in unique:
+        by_catalog[str(row.get("Link", ""))] = by_catalog.get(str(row.get("Link", "")), 0) + 1
+    for result in results:
+        result.rows = by_catalog.get(result.url, 0)
     if stats["errors"]:
         stats["status"] = "DEGRADED"
-    return records, stats, results
+    return unique, stats, results, removed
