@@ -1,0 +1,3 @@
+# Extra packages for the per-site collectors (run_collector.py).
+# Install after requirements.txt:  pip install -r requirements-collectors.txt
+wordninja==2.0.0
