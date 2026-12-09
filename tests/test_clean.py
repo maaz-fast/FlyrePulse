@@ -94,3 +94,17 @@ def test_original_text_is_kept_for_review():
 def test_split_glued_and_extract_pack_directly():
     assert split_glued("XmasBall") == "Xmas Ball"
     assert extract_pack("Lurpak Foil Butter 2x400g Assorted") == ("Lurpak Foil Butter Assorted", "2x400g")
+
+
+@pytest.mark.parametrize("raw, name", [
+    ("0 Coloulwliillgugollinjlugo Sprite Mini Lemon & Mint Flavoured Can", "Sprite Mini Lemon & Mint Flavoured Can"),
+    ("California Garden Solid Skipjackachsaajuaiguajljgau U", "California Garden Solid Skipjack"),
+    ("Kasia Tuna Solid Sunflower Oil pVxngughigi", "Kasia Tuna Solid Sunflower Oil"),
+    ("Oirolgigig Loacker Wafer Tortina Biscuit", "Loacker Wafer Tortina Biscuit"),
+    # real words, brands and leading quantities are kept
+    ("Neutrogena Makeup Remover", "Neutrogena Makeup Remover"),
+    ("2 Burner Gas Stove", "2 Burner Gas Stove"),
+    ("Mcvities Digestive Vanilla", "Mcvities Digestive Vanilla"),
+])
+def test_noise_words_inside_a_good_name_are_removed(raw, name):
+    assert cleaned(raw)[0] == name
