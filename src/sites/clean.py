@@ -121,6 +121,31 @@ def split_glued(name: str) -> str:
     return " ".join(_split_token(t) for t in text.split())
 
 
+def _junk_token(token: str) -> str:
+    """Strip Arabic-read-as-Latin noise glued into a word.
+
+    "Coloulwliillgugollinjlugo" -> ""        (all noise)
+    "Skipjackachsaajuaiguajljgau" -> "Skipjack"  (real word + noise)
+    Real words and brands ("Nescafe", "Hayatna") are returned unchanged.
+    """
+    if wordninja is None or len(token) < 10 or not token.isalpha() or token.lower() in _KNOWN:
+        return token
+    pieces = wordninja.split(token.lower())
+    tiny = sum(len(p) <= 2 or p not in _KNOWN for p in pieces)
+    if len(pieces) < 5 or tiny * 2 < len(pieces):  # real words/brands: <= 4 pieces
+        return token
+    first = pieces[0]
+    # Keep a real word at the start ("skipjack"), drop the noise after it.
+    return first.capitalize() if len(first) >= 5 and first in _KNOWN else ""
+
+
+def drop_noise_words(name: str) -> str:
+    words = [_junk_token(w) for w in name.split()]
+    text = " ".join(w for w in words if w)
+    text = re.sub(r"^0+\s+(?=[A-Za-z])", "", text)         # "0 Sprite ..." -> "Sprite ..." ("2 Burner" stays)
+    return re.sub(r"\s+[A-Za-z]$", "", text).strip()       # "... Skipjack U" -> "... Skipjack"
+
+
 def tidy_case(name: str) -> str:
     """Title-case words that were all caps or all lower after splitting."""
     words = []
@@ -204,6 +229,8 @@ def clean_row(row: Dict[str, object]) -> Tuple[Dict[str, object], str]:
     """Return (cleaned row, removal reason). Reason "" means keep the row."""
     raw = str(row.get("Product Name") or "").strip()
     name, pack = extract_pack(split_glued(_fix_ocr_digits(raw)))
+    if len(name.split()) >= 2:
+        name = drop_noise_words(name)
     name = tidy_case(name)
     existing = str(row.get("Pack Size / Unit") or "").strip()
     if existing and existing.lower() != "nan":
