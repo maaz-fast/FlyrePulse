@@ -1,0 +1,86 @@
+name: FlyerPulse ShoppingInformer Collector
+
+# Runs ONLY the ShoppingInformer collector (run_collector.py shoppinginformer) and emails its
+# own workbook. Separate from "FlyerPulse Scheduled Extraction", which is left
+# unchanged. GitHub cron is UTC: 02:00 and 14:00 UTC = 06:00 and 18:00 Dubai.
+on:
+  schedule:
+    - cron: '0 2,14 * * *'
+  workflow_dispatch:
+    inputs:
+      max_catalogs:
+        description: 'Only scrape the first N live catalogs (0 = all)'
+        required: false
+        default: '0'
+      send_email:
+        description: 'Email the workbook'
+        required: false
+        default: true
+        type: boolean
+
+concurrency:
+  group: flyerpulse-shoppinginformer
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  shoppinginformer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      TZ: Asia/Dubai
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
+      MAIL_CC: ${{ secrets.MAIL_CC }}
+      MAIL_PRIMARY: ${{ secrets.MAIL_PRIMARY }}
+      OCR_WORKERS: '4'
+      FETCH_WORKERS: '8'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-collectors.txt
+
+      - name: Cache OCR results
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: shoppinginformer-ocr-${{ github.run_id }}
+          restore-keys: |
+            shoppinginformer-ocr-
+
+      - name: Run ShoppingInformer collector
+        run: |
+          MAX="${{ github.event.inputs.max_catalogs || '0' }}"
+          EMAIL_FLAG="--email"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.send_email }}" = "false" ]; then
+            EMAIL_FLAG=""
+          fi
+          python run_collector.py shoppinginformer --max-catalogs "$MAX" $EMAIL_FLAG
+
+      - name: Upload workbook
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flyerpulse-shoppinginformer
+          path: data/processed/FlyerPulse_ShoppingInformer_*.xlsx
+          if-no-files-found: warn
+
+      - name: Email on failure
+        if: failure()
+        run: |
+          python -m src.notifier \
+            --subject "FlyerPulse ShoppingInformer - run failed" \
+            --body "The ShoppingInformer collector failed. Logs: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
