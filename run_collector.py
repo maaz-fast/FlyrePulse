@@ -38,6 +38,8 @@ GST = dt.timezone(dt.timedelta(hours=4))
 COLLECTORS = {
     "wowdeals": "src.sites.wowdeals",
     "d4d": "src.sites.d4d",
+    "clicflyer": "src.sites.clicflyer",
+    "shoppinginformer": "src.sites.shoppinginformer",
 }
 REMOVED_COLUMNS = ["Removed Because", "Original OCR Text", "Product Name", "Pack Size / Unit",
                    "Price", "Promo Validity", "Page", "Link"]
