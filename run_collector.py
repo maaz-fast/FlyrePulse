@@ -6,11 +6,11 @@ without changing them.
 
 Usage:
     python run_collector.py wowdeals                    # all live Abu Dhabi catalogs
-    python run_collector.py wowdeals --max-catalogs 3   # quick check
-    python run_collector.py wowdeals --email            # also email the workbook
+    python run_collector.py d4d --max-catalogs 3        # quick check
+    python run_collector.py d4d --email                 # also email the workbook
 
-Output: data/processed/FlyerPulse_WowDeals_<YYYY-MM-DD_HHMM>.xlsx
-    "WowDeals" - clean offers, the same 10 columns as the main Excel
+Each site writes its own file: data/processed/FlyerPulse_<Site>_<YYYY-MM-DD_HHMM>.xlsx
+    "<Site>"   - clean offers, the same 10 columns as the main Excel
     "Removed"  - rows taken out, with the original OCR text and the reason
     "Catalogs" - one row per catalog: store, dates, pages, rows, status
 """
@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import collections
 import datetime as dt
+import importlib
 import sys
 from dataclasses import asdict
 from pathlib import Path
@@ -33,7 +34,11 @@ from config.settings import CI_EXCEL_COLUMNS, PROCESSED_DIR
 from src.web_scraper import WebScraper, load_sites
 
 GST = dt.timezone(dt.timedelta(hours=4))
-COLLECTORS = ("wowdeals",)
+# command-line name -> collector module (each has SITE_ID, SITE_NAME and collect())
+COLLECTORS = {
+    "wowdeals": "src.sites.wowdeals",
+    "d4d": "src.sites.d4d",
+}
 REMOVED_COLUMNS = ["Removed Because", "Original OCR Text", "Product Name", "Pack Size / Unit",
                    "Price", "Promo Validity", "Page", "Link"]
 
@@ -113,14 +118,16 @@ def summary_text(site_name: str, rows: int, stats: dict, removed: list, catalogs
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("site", choices=COLLECTORS)
+    parser.add_argument("site", choices=sorted(COLLECTORS))
     parser.add_argument("--max-catalogs", type=int, default=0, help="Only scrape the first N live catalogs")
     parser.add_argument("--no-cache", action="store_true", help="Ignore the OCR cache")
     parser.add_argument("--email", action="store_true", help="Email the workbook (needs SMTP_* and MAIL_TO)")
     args = parser.parse_args()
 
     from src.sites import clean
-    from src.sites import wowdeals as collector
+
+    collector = importlib.import_module(COLLECTORS[args.site])
+    file_tag = getattr(collector, "FILE_TAG", collector.SITE_NAME)
 
     hint = clean.is_available()
     if hint:
@@ -135,7 +142,7 @@ def main() -> int:
         scraper.close()
     ended = dt.datetime.now(GST)
 
-    out = Path(PROCESSED_DIR) / f"FlyerPulse_{collector.SITE_NAME}_{started:%Y-%m-%d_%H%M}.xlsx"
+    out = Path(PROCESSED_DIR) / f"FlyerPulse_{file_tag}_{started:%Y-%m-%d_%H%M}.xlsx"
     rows = write_workbook(out, collector.SITE_NAME, records, removed, catalogs)
     body = summary_text(collector.SITE_NAME, rows, stats, removed, catalogs, started, ended, out)
     print()
