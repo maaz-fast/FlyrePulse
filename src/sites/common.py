@@ -16,6 +16,7 @@ from dataclasses import dataclass
 from typing import Any, Callable, Dict, List, Tuple
 
 from src.sites.clean import clean_rows
+from src.sites import packs
 from src.validity import Validity, format_validity, is_expired
 
 
@@ -78,6 +79,7 @@ def run_catalogs(
         stats.setdefault(key, value)
     records: List[Dict[str, Any]] = []
     results: List[CatalogResult] = []
+    packs.install(scraper, stats)
 
     live: List[CatalogCard] = []
     for card in cards:
