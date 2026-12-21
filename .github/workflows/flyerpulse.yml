@@ -2,8 +2,9 @@ name: FlyerPulse Scheduled Extraction
 
 # GitHub cron is UTC. 02:00 and 14:00 UTC = 06:00 and 18:00 Asia/Dubai.
 on:
-  schedule:
-    - cron: '0 2,14 * * *'
+  # Temporarily disabled for testing — uncomment to re-enable scheduled runs
+  # schedule:
+  #   - cron: '0 2,14 * * *'
   workflow_dispatch:
     inputs:
       mode:
