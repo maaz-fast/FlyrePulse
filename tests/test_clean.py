@@ -144,3 +144,9 @@ def test_mixed_rows_are_tidied(raw, name, pack):
 def test_rows_without_a_real_product_name_are_removed(raw):
     _, reason = _clean_row({"Product Name": raw, "Pack Size / Unit": "", "Price": 5})
     assert reason
+
+
+def test_only_one_per_unit_is_kept():
+    from src.sites.clean import tidy_pack
+    assert tidy_pack("Per Kg Per Pc") == "Per Kg"
+    assert tidy_pack("200G Per Piece") == "200G Per Piece"

@@ -171,7 +171,7 @@ _NOT_PRODUCTS = re.compile(
     r"months assorted available colou?rs?|per pack|per piece|per kg|wow|buy \d+ get \d+.*|"
     r"also available.*|available in .*|imported|product of .*|origin .*|"
     r"(?:mon|tues|wednes|thurs|fri|satur|sun)day\s*(?:to\s*(?:mon|tues|wednes|thurs|fri|satur|sun)day)?(?:\s*only)?|"
-    r"weekend(?:\s*only)?|connect\s*with\s*us.*|follow us.*|than ever|promo pack|limited (?:time|offer).*)$",
+    r"weekend(?:\s*only)?|free\s*home\s*delivery.*|home delivery.*|sign\s*up.*|connect\s*with\s*us.*|follow us.*|than ever|promo pack|limited (?:time|offer).*)$",
     re.I,
 )
 _SLOGAN_WORDS = {"your", "you", "our", "with", "styled", "comfort", "keeps", "enjoy", "discover",
@@ -226,6 +226,10 @@ def tidy_pack(pack: str) -> str:
     pack = re.sub(r"(?i)\bper\s*", "Per ", pack)
     pack = re.sub(r"(?i)\bpack\s*of\s*(\d+)", r"Pack of \1", pack)
     pack = re.sub(r"(?<=\d)X(?=\d)", "x", pack)
+    pers = re.findall(r"Per \w+", pack)
+    if len(pers) > 1:  # "Per Kg Per Pc": two neighbours' labels, keep the first
+        for extra in pers[1:]:
+            pack = pack.replace(extra, "", 1)
     return " ".join(pack.split())
 
 
