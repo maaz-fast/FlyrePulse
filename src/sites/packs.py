@@ -21,6 +21,7 @@ import math
 import re
 from typing import Any, Dict, List, Optional, Tuple
 
+from src.sites import names
 from src.sites.clean import _fix_ocr_digits, extract_pack, split_glued, tidy_pack
 
 PACK_COL = "Pack Size / Unit"
@@ -145,10 +146,15 @@ def install(scraper: Any, stats: Optional[Dict[str, Any]] = None) -> None:
 
     def records_with_packs(lines, *args, **kwargs):
         rows = original(lines, *args, **kwargs)
+        completed = names.complete_names(rows, lines or [], is_price_line)
         filled = fill_packs(rows, lines or [], is_price_line)
         target = kwargs.get("stats") if kwargs.get("stats") is not None else stats
-        if target is not None and filled:
-            target["packs_from_nearby_lines"] = target.get("packs_from_nearby_lines", 0) + filled
+        if target is not None:
+            if completed:
+                target["names_completed_from_nearby_lines"] = (
+                    target.get("names_completed_from_nearby_lines", 0) + completed)
+            if filled:
+                target["packs_from_nearby_lines"] = target.get("packs_from_nearby_lines", 0) + filled
         return rows
 
     scraper.records_from_ocr = records_with_packs
