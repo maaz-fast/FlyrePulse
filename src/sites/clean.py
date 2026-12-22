@@ -17,6 +17,7 @@ collector writes removed rows to their own sheet for review.
 
 from __future__ import annotations
 
+import difflib
 import re
 from typing import Dict, List, Optional, Tuple
 
@@ -113,6 +114,7 @@ def _split_token(token: str) -> str:
 def split_glued(name: str) -> str:
     text = re.sub(r"(?i)(?<=[a-z])per\s*(kg|kilo|piece|pc|pack)\b", r" per \1", name)  # Bunchperkg
     text = re.sub(r"(?i)(?<=[a-z]{3})x(?=\d)", " x", text)         # Zaatarx8pcs -> Zaatar x8pcs
+    text = re.sub(r"(?<=[a-z]'s)(?=[A-Z])", " ", text)            # Girl'sChristmas -> Girl's Christmas
     text = re.sub(r"(?<=[a-z]{2})([A-Z])", r" \1", text)          # XmasBall -> Xmas Ball
     text = re.sub(r"([A-Za-z]{2,})(\d)", r"\1 \2", text)            # Rice5kg -> Rice 5kg
     text = re.sub(r"(\d)([A-Za-z]{3,})", lambda m: m.group(0) if re.match(_UNIT + r"$", m.group(2), re.I)
@@ -167,7 +169,9 @@ def tidy_case(name: str) -> str:
 _NOT_PRODUCTS = re.compile(
     r"^(?:available colou?rs?|regular price|new price|special price|assorted|asstd|offer|offers|"
     r"months assorted available colou?rs?|per pack|per piece|per kg|wow|buy \d+ get \d+.*|"
-    r"also available.*|available in .*|imported|product of .*|origin .*)$",
+    r"also available.*|available in .*|imported|product of .*|origin .*|"
+    r"(?:mon|tues|wednes|thurs|fri|satur|sun)day\s*(?:to\s*(?:mon|tues|wednes|thurs|fri|satur|sun)day)?(?:\s*only)?|"
+    r"weekend(?:\s*only)?|connect\s*with\s*us.*|follow us.*|than ever|promo pack|limited (?:time|offer).*)$",
     re.I,
 )
 _SLOGAN_WORDS = {"your", "you", "our", "with", "styled", "comfort", "keeps", "enjoy", "discover",
@@ -225,10 +229,126 @@ def tidy_pack(pack: str) -> str:
     return " ".join(pack.split())
 
 
+_OCR_WORD_FIXES = [
+    (re.compile(r"(?i)\b(?:p[l1]eces|peices)\b"), "Pieces"),
+    (re.compile(r"(?i)\b(?:p[l1]ece|pece|pice|peice)\b"), "Piece"),
+    (re.compile(r"(?i)\bpe\s+piece\b"), "Piece"),
+    (re.compile(r"(?i)\b(?:lndia|inia|lndi)\b"), "India"),
+    (re.compile(r"(?i)\begyt\b"), "Egypt"),
+]
+_PER_UNIT = re.compile(
+    r"(?i),?\s*\bper\s*(piece|kg|kilo|pack|pc|pcs|dozen|box|bag|bunch|tray|set|\d+\s*(?:g|gm|kg|ml|l))\b"
+)
+_DANGLING_PER = re.compile(r"(?i)(?:,\s*|\s+)per\b(?=\s*(?:,|$))")
+
+# Origins printed after the name on Lulu-style flyers ("Okra, India").
+_ORIGINS = {
+    "uae", "ae", "india", "egypt", "oman", "norway", "brazil", "korea", "poland", "china", "turkey",
+    "spain", "italy", "france", "usa", "uk", "ksa", "saudi", "kenya", "pakistan", "iran", "jordan",
+    "lebanon", "syria", "yemen", "sri", "lanka", "thailand", "vietnam", "chile", "peru", "argentina",
+    "australia", "netherlands", "holland", "germany", "south", "africa", "philippines", "indonesia",
+    "malaysia", "morocco", "tunisia", "ethiopia", "uganda", "tanzania", "madagascar", "greece",
+    "ukraine", "russia", "belgium", "denmark", "ireland", "zealand", "new", "mexico", "colombia",
+    "ecuador", "bangladesh", "nepal", "japan", "kuwait", "qatar", "bahrain", "local", "imported",
+}
+_UNIT_WORDS = {"assorted", "piece", "pieces", "pc", "pcs", "kg", "kilo", "pack", "per", "g", "gm", "ml",
+               "l", "box", "bag", "set", "dozen", "tray", "bunch", "each", "only"}
+
+
+def fix_ocr_words(text: str) -> str:
+    """'Per Plece' -> 'Per Piece', 'Okra, Lndia' -> 'Okra, India'."""
+    for pattern, repl in _OCR_WORD_FIXES:
+        text = pattern.sub(repl, text)
+    return text
+
+
+def only_unit_or_origin(name: str) -> bool:
+    """'Piece, UAE', 'Kg, Norway', 'Pieces Assorted': the real product line was lost."""
+    words = re.findall(r"[A-Za-z]+", name.lower())
+    return bool(words) and all(w in _ORIGINS or w in _UNIT_WORDS for w in words)
+
+
+def pull_per_unit(name: str) -> Tuple[str, str]:
+    """'Stolen Bread, Per Piece, UAE' -> ('Stolen Bread, UAE', 'Per Piece');
+    'Lamb Shoulder Slice, Per' -> ('Lamb Shoulder Slice', '')."""
+    found = ""
+    m = _PER_UNIT.search(name)
+    if m:
+        unit = m.group(1)
+        unit = unit.replace(" ", "") if re.match(r"\d", unit) else unit.capitalize()
+        found = f"Per {unit}"
+        name = name[:m.start()] + name[m.end():]
+    name = _DANGLING_PER.sub("", name)
+    bare = re.search(r"(?i),\s*(piece|kg|pack)\s*(?=,|$)", name)
+    if bare and not found and not only_unit_or_origin(name):
+        found = f"Per {bare.group(1).capitalize()}"
+        name = name[:bare.start()] + name[bare.end():]
+    return " ".join(name.split()).strip(" ,"), found
+
+
+_ARABIC_AS_LATIN = re.compile(r"(?:jl|lj|gl[ilu]|ii|iio|lg[ou]|uu|jg|gj|wj|jw)", re.I)
+
+
+def _arabic_noise(token: str) -> bool:
+    """'Igllugb', 'Eggiiogogi', 'Jgiliul': Arabic script read as Latin letters."""
+    word = re.sub(r"[^A-Za-z]", "", token)
+    if len(word) < 4 or (_KNOWN and word.lower() in _KNOWN):
+        return False
+    low = word.lower()
+    share = sum(ch in "iljgou" for ch in low) / len(low)
+    return (bool(_ARABIC_AS_LATIN.search(low)) and share >= 0.5) or share >= 0.8
+
+
+def drop_arabic_noise(name: str) -> str:
+    """Drop Arabic-read-as-Latin words, plus short unknown words right next to them
+    ("Hou Jabll Totas Acgliophol Pampers" -> "Pampers"). Longer unknown words such as
+    brands ("Loacker", "Tortina") stay."""
+    tokens = name.split()
+    drop = [_arabic_noise(t) for t in tokens]
+    if not any(drop):
+        return name
+
+    def short_unknown(t: str) -> bool:
+        w = t.strip(".,-")
+        return bool(_KNOWN) and bool(re.fullmatch(r"[A-Za-z]{1,5}", w)) and w.lower() not in _KNOWN
+
+    changed = True
+    while changed:
+        changed = False
+        for i, t in enumerate(tokens):
+            if drop[i] or not short_unknown(t):
+                continue
+            if (i > 0 and drop[i - 1]) or (i + 1 < len(tokens) and drop[i + 1]):
+                drop[i] = changed = True
+    text = " ".join(t for t, d in zip(tokens, drop) if not d)
+    text = re.sub(r"^[\s\-/+.,]+|[\s\-/+.,]+$", "", text)
+    return text or name
+
+
+def drop_repeated_words(name: str) -> str:
+    """'Sunflower Sunfiower' -> 'Sunflower' (OCR read the same word twice)."""
+    words = name.split()
+    out: List[str] = []
+    for w in words:
+        prev = out[-1].lower() if out else ""
+        if (len(prev) >= 5 and len(w) >= 5 and prev[0] == w[0].lower() and prev != w.lower()
+                and difflib.SequenceMatcher(None, prev, w.lower()).ratio() >= 0.85):
+            continue
+        out.append(w)
+    return " ".join(out)
+
+
 def clean_row(row: Dict[str, object]) -> Tuple[Dict[str, object], str]:
     """Return (cleaned row, removal reason). Reason "" means keep the row."""
     raw = str(row.get("Product Name") or "").strip()
-    name, pack = extract_pack(split_glued(_fix_ocr_digits(raw)))
+    pre, per_pack = pull_per_unit(fix_ocr_words(_fix_ocr_digits(raw)))
+    name, pack = extract_pack(split_glued(pre))
+    if per_pack and per_pack.lower().replace(" ", "") not in pack.lower().replace(" ", ""):
+        pack = f"{pack} {per_pack}".strip()
+    name, _ = pull_per_unit(name)
+    if not re.search(r"[^\x00-\x7F]|[()\[\]{}<>|\\]", name):  # symbol rows keep their own reason
+        name = drop_arabic_noise(name)
+    name = drop_repeated_words(name)
     if len(name.split()) >= 2:
         name = drop_noise_words(name)
     name = tidy_case(name)
@@ -242,6 +362,8 @@ def clean_row(row: Dict[str, object]) -> Tuple[Dict[str, object], str]:
     out["Pack Size / Unit"] = tidy_pack(pack)
     out["Original OCR Text"] = raw
     reason = garbage_reason(name)
+    if not reason and only_unit_or_origin(name):
+        reason = "only unit / origin, product name missing"
     weights = re.findall(r"\d+(?:\.\d+)?\s*(?:kg|g|gm|ml|l|ltr)\b", out["Pack Size / Unit"], re.I)
     if not reason and len(set(w.lower() for w in weights)) >= 2 and len(name.split()) >= 6:
         # "Double Chocolate Muffin Plaisir Quotidien Assorted Waffles" + "100g 200g 300g":
