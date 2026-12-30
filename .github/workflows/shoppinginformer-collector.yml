@@ -1,12 +1,8 @@
 name: FlyerPulse ShoppingInformer Collector
 
 # Runs ONLY the ShoppingInformer collector (run_collector.py shoppinginformer) and emails its
-# own workbook. Separate from "FlyerPulse Scheduled Extraction", which is left
-# unchanged. GitHub cron is UTC: 02:00 and 14:00 UTC = 06:00 and 18:00 Dubai.
+# own workbook (manual trigger only; scheduled cron removed).
 on:
-  # Temporarily disabled for testing — uncomment to re-enable scheduled runs
-  # schedule:
-  #   - cron: '0 2,14 * * *'
   workflow_dispatch:
     inputs:
       max_catalogs:
